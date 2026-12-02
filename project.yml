@@ -9,7 +9,7 @@ settings:
     SWIFT_VERSION: "5.0"
     DEVELOPMENT_TEAM: ""
     CURRENT_PROJECT_VERSION: 3
-    MARKETING_VERSION: 1.0.0
+    MARKETING_VERSION: 1.1.0
     VERSIONING_SYSTEM: apple-generic
 targets:
   UPEMA:

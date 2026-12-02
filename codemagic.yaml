@@ -18,6 +18,7 @@ workflows:
       vars:
         BUNDLE_ID: "es.angelsoto.upema"
         APP_STORE_APPLE_ID: "6839390735"
+        RELEASE_VERSION: "1.1.0"
         XCODE_PROJECT: "UPEMA.xcodeproj"
         XCODE_SCHEME: "UPEMA"
       xcode: 26.6
@@ -82,12 +83,18 @@ workflows:
           APP_INFO=$(find "$VERIFY_DIR/Payload" -name Info.plist -print -quit)
           APP_DIR=$(dirname "$APP_INFO")
           ARCHIVE_BUILD_NUMBER=$(/usr/libexec/PlistBuddy -c "Print :CFBundleVersion" "$APP_INFO")
+          ARCHIVE_RELEASE_VERSION=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$APP_INFO")
           ICON_NAME=$(/usr/libexec/PlistBuddy -c "Print :CFBundleIcons:CFBundlePrimaryIcon:CFBundleIconName" "$APP_INFO")
           if ! [[ "$ARCHIVE_BUILD_NUMBER" =~ ^[0-9]+$ ]] || [ "$ARCHIVE_BUILD_NUMBER" -lt 2 ]; then
             echo "El IPA contiene un número de build no válido: $ARCHIVE_BUILD_NUMBER"
             exit 1
           fi
           echo "El IPA contiene el build $ARCHIVE_BUILD_NUMBER."
+          if [ "$ARCHIVE_RELEASE_VERSION" != "$RELEASE_VERSION" ]; then
+            echo "El IPA contiene la versión $ARCHIVE_RELEASE_VERSION en lugar de $RELEASE_VERSION."
+            exit 1
+          fi
+          echo "El IPA contiene la versión pública $ARCHIVE_RELEASE_VERSION."
           if [ "$ICON_NAME" != "AppIcon" ]; then
             echo "App icon metadata is missing from the archived application."
             exit 1

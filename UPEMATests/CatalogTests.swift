@@ -8,7 +8,9 @@ final class CatalogTests: XCTestCase {
         XCTAssertNil(store.loadError)
         XCTAssertEqual(store.albums.count, 18)
         XCTAssertEqual(store.albums.flatMap(\.canciones).count, 258)
-        XCTAssertGreaterThanOrEqual(store.playableSongs.count, 166)
+        XCTAssertEqual(store.playableSongs.count, 114)
+
+        XCTAssertEqual(Array(store.albums.prefix(3).map(\.titulo)), ["Concierto", "Maquetas", "Libro de letras"])
 
         XCTAssertEqual(store.albums.first { $0.titulo == "Concierto" }?.canciones.count, 7)
         XCTAssertEqual(store.albums.first { $0.titulo == "Maquetas" }?.canciones.count, 51)

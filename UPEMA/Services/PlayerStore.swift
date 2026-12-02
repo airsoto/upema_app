@@ -31,6 +31,12 @@ final class PlayerStore: ObservableObject {
 
     var canGoBack: Bool { queue.count > 1 }
     var canGoForward: Bool { queue.count > 1 }
+    var upcomingSongs: [Song] {
+        guard let currentSong, let index = queue.firstIndex(of: currentSong), queue.count > 1 else { return [] }
+        let afterCurrent = queue.index(after: index)..<queue.endIndex
+        let beforeCurrent = queue.startIndex..<index
+        return Array(queue[afterCurrent]) + Array(queue[beforeCurrent])
+    }
 
     func play(_ song: Song, in songs: [Song]) {
         let playable = songs.filter(\.hasPlayableSource)
@@ -40,12 +46,49 @@ final class PlayerStore: ObservableObject {
 
     func playAll(_ songs: [Song], shuffled: Bool = false) {
         let playable = songs.filter(\.hasPlayableSource)
-        guard let first = shuffled ? playable.randomElement() : playable.first else {
+        let ordered = shuffled ? playable.shuffled() : playable
+        guard let first = ordered.first else {
             errorMessage = "Estas canciones no incluyen audio reproducible en el catálogo."
             return
         }
-        queue = shuffled ? playable.shuffled() : playable
+        queue = ordered
         start(first)
+    }
+
+    func playNext(_ song: Song) {
+        guard song.hasPlayableSource else {
+            errorMessage = "“\(song.titulo)” no tiene una URL de audio en el catálogo."
+            return
+        }
+        guard let currentSong else {
+            queue = [song]
+            start(song)
+            return
+        }
+        guard song != currentSong else { return }
+        var upcoming = upcomingSongs.filter { $0 != song }
+        upcoming.insert(song, at: 0)
+        queue = [currentSong] + upcoming
+    }
+
+    func moveUpcoming(at index: Int, by offset: Int) {
+        var upcoming = upcomingSongs
+        let destination = index + offset
+        guard upcoming.indices.contains(index), upcoming.indices.contains(destination) else { return }
+        upcoming.swapAt(index, destination)
+        replaceUpcoming(with: upcoming)
+    }
+
+    func removeUpcoming(at index: Int) {
+        var upcoming = upcomingSongs
+        guard upcoming.indices.contains(index) else { return }
+        upcoming.remove(at: index)
+        replaceUpcoming(with: upcoming)
+    }
+
+    func clearUpcoming() {
+        guard let currentSong else { return }
+        queue = [currentSong]
     }
 
     func togglePlayback() {
@@ -122,6 +165,14 @@ final class PlayerStore: ObservableObject {
         guard let currentSong, let index = queue.firstIndex(of: currentSong), !queue.isEmpty else { return }
         let nextIndex = (index + offset + queue.count) % queue.count
         start(queue[nextIndex])
+    }
+
+    private func replaceUpcoming(with songs: [Song]) {
+        guard let currentSong else {
+            queue = songs
+            return
+        }
+        queue = [currentSong] + songs
     }
 
     private func addObservers(for item: AVPlayerItem) {

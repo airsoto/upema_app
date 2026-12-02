@@ -48,6 +48,7 @@ struct SongRow: View {
             Menu {
                 if song.hasPlayableSource {
                     Button { player.play(song, in: context) } label: { Label("Reproducir", systemImage: "play.fill") }
+                    Button { player.playNext(song) } label: { Label("Reproducir a continuación", systemImage: "text.line.first.and.arrowtriangle.forward") }
                 }
                 if song.lyrics != nil {
                     Button { showLyrics = true } label: { Label("Ver letra", systemImage: "text.quote") }

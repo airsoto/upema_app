@@ -45,6 +45,7 @@ struct FullPlayerView: View {
     @EnvironmentObject private var player: PlayerStore
     @Environment(\.dismiss) private var dismiss
     @State private var showLyrics = false
+    @State private var showQueue = false
     @State private var draggingValue: Double?
 
     var body: some View {
@@ -90,10 +91,83 @@ struct FullPlayerView: View {
             .toolbar {
                 ToolbarItem(placement: .topBarLeading) { Button { dismiss() } label: { Image(systemName: "chevron.down") } }
                 ToolbarItem(placement: .principal) { Text("Reproduciendo").font(.subheadline.weight(.semibold)) }
+                ToolbarItem(placement: .topBarTrailing) {
+                    Button { showQueue = true } label: {
+                        Image(systemName: "list.number")
+                    }
+                    .accessibilityLabel("Ver cola de reproducción")
+                }
             }
         }
         .sheet(isPresented: $showLyrics) { if let song = player.currentSong { LyricsView(song: song) } }
+        .sheet(isPresented: $showQueue) { PlaybackQueueView() }
         .preferredColorScheme(.dark)
     }
 }
 
+struct PlaybackQueueView: View {
+    @EnvironmentObject private var player: PlayerStore
+    @Environment(\.dismiss) private var dismiss
+
+    var body: some View {
+        NavigationStack {
+            List {
+                if let song = player.currentSong {
+                    Section("Reproduciendo ahora") {
+                        queueRow(song, index: nil)
+                    }
+                }
+
+                Section("A continuación") {
+                    if player.upcomingSongs.isEmpty {
+                        ContentUnavailableView("La cola está vacía", systemImage: "music.note.list", description: Text("Usa el menú … de una canción para reproducirla a continuación."))
+                    } else {
+                        ForEach(Array(player.upcomingSongs.enumerated()), id: \.element.id) { index, song in
+                            queueRow(song, index: index)
+                        }
+                    }
+                }
+            }
+            .navigationTitle("Cola de reproducción")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                    Button("Cerrar") { dismiss() }
+                }
+                if !player.upcomingSongs.isEmpty {
+                    ToolbarItem(placement: .topBarTrailing) {
+                        Button("Vaciar", role: .destructive) { player.clearUpcoming() }
+                    }
+                }
+            }
+        }
+        .preferredColorScheme(.dark)
+    }
+
+    @ViewBuilder
+    private func queueRow(_ song: Song, index: Int?) -> some View {
+        HStack(spacing: 11) {
+            ArtworkView(urlString: song.artworkURL, size: 46, cornerRadius: 8)
+            VStack(alignment: .leading, spacing: 3) {
+                Text(song.titulo).font(.subheadline.weight(.semibold)).lineLimit(1)
+                Text(song.albumTitle).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+            }
+            Spacer()
+            if let index {
+                Button { player.moveUpcoming(at: index, by: -1) } label: { Image(systemName: "arrow.up") }
+                    .buttonStyle(.borderless)
+                    .disabled(index == 0)
+                    .accessibilityLabel("Subir en la cola")
+                Button { player.moveUpcoming(at: index, by: 1) } label: { Image(systemName: "arrow.down") }
+                    .buttonStyle(.borderless)
+                    .disabled(index == player.upcomingSongs.count - 1)
+                    .accessibilityLabel("Bajar en la cola")
+                Button(role: .destructive) { player.removeUpcoming(at: index) } label: { Image(systemName: "trash") }
+                    .buttonStyle(.borderless)
+                    .accessibilityLabel("Quitar de la cola")
+            } else {
+                Image(systemName: "waveform").foregroundStyle(Color.upemaOrange)
+            }
+        }
+    }
+}

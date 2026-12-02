@@ -17,6 +17,7 @@ struct HomeView: View {
     var body: some View {
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 22) {
+                brandHeader
                 if query.isEmpty {
                     hero
                     sectionTitle("Álbumes esenciales", caption: "Toda la discografía, desde 1987")
@@ -48,9 +49,26 @@ struct HomeView: View {
             }.padding()
         }
         .background(Color.black)
-        .navigationTitle("UPEMA")
+        .navigationTitle("")
+        .navigationBarTitleDisplayMode(.inline)
         .navigationDestination(for: Album.self) { AlbumDetailView(album: $0) }
         .searchable(text: $query, prompt: "Canciones, álbumes o letras")
+    }
+
+    private var brandHeader: some View {
+        HStack(spacing: 12) {
+            Image("AppLogo")
+                .resizable()
+                .scaledToFill()
+                .frame(width: 42, height: 42)
+                .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+            Text("Un Pingüino En Mi Ascensor")
+                .font(.title2.bold())
+                .lineLimit(2)
+                .minimumScaleFactor(0.75)
+        }
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .accessibilityElement(children: .combine)
     }
 
     private var hero: some View {

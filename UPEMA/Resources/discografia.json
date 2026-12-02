@@ -811,9 +811,9 @@
           "numero": 1,
           "titulo": "Eres más complicada que armar un mueble de Ikea",
           "slug": "eres_mas_complicada_que_armar_un_mueble_de_ikea",
-          "track_url": "https://upema.bandcamp.com/track/eres-m-s-complicada-que-armar-un-mueble-de-ikea",
-          "download_url": "https://upema.bandcamp.com/track/eres-m-s-complicada-que-armar-un-mueble-de-ikea?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/b174cc1066c0977dc554c45597f13919/mp3-128/2545100306?p=0&ts=1782750169&t=5a42c1c7fd969568030d747e40a338b8838baa6c&token=1782750169_6abbcb5322dfa0986cdcee5efeff229ba9f9b0a2",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 132.973,
           "track_id": 2545100306,
           "fuentes_enlaces": [
@@ -823,19 +823,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/eres-m-s-complicada-que-armar-un-mueble-de-ikea",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/eres-m-s-complicada-que-armar-un-mueble-de-ikea?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/b174cc1066c0977dc554c45597f13919/mp3-128/2545100306?p=0&ts=1782750169&t=5a42c1c7fd969568030d747e40a338b8838baa6c&token=1782750169_6abbcb5322dfa0986cdcee5efeff229ba9f9b0a2",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -846,9 +846,9 @@
           "numero": 2,
           "titulo": "El apocalipsis",
           "slug": "el_apocalipsis",
-          "track_url": "https://upema.bandcamp.com/track/el-apocalipsis",
-          "download_url": "https://upema.bandcamp.com/track/el-apocalipsis?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/e89aeb2faefaac13358fdfd55ca83f70/mp3-128/451754045?p=0&ts=1782750169&t=4c81b5aacd1bb9129a468eb92e8fee3acc954f5d&token=1782750169_f2b875af2873d8008867440815ac29da4081784e",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 201.693,
           "track_id": 451754045,
           "fuentes_enlaces": [
@@ -858,19 +858,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/el-apocalipsis",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/el-apocalipsis?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/e89aeb2faefaac13358fdfd55ca83f70/mp3-128/451754045?p=0&ts=1782750169&t=4c81b5aacd1bb9129a468eb92e8fee3acc954f5d&token=1782750169_f2b875af2873d8008867440815ac29da4081784e",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -881,9 +881,9 @@
           "numero": 3,
           "titulo": "No hay nada más frustante que hacer anuncios de suavizante",
           "slug": "no_hay_nada_mas_frustante_que_hacer_anuncios_de_suavizante",
-          "track_url": "https://upema.bandcamp.com/track/no-hay-nada-m-s-frustrante-que-hacer-anuncios-de-suavizante",
-          "download_url": "https://upema.bandcamp.com/track/no-hay-nada-m-s-frustrante-que-hacer-anuncios-de-suavizante?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/633bcb8017f62298cf63a60ace4358b7/mp3-128/3149941403?p=0&ts=1782750169&t=aa7864adc276a0ee6cf7047b6381cb5f7e7eea16&token=1782750169_b5a203563803b24a0dd396ba92ed1508dcef45d1",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 194.467,
           "track_id": 3149941403,
           "fuentes_enlaces": [
@@ -893,19 +893,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/no-hay-nada-m-s-frustrante-que-hacer-anuncios-de-suavizante",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/no-hay-nada-m-s-frustrante-que-hacer-anuncios-de-suavizante?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/633bcb8017f62298cf63a60ace4358b7/mp3-128/3149941403?p=0&ts=1782750169&t=aa7864adc276a0ee6cf7047b6381cb5f7e7eea16&token=1782750169_b5a203563803b24a0dd396ba92ed1508dcef45d1",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -916,9 +916,9 @@
           "numero": 4,
           "titulo": "Querida Catherine Zeta",
           "slug": "querida_catherine_zeta",
-          "track_url": "https://upema.bandcamp.com/track/querida-catherine-zeta",
-          "download_url": "https://upema.bandcamp.com/track/querida-catherine-zeta?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/26265517fa543825585740c7063b440e/mp3-128/4034290425?p=0&ts=1782750169&t=bb32722589dd65f09986c1a7b725aba2761a297d&token=1782750169_5574d700da8e40f3ed1df1f1f6437102e3614506",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 199.96,
           "track_id": 4034290425,
           "fuentes_enlaces": [
@@ -928,19 +928,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/querida-catherine-zeta",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/querida-catherine-zeta?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/26265517fa543825585740c7063b440e/mp3-128/4034290425?p=0&ts=1782750169&t=bb32722589dd65f09986c1a7b725aba2761a297d&token=1782750169_5574d700da8e40f3ed1df1f1f6437102e3614506",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -951,9 +951,9 @@
           "numero": 5,
           "titulo": "Me la pegó",
           "slug": "me_la_pego",
-          "track_url": "https://upema.bandcamp.com/track/me-la-peg",
-          "download_url": "https://upema.bandcamp.com/track/me-la-peg?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/14d80a78417a917eb606bd5f8ec9c6ee/mp3-128/3625858514?p=0&ts=1782750169&t=ed5b6e01ad30afbfd1859b360a09c0d5e51b2825&token=1782750169_c51ec829393caf459cc4e08c3930ff1a9b0d6faf",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 133.253,
           "track_id": 3625858514,
           "fuentes_enlaces": [
@@ -963,19 +963,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/me-la-peg",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/me-la-peg?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/14d80a78417a917eb606bd5f8ec9c6ee/mp3-128/3625858514?p=0&ts=1782750169&t=ed5b6e01ad30afbfd1859b360a09c0d5e51b2825&token=1782750169_c51ec829393caf459cc4e08c3930ff1a9b0d6faf",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -986,9 +986,9 @@
           "numero": 6,
           "titulo": "Me olvidé de todo excepto de tí",
           "slug": "me_olvide_de_todo_excepto_de_ti",
-          "track_url": "https://upema.bandcamp.com/track/me-olvid-de-todo-excepto-de-t",
-          "download_url": "https://upema.bandcamp.com/track/me-olvid-de-todo-excepto-de-t?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/c7add43baa78d72fbc9e57da02e0be35/mp3-128/4242802308?p=0&ts=1782750169&t=db50bfa3d5be88f20833fde2ca185a9cef32cbbd&token=1782750169_85f845db8808494ac7901f2a5bdca121b9964c59",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 233.613,
           "track_id": 4242802308,
           "fuentes_enlaces": [
@@ -998,19 +998,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/me-olvid-de-todo-excepto-de-t",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/me-olvid-de-todo-excepto-de-t?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/c7add43baa78d72fbc9e57da02e0be35/mp3-128/4242802308?p=0&ts=1782750169&t=db50bfa3d5be88f20833fde2ca185a9cef32cbbd&token=1782750169_85f845db8808494ac7901f2a5bdca121b9964c59",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1021,9 +1021,9 @@
           "numero": 7,
           "titulo": "Exigí tu liberación",
           "slug": "exigi_tu_liberacion",
-          "track_url": "https://upema.bandcamp.com/track/exig-tu-liberaci-n",
-          "download_url": "https://upema.bandcamp.com/track/exig-tu-liberaci-n?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/eaeb728d13153ef4a719ffa12b298f0b/mp3-128/2616405377?p=0&ts=1782750169&t=7dc1bcc69690c505133c7afc9ac7f18a53df59a4&token=1782750169_4b4c79868c34b7d5e37b2bef26f485b7925ccd8b",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 175.907,
           "track_id": 2616405377,
           "fuentes_enlaces": [
@@ -1033,19 +1033,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/exig-tu-liberaci-n",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/exig-tu-liberaci-n?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/eaeb728d13153ef4a719ffa12b298f0b/mp3-128/2616405377?p=0&ts=1782750169&t=7dc1bcc69690c505133c7afc9ac7f18a53df59a4&token=1782750169_4b4c79868c34b7d5e37b2bef26f485b7925ccd8b",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1056,9 +1056,9 @@
           "numero": 8,
           "titulo": "No me hagáis oír a Kenny G",
           "slug": "no_me_hagais_oir_a_kenny_g",
-          "track_url": "https://upema.bandcamp.com/track/no-me-hag-is-o-r-a-kenny-g",
-          "download_url": "https://upema.bandcamp.com/track/no-me-hag-is-o-r-a-kenny-g?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/c52051cdd4b858655dbb3664071787fd/mp3-128/1145696721?p=0&ts=1782750169&t=797f88ab1d452425698d1e47d3d8f199f988692e&token=1782750169_5dfebad281755b725c9587d4e51b98f24997f3f7",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 153.96,
           "track_id": 1145696721,
           "fuentes_enlaces": [
@@ -1068,19 +1068,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/no-me-hag-is-o-r-a-kenny-g",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/no-me-hag-is-o-r-a-kenny-g?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/c52051cdd4b858655dbb3664071787fd/mp3-128/1145696721?p=0&ts=1782750169&t=797f88ab1d452425698d1e47d3d8f199f988692e&token=1782750169_5dfebad281755b725c9587d4e51b98f24997f3f7",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1091,9 +1091,9 @@
           "numero": 9,
           "titulo": "No es correcto el abandono",
           "slug": "no_es_correcto_el_abandono",
-          "track_url": "https://upema.bandcamp.com/track/no-es-correcto-el-abandono",
-          "download_url": "https://upema.bandcamp.com/track/no-es-correcto-el-abandono?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/d050aec63185378e5d78bfcdaff5edba/mp3-128/318159546?p=0&ts=1782750169&t=4c4c165c038f38d30349743000bdb54a016b2456&token=1782750169_2887ac0a00cf832ec2b53f09a59de8397ca79d04",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 245.64,
           "track_id": 318159546,
           "fuentes_enlaces": [
@@ -1103,19 +1103,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/no-es-correcto-el-abandono",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/no-es-correcto-el-abandono?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/d050aec63185378e5d78bfcdaff5edba/mp3-128/318159546?p=0&ts=1782750169&t=4c4c165c038f38d30349743000bdb54a016b2456&token=1782750169_2887ac0a00cf832ec2b53f09a59de8397ca79d04",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1126,9 +1126,9 @@
           "numero": 10,
           "titulo": "Hoy la he mirado y ella no ha echado la pota",
           "slug": "hoy_la_he_mirado_y_ella_no_ha_echado_la_pota",
-          "track_url": "https://upema.bandcamp.com/track/hoy-la-he-mirado-y-ella-no-ha-echado-la-pota",
-          "download_url": "https://upema.bandcamp.com/track/hoy-la-he-mirado-y-ella-no-ha-echado-la-pota?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/bbbb74c9c5a9f095e76021fa06d660ee/mp3-128/3782513211?p=0&ts=1782750169&t=f2575cdc87b9b9607cfe71f90350f0f63c75d2df&token=1782750169_50cb194db56fdc0763620d802f56206dc31cc292",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 164.373,
           "track_id": 3782513211,
           "fuentes_enlaces": [
@@ -1138,19 +1138,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/hoy-la-he-mirado-y-ella-no-ha-echado-la-pota",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/hoy-la-he-mirado-y-ella-no-ha-echado-la-pota?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/bbbb74c9c5a9f095e76021fa06d660ee/mp3-128/3782513211?p=0&ts=1782750169&t=f2575cdc87b9b9607cfe71f90350f0f63c75d2df&token=1782750169_50cb194db56fdc0763620d802f56206dc31cc292",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1161,9 +1161,9 @@
           "numero": 11,
           "titulo": "La leyenda de Joaquín Sabandija",
           "slug": "la_leyenda_de_joaquin_sabandija",
-          "track_url": "https://upema.bandcamp.com/track/la-leyenda-de-joaqu-n-sabandija",
-          "download_url": "https://upema.bandcamp.com/track/la-leyenda-de-joaqu-n-sabandija?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/a398974ac7bf311dabef00d420f5ca8a/mp3-128/3790245420?p=0&ts=1782750169&t=7c2d56ac4af4a7ba286b3f3bd1dd07ae7fcfe278&token=1782750169_9d682bab35b5b40204400b1dd83ea69f8e28ef85",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 209.96,
           "track_id": 3790245420,
           "fuentes_enlaces": [
@@ -1173,19 +1173,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/la-leyenda-de-joaqu-n-sabandija",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/la-leyenda-de-joaqu-n-sabandija?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/a398974ac7bf311dabef00d420f5ca8a/mp3-128/3790245420?p=0&ts=1782750169&t=7c2d56ac4af4a7ba286b3f3bd1dd07ae7fcfe278&token=1782750169_9d682bab35b5b40204400b1dd83ea69f8e28ef85",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1196,9 +1196,9 @@
           "numero": 12,
           "titulo": "Es ciencia ficción",
           "slug": "es_ciencia_ficcion",
-          "track_url": "https://upema.bandcamp.com/track/es-ciencia-ficci-n",
-          "download_url": "https://upema.bandcamp.com/track/es-ciencia-ficci-n?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/f11486f9c48c1a9474cc97cace24fb19/mp3-128/1274149708?p=0&ts=1782750169&t=0a78240aaba8c9fc795740b4a7b38530098540e4&token=1782750169_563ce919624c7bdecbf573018578df3d64e8ca12",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 168.653,
           "track_id": 1274149708,
           "fuentes_enlaces": [
@@ -1208,19 +1208,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/es-ciencia-ficci-n",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/es-ciencia-ficci-n?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/f11486f9c48c1a9474cc97cace24fb19/mp3-128/1274149708?p=0&ts=1782750169&t=0a78240aaba8c9fc795740b4a7b38530098540e4&token=1782750169_563ce919624c7bdecbf573018578df3d64e8ca12",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1231,9 +1231,9 @@
           "numero": 13,
           "titulo": "No tengo nada que ver",
           "slug": "no_tengo_nada_que_ver",
-          "track_url": "https://upema.bandcamp.com/track/no-tengo-nada-que-ver",
-          "download_url": "https://upema.bandcamp.com/track/no-tengo-nada-que-ver?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/5c6e1a20e83e0c60c35dad3007e5d8d1/mp3-128/1609020111?p=0&ts=1782750169&t=c8384266fc15d8b4eb4cf707b086f825c7b33b9b&token=1782750169_e788791dd73b8ee5bf3c857936e9a40bdbd21137",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 246.4,
           "track_id": 1609020111,
           "fuentes_enlaces": [
@@ -1243,19 +1243,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/no-tengo-nada-que-ver",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/no-tengo-nada-que-ver?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/5c6e1a20e83e0c60c35dad3007e5d8d1/mp3-128/1609020111?p=0&ts=1782750169&t=c8384266fc15d8b4eb4cf707b086f825c7b33b9b&token=1782750169_e788791dd73b8ee5bf3c857936e9a40bdbd21137",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1266,9 +1266,9 @@
           "numero": 14,
           "titulo": "Si yo fuera un poeta (piromanía)",
           "slug": "si_yo_fuera_un_poeta_piromania",
-          "track_url": "https://upema.bandcamp.com/track/si-yo-fuera-un-poeta-piroman-a",
-          "download_url": "https://upema.bandcamp.com/track/si-yo-fuera-un-poeta-piroman-a?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/e154e148eb5fdeaf8b1aba05a93866a4/mp3-128/594791070?p=0&ts=1782750169&t=1eaa7f314e377b36cc92d12705b8494905a1ee21&token=1782750169_99d532c5946a59f6d7ddbb6bb6e2578eab73ae1c",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 205.04,
           "track_id": 594791070,
           "fuentes_enlaces": [
@@ -1278,19 +1278,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/si-yo-fuera-un-poeta-piroman-a",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/si-yo-fuera-un-poeta-piroman-a?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/e154e148eb5fdeaf8b1aba05a93866a4/mp3-128/594791070?p=0&ts=1782750169&t=1eaa7f314e377b36cc92d12705b8494905a1ee21&token=1782750169_99d532c5946a59f6d7ddbb6bb6e2578eab73ae1c",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1302,9 +1302,9 @@
           "titulo": "¿Quién coño es Emilio Tuchi? (extra)",
           "slug": "quien_cono_es_emilio_tuchi_extra",
           "extra": true,
-          "track_url": "https://upema.bandcamp.com/track/qui-n-co-o-es-emilio-tuchi-extra",
-          "download_url": "https://upema.bandcamp.com/track/qui-n-co-o-es-emilio-tuchi-extra?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/f96f779271fc7f81bb493359bca8cc70/mp3-128/4027979210?p=0&ts=1782750169&t=9065e29c211579486d420d23fc113af28df365b0&token=1782750169_c9567c011e3c5998f1743dc0db9fc4e132b11d1e",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 180.72,
           "track_id": 4027979210,
           "fuentes_enlaces": [
@@ -1314,19 +1314,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/qui-n-co-o-es-emilio-tuchi-extra",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/qui-n-co-o-es-emilio-tuchi-extra?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/f96f779271fc7f81bb493359bca8cc70/mp3-128/4027979210?p=0&ts=1782750169&t=9065e29c211579486d420d23fc113af28df365b0&token=1782750169_c9567c011e3c5998f1743dc0db9fc4e132b11d1e",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1338,9 +1338,9 @@
           "titulo": "Fichar a Punset de director de marketing de Bimbo (extra)",
           "slug": "fichar_a_punset_de_director_de_marketing_de_bimbo_extra",
           "extra": true,
-          "track_url": "https://upema.bandcamp.com/track/fichar-a-punset-de-director-de-marketing-de-bimbo-extra",
-          "download_url": "https://upema.bandcamp.com/track/fichar-a-punset-de-director-de-marketing-de-bimbo-extra?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/62f9e0fd8d18c7ab36dd15169c4664d2/mp3-128/671623344?p=0&ts=1782750169&t=8b845f9c9612623e94810c3a308eaf09e25b79b2&token=1782750169_b3603c2ee029f8012428cdb6b8c97984cacd30db",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 185.907,
           "track_id": 671623344,
           "fuentes_enlaces": [
@@ -1350,19 +1350,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/fichar-a-punset-de-director-de-marketing-de-bimbo-extra",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/fichar-a-punset-de-director-de-marketing-de-bimbo-extra?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/62f9e0fd8d18c7ab36dd15169c4664d2/mp3-128/671623344?p=0&ts=1782750169&t=8b845f9c9612623e94810c3a308eaf09e25b79b2&token=1782750169_b3603c2ee029f8012428cdb6b8c97984cacd30db",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1374,9 +1374,9 @@
           "titulo": "Mi chica me dejó (extra)",
           "slug": "mi_chica_me_dejo_extra",
           "extra": true,
-          "track_url": "https://upema.bandcamp.com/track/mi-chica-me-dej-extra",
-          "download_url": "https://upema.bandcamp.com/track/mi-chica-me-dej-extra?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/a5daea3f542ec7cf5e05ae0168c7a68d/mp3-128/2258992389?p=0&ts=1782750169&t=859ee6afb8da3f7d8fe5c23de5924aa4b8e86561&token=1782750169_40e5ebd9e9ed3db4d9f68e211aef745dc8f0b439",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 166.027,
           "track_id": 2258992389,
           "fuentes_enlaces": [
@@ -1386,19 +1386,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/mi-chica-me-dej-extra",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/mi-chica-me-dej-extra?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/a5daea3f542ec7cf5e05ae0168c7a68d/mp3-128/2258992389?p=0&ts=1782750169&t=859ee6afb8da3f7d8fe5c23de5924aa4b8e86561&token=1782750169_40e5ebd9e9ed3db4d9f68e211aef745dc8f0b439",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1429,9 +1429,9 @@
           "numero": 1,
           "titulo": "La venganza de Miss Melilla",
           "slug": "la_venganza_de_miss_melilla",
-          "track_url": "https://upema.bandcamp.com/track/la-venganza-de-miss-melilla",
-          "download_url": "https://upema.bandcamp.com/track/la-venganza-de-miss-melilla?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/c53bc3f18d7b44a07e8119ff23cca081/mp3-128/3957268767?p=0&ts=1782749939&t=44e74bbaadf3a6ec100f313d378f3c2683ed891d&token=1782749939_89a852b23f5a8a12722fb9b9d4011702f7af9976",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 149.521,
           "track_id": 3957268767,
           "fuentes_enlaces": [
@@ -1441,19 +1441,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/la-venganza-de-miss-melilla",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/la-venganza-de-miss-melilla?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/c53bc3f18d7b44a07e8119ff23cca081/mp3-128/3957268767?p=0&ts=1782749939&t=44e74bbaadf3a6ec100f313d378f3c2683ed891d&token=1782749939_89a852b23f5a8a12722fb9b9d4011702f7af9976",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1464,12 +1464,12 @@
           "numero": 2,
           "titulo": "Las greñas de Bob",
           "slug": "las_grenas_de_bob",
-          "pingui_mp3_url": "http://pingui.net/fitxers/las_grenyas_de_bob.mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "pingui.net descargas",
-              "url": "http://pingui.net/fitxers/las_grenyas_de_bob.mp3",
+              "url": "",
               "estable": true,
               "seccion": "Obra Social - Originales y demos",
               "referencia": "Un Pingüino en mi Ascensor",
@@ -1480,19 +1480,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/las-gre-as-de-bob",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/las-gre-as-de-bob?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/890b490ef9f56d8ee4872d85aa5a6226/mp3-128/1878772717?p=0&ts=1782749939&t=8421e911467529b7c1e15ef1c98a61d76432e1a6&token=1782749939_b9696ad8ab0b95fa6d1bf5cc5b6dbe5329542f4d",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1501,9 +1501,9 @@
             "canciones_pingui_mp3",
             "sex_drugs_nasal_pop_bandcamp_html"
           ],
-          "track_url": "https://upema.bandcamp.com/track/las-gre-as-de-bob",
-          "download_url": "https://upema.bandcamp.com/track/las-gre-as-de-bob?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/890b490ef9f56d8ee4872d85aa5a6226/mp3-128/1878772717?p=0&ts=1782749939&t=8421e911467529b7c1e15ef1c98a61d76432e1a6&token=1782749939_b9696ad8ab0b95fa6d1bf5cc5b6dbe5329542f4d",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 202.313,
           "track_id": 1878772717,
           "letra": "Y el día en que murió Bob Marley\nencontraron en su pelo\nlos papeles de una Harley\ntres cruasanes y un buñuelo\ny cientos de especies distintas\nde insectos, algunas extintas\ntodo ello entre las greñas de Bob\nel que cantaba Could you be loved\nUn pianista yugoslavo\nque llevaba años perdido\nsiete gallinas, un pavo\ny un hueso para el cocido\ny una plantación de maría\nclaro, que eso todo el mundo lo sabía\ntodo ello entre las rastas de Bob\nel que cantaba Could you be loved\nUn calcetín de Fidel Castro\ny otro de Desmond Tutú\nde lo que no había ni rastro\nera de champú\nlos brazos de la Venus de Milo\ny la placa del Capitán Furilo\ntodo ello en la melena de Bob\nel que cantaba…\nCould you be loved\nAnd beloved\nNo, woman no cry\nI shot the sheriff\nBuffalo soldier, in the heart of America\nIs this love, is this love, is this love what I’m feeling\nCould you be, Could you be, Could you be loved?"
@@ -1512,12 +1512,12 @@
           "numero": 3,
           "titulo": "En ocasiones veo gaiteros",
           "slug": "en_ocasiones_veo_gaiteros",
-          "pingui_mp3_url": "http://pingui.net/fitxers/gaiteros.mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "pingui.net descargas",
-              "url": "http://pingui.net/fitxers/gaiteros.mp3",
+              "url": "",
               "estable": true,
               "seccion": "Maquetas",
               "referencia": "Un Pingüino en mi Ascensor",
@@ -1528,19 +1528,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/en-ocasiones-veo-gaiteros",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/en-ocasiones-veo-gaiteros?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/7922d37179c61cc165437ddfdfe5e5b1/mp3-128/2198905283?p=0&ts=1782749939&t=1f087771812346b2f5b80649f2db7f0a27702bee&token=1782749939_7fc24d74a9e2622c2693879f9952c0c0997bddbe",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1549,9 +1549,9 @@
             "canciones_pingui_mp3",
             "sex_drugs_nasal_pop_bandcamp_html"
           ],
-          "track_url": "https://upema.bandcamp.com/track/en-ocasiones-veo-gaiteros",
-          "download_url": "https://upema.bandcamp.com/track/en-ocasiones-veo-gaiteros?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/7922d37179c61cc165437ddfdfe5e5b1/mp3-128/2198905283?p=0&ts=1782749939&t=1f087771812346b2f5b80649f2db7f0a27702bee&token=1782749939_7fc24d74a9e2622c2693879f9952c0c0997bddbe",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 160.536,
           "track_id": 2198905283,
           "letra": "A mi no me asusta El silencio de los corderos\npero me acojono cuando veo gaiteros\nno he pasado miedo viendo The ring\npero Carlos Núñez me recuerda a Stephen King\nTengo que reconoceros\nque en ocasiones veo gaiteros\nNo importa si son gallegos o escoceses\no una agrupación de imitadores japoneses\nde un grupo celta o una banda militar\nen cuanto les oigo, me echo a temblar\nTengo que reconoceros\nque en ocasiones veo gaiteros\nY hay uno que tiene una gaita electrónica\nque suena como un cruce entre Darth Vader y una armónica\nhay que prepararse para la guerra\nquieren invadirnos y dominar la tierra\nTengo que reconoceros\nque en ocasiones veo gaiteros"
@@ -1560,9 +1560,9 @@
           "numero": 4,
           "titulo": "41 películas porno",
           "slug": "41_peliculas_porno",
-          "track_url": "https://upema.bandcamp.com/track/41-pel-culas-porno",
-          "download_url": "https://upema.bandcamp.com/track/41-pel-culas-porno?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/a33f3f1df3d3c008e25a7134e1642583/mp3-128/1119401912?p=0&ts=1782749939&t=99169fac7d72d41ca554f7dfe54540d3bf098ea5&token=1782749939_b54694091d19ad33eca5ecff7c9543c043d57870",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 289.319,
           "track_id": 1119401912,
           "fuentes_enlaces": [
@@ -1572,19 +1572,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/41-pel-culas-porno",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/41-pel-culas-porno?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/a33f3f1df3d3c008e25a7134e1642583/mp3-128/1119401912?p=0&ts=1782749939&t=99169fac7d72d41ca554f7dfe54540d3bf098ea5&token=1782749939_b54694091d19ad33eca5ecff7c9543c043d57870",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1595,9 +1595,9 @@
           "numero": 5,
           "titulo": "Me compré una vespa para parecer un mod, pero parezco un pijo",
           "slug": "me_compre_una_vespa_para_parecer_un_mod_pero_parezco_un_pijo",
-          "track_url": "https://upema.bandcamp.com/track/me-compr-una-vespa-para-parecerme-un-mod-pero-parezco-un-pijo",
-          "download_url": "https://upema.bandcamp.com/track/me-compr-una-vespa-para-parecerme-un-mod-pero-parezco-un-pijo?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/db9c243888a050ba433733693b1d975b/mp3-128/170416208?p=0&ts=1782749939&t=fbe0b8fa812e96073d1e7fc5840e19e77ba107e7&token=1782749939_72b34e22d75456b6583668b1be7ddd599c186d04",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 164.104,
           "track_id": 170416208,
           "fuentes_enlaces": [
@@ -1607,19 +1607,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/me-compr-una-vespa-para-parecerme-un-mod-pero-parezco-un-pijo",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/me-compr-una-vespa-para-parecerme-un-mod-pero-parezco-un-pijo?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/db9c243888a050ba433733693b1d975b/mp3-128/170416208?p=0&ts=1782749939&t=fbe0b8fa812e96073d1e7fc5840e19e77ba107e7&token=1782749939_72b34e22d75456b6583668b1be7ddd599c186d04",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1630,9 +1630,9 @@
           "numero": 6,
           "titulo": "No es el mejor momento para hacerse perroflauta",
           "slug": "no_es_el_mejor_momento_para_hacerse_perroflauta",
-          "track_url": "https://upema.bandcamp.com/track/no-es-el-mejor-momento-para-hacerse-perroflauta",
-          "download_url": "https://upema.bandcamp.com/track/no-es-el-mejor-momento-para-hacerse-perroflauta?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/d98f7ba51268e26ffe819cecee298bf5/mp3-128/2840858926?p=0&ts=1782749939&t=a69e575cf360e32f534fe0c1263ee269dbd9ebd2&token=1782749939_9355b2033533a1598d431b76a7004d2119d81cb2",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 255.687,
           "track_id": 2840858926,
           "fuentes_enlaces": [
@@ -1642,19 +1642,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/no-es-el-mejor-momento-para-hacerse-perroflauta",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/no-es-el-mejor-momento-para-hacerse-perroflauta?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/d98f7ba51268e26ffe819cecee298bf5/mp3-128/2840858926?p=0&ts=1782749939&t=a69e575cf360e32f534fe0c1263ee269dbd9ebd2&token=1782749939_9355b2033533a1598d431b76a7004d2119d81cb2",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1665,10 +1665,10 @@
           "numero": 7,
           "titulo": "Tú has sido fan de Glenn Medeiros",
           "slug": "tu_has_sido_fan_de_glenn_medeiros",
-          "track_url": "https://upema.bandcamp.com/track/t-has-sido-fan-de-glenn-medeiros",
-          "download_url": "https://upema.bandcamp.com/track/t-has-sido-fan-de-glenn-medeiros?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/9475ad53c9250f143ae30d7c09649c43/mp3-128/3466774345?p=0&ts=1782749939&t=ac642a7505e8da94ccf6eb29c688ebcaa120684d&token=1782749939_10a89e466c5330d4db2de63471a34a71e935dfe2",
-          "duracion_segundos": 170.0,
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
+          "duracion_segundos": 170,
           "track_id": 3466774345,
           "fuentes_enlaces": [
             "sex_drugs_nasal_pop_bandcamp_html"
@@ -1677,19 +1677,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/t-has-sido-fan-de-glenn-medeiros",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/t-has-sido-fan-de-glenn-medeiros?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/9475ad53c9250f143ae30d7c09649c43/mp3-128/3466774345?p=0&ts=1782749939&t=ac642a7505e8da94ccf6eb29c688ebcaa120684d&token=1782749939_10a89e466c5330d4db2de63471a34a71e935dfe2",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1700,9 +1700,9 @@
           "numero": 8,
           "titulo": "Peta Zetas",
           "slug": "peta_zetas",
-          "track_url": "https://upema.bandcamp.com/track/peta-zetas",
-          "download_url": "https://upema.bandcamp.com/track/peta-zetas?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/662a54717b65cad4bb2221ca5e6e0b98/mp3-128/803218506?p=0&ts=1782749939&t=499adebd52ee82f94badf6a28c90981abeeaa53a&token=1782749939_01cd43c2b93466d7204f7490917c9f3e38ebcb68",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 197.25,
           "track_id": 803218506,
           "fuentes_enlaces": [
@@ -1712,19 +1712,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/peta-zetas",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/peta-zetas?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/662a54717b65cad4bb2221ca5e6e0b98/mp3-128/803218506?p=0&ts=1782749939&t=499adebd52ee82f94badf6a28c90981abeeaa53a&token=1782749939_01cd43c2b93466d7204f7490917c9f3e38ebcb68",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1735,12 +1735,12 @@
           "numero": 9,
           "titulo": "Esta Navidad no debería haber piedad",
           "slug": "esta_navidad_no_deberia_haber_piedad",
-          "pingui_mp3_url": "http://pingui.net/fitxers/esta_navidad_no_deberia_haber_piedad.mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "pingui.net descargas",
-              "url": "http://pingui.net/fitxers/esta_navidad_no_deberia_haber_piedad.mp3",
+              "url": "",
               "estable": true,
               "seccion": "Obra Social - Originales y demos",
               "referencia": "Un Pingüino en mi Ascensor",
@@ -1751,19 +1751,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/esta-navidad-no-deber-a-haber-piedad",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/esta-navidad-no-deber-a-haber-piedad?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/c8b74a4d425e74b43ca5e79cdd0065b2/mp3-128/3286572802?p=0&ts=1782749939&t=9adbfc8428f23ceda1f90946f886993884222ab9&token=1782749939_4ff6b6efe62f84b054c5cd92c3bf31300718a6cf",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1772,9 +1772,9 @@
             "canciones_pingui_mp3",
             "sex_drugs_nasal_pop_bandcamp_html"
           ],
-          "track_url": "https://upema.bandcamp.com/track/esta-navidad-no-deber-a-haber-piedad",
-          "download_url": "https://upema.bandcamp.com/track/esta-navidad-no-deber-a-haber-piedad?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/c8b74a4d425e74b43ca5e79cdd0065b2/mp3-128/3286572802?p=0&ts=1782749939&t=9adbfc8428f23ceda1f90946f886993884222ab9&token=1782749939_4ff6b6efe62f84b054c5cd92c3bf31300718a6cf",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 173.125,
           "track_id": 3286572802,
           "letra": "Queridos Reyes Magos\n¿dónde está lo que os pedí?\nyo no quiero para nada\nesta basura de Wii.\n¿Dónde están los explosivos?\n¿dónde está el detonador?\nel uranio empobrecido\nno lo veo en el salón.\nHabéis frustrado el atentado\ncontra mi vecino de al lado,\nque me repite cada día\nque su casa es más guay que la mía,\nque su padre tiene más dinero,\nque él está en segundo y yo en primero.\nEsta navidad no debería haber piedad.\nMe porté como debía,\nmejor que mi prima Marta,\nyo creo que me merecía\nlo que os pedía en mi carta.\nYo no quiero un cuadro abstracto,\nni un camión hormigonera,\nsolo quiero un artefacto\nde fabricación casera.\nHabéis frustrado el atentado\ncontra mi vecino de al lado,\nque me repite cada día\nque su casa es más guay que la mía,\nque su padre tiene más dinero,\nque él está en segundo y yo en primero.\nEsta navidad no debería haber piedad.\nNo me van a joder vivo\ntres imbéciles de oriente,\ntengo un plan alternativo\nme voy arrancar un diente.\nComo el resto de los niños\ncreo en el ratoncito Pérez,\nque él al cambio de tus piños\nte trae siempre lo que quieres.\nNo frustrará el atentado\ncontra mi vecino de al lado,\n\nque me repite cada día\nque su casa es más guay que la mía,\nque su padre tiene más dinero,\nque él está en segundo y yo en primero.\nEsta navidad no debería haber piedad.\nNo debería haber piedad.\nNo debería haber piedad."
@@ -1783,9 +1783,9 @@
           "numero": 10,
           "titulo": "Es tanto lo que me has hecho llorar",
           "slug": "es_tanto_lo_que_me_has_hecho_llorar",
-          "track_url": "https://upema.bandcamp.com/track/es-tanto-lo-que-me-has-hecho-llorar",
-          "download_url": "https://upema.bandcamp.com/track/es-tanto-lo-que-me-has-hecho-llorar?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/0d020aa225162e3e84c53db363b8a75c/mp3-128/302697363?p=0&ts=1782749939&t=b64f16005203de1c28d987f5e7c697f7cd8dd3f0&token=1782749939_83274182e409d742aa6761326c8cb2d8d31c2347",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 203.375,
           "track_id": 302697363,
           "fuentes_enlaces": [
@@ -1795,19 +1795,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/es-tanto-lo-que-me-has-hecho-llorar",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/es-tanto-lo-que-me-has-hecho-llorar?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/0d020aa225162e3e84c53db363b8a75c/mp3-128/302697363?p=0&ts=1782749939&t=b64f16005203de1c28d987f5e7c697f7cd8dd3f0&token=1782749939_83274182e409d742aa6761326c8cb2d8d31c2347",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1818,10 +1818,10 @@
           "numero": 11,
           "titulo": "Emilia por Dios",
           "slug": "emilia_por_dios",
-          "track_url": "https://upema.bandcamp.com/track/emilia-por-dios",
-          "download_url": "https://upema.bandcamp.com/track/emilia-por-dios?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/bba64caccd89f8d7549e58e9ebe650d6/mp3-128/1509374135?p=0&ts=1782749939&t=9f70811ab164d6f0407ea9e1afcef0e88afe671b&token=1782749939_a373870d4bdfa807eba93d492e858b05f08215eb",
-          "duracion_segundos": 271.0,
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
+          "duracion_segundos": 271,
           "track_id": 1509374135,
           "fuentes_enlaces": [
             "sex_drugs_nasal_pop_bandcamp_html"
@@ -1830,19 +1830,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/emilia-por-dios",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/emilia-por-dios?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/bba64caccd89f8d7549e58e9ebe650d6/mp3-128/1509374135?p=0&ts=1782749939&t=9f70811ab164d6f0407ea9e1afcef0e88afe671b&token=1782749939_a373870d4bdfa807eba93d492e858b05f08215eb",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1853,9 +1853,9 @@
           "numero": 12,
           "titulo": "Trabajo mecánico",
           "slug": "trabajo_mecanico",
-          "track_url": "https://upema.bandcamp.com/track/trabajo-mec-nico",
-          "download_url": "https://upema.bandcamp.com/track/trabajo-mec-nico?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/5ae5c7b253d2ea92ff697656b3ffaecf/mp3-128/3260968329?p=0&ts=1782749939&t=7ecd25db12a4179b3b49d4fc5e218d4de3982789&token=1782749939_f874b97e9b94d860d16116019e33323451702bf8",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 235.75,
           "track_id": 3260968329,
           "fuentes_enlaces": [
@@ -1865,19 +1865,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/trabajo-mec-nico",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/trabajo-mec-nico?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/5ae5c7b253d2ea92ff697656b3ffaecf/mp3-128/3260968329?p=0&ts=1782749939&t=7ecd25db12a4179b3b49d4fc5e218d4de3982789&token=1782749939_f874b97e9b94d860d16116019e33323451702bf8",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -1888,12 +1888,12 @@
           "numero": 13,
           "titulo": "Yo secuestré a Natacha",
           "slug": "yo_secuestre_a_natacha",
-          "pingui_mp3_url": "http://pingui.net/fitxers/yo_secuestre_a_natacha.mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "pingui.net descargas",
-              "url": "http://pingui.net/fitxers/yo_secuestre_a_natacha.mp3",
+              "url": "",
               "estable": true,
               "seccion": "Obra Social - Originales y demos",
               "referencia": "The Ramones",
@@ -2607,7 +2607,7 @@
           "track_url": "https://upema.bandcamp.com/track/igual-que-un-cantante-en-una-prueba-de-sonido",
           "download_url": "https://upema.bandcamp.com/track/igual-que-un-cantante-en-una-prueba-de-sonido?action=download",
           "mp3_128_url_temporal": "https://t4.bcbits.com/stream/32d27f12f9c5c0a4e700e8c29c70462b/mp3-128/1933257119?p=0&ts=1782749801&t=c19d744ae688638b3a186a3e3eccfd18c8438257&token=1782749801_6316c00b3088cdbb7e1c431ca7d27fbd9db80968",
-          "duracion_segundos": 168.0,
+          "duracion_segundos": 168,
           "track_id": 1933257119,
           "fuentes_enlaces": [
             "fascinante_universo_vol1_bandcamp_html"
@@ -2827,9 +2827,9 @@
           "numero": 1,
           "titulo": "Asaltar El Capitolio",
           "slug": "asaltar_el_capitolio",
-          "track_url": "https://upema.bandcamp.com/track/asaltar-el-capitolio",
-          "download_url": "https://upema.bandcamp.com/track/asaltar-el-capitolio?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/1e5c8aac8bc9ae0e5ac81dc1b2fd29c4/mp3-128/2738182173?p=0&ts=1782686688&t=6e5fef626be970d3e35af039d5d7070c378f81b8&token=1782686688_b04a1e60e4b807fa9950161f3ec41fd2d31d6f1e",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 133.213,
           "track_id": 2738182173,
           "fuentes_enlaces": [
@@ -2840,26 +2840,26 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/asaltar-el-capitolio",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/asaltar-el-capitolio?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/1e5c8aac8bc9ae0e5ac81dc1b2fd29c4/mp3-128/2738182173?p=0&ts=1782686688&t=6e5fef626be970d3e35af039d5d7070c378f81b8&token=1782686688_b04a1e60e4b807fa9950161f3ec41fd2d31d6f1e",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             },
             {
               "tipo": "mp3",
               "fuente": "pingui.net descargas",
-              "url": "http://pingui.net/fitxers/asaltar_el_capitolio.mp3",
+              "url": "",
               "estable": true,
               "seccion": "Maquetas",
               "referencia": "Un Pingüino en mi Ascensor",
@@ -2868,16 +2868,16 @@
               "imagen_alt": "Asaltar el Capitolio"
             }
           ],
-          "pingui_mp3_url": "http://pingui.net/fitxers/asaltar_el_capitolio.mp3",
+          "pingui_mp3_url": "",
           "letra": "Me pongo una gorra de la Caja Rural\ny un vestido de Fallera\nunas botas de Esquimal\ny una camisa de bolera\nUn chándal del Decathlon\ny un casco con pincho Prusiano\nun abrigo de visón\ny sandalias de Romano\nY me voy, me voy, me voy\na asaltar el Capitolio\nY me voy, me voy, me voy, me voy\na asaltar el Capitolio\nUna camiseta de Manolo Escobar\ny una gorra de la Gestapo\nunas gafas de esquiar\ny un pañuelo de chulapo\nUn corpiño medieval\ny un pantalón de ciclismo\ny si no voy todo de Desigual\nque viene a ser lo mismo\nY me voy, me voy, me voy\na asaltar el Capitolio\nY me voy, me voy, me voy, me voy\na asaltar el Capitolio\nCariño, ¿qué me pongo?\nchanclas y bañador\nun sombrero hongo\nlos otros van siempre mejor\nUn disfraz de Dartañán\no mejor de Manolete\nde Mickey Mouse, de Peter Pan\nde Tarzán o de Chanquete\nY me voy, me voy, me voy\na asaltar el Capitolio\nY me voy, me voy, me voy, me voy\na asaltar el Capitolio"
         },
         {
           "numero": 2,
           "titulo": "Cada Noche Me Suicido",
           "slug": "cada_noche_me_suicido",
-          "track_url": "https://upema.bandcamp.com/track/cada-noche-me-suicido",
-          "download_url": "https://upema.bandcamp.com/track/cada-noche-me-suicido?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/7ae9c526020785acce0043c70e454365/mp3-128/4225360547?p=0&ts=1782686688&t=7ae1476c639000e2125580600d5e196ab673e68c&token=1782686688_6821207d8cc7b8bd10ef6803c63406cc6b0cbc8c",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 178.213,
           "track_id": 4225360547,
           "fuentes_enlaces": [
@@ -2887,19 +2887,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/cada-noche-me-suicido",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/cada-noche-me-suicido?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/7ae9c526020785acce0043c70e454365/mp3-128/4225360547?p=0&ts=1782686688&t=7ae1476c639000e2125580600d5e196ab673e68c&token=1782686688_6821207d8cc7b8bd10ef6803c63406cc6b0cbc8c",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -2910,9 +2910,9 @@
           "numero": 3,
           "titulo": "Asintomático",
           "slug": "asintomatico",
-          "track_url": "https://upema.bandcamp.com/track/asintom-tico-2",
-          "download_url": "https://upema.bandcamp.com/track/asintom-tico-2?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/41bb6b442531500d055380087907b3cb/mp3-128/953032448?p=0&ts=1782686688&t=257f7739c5517d8d7dc2dab6658bc290366d2a56&token=1782686688_70bd681ac864d2e9c4d803596153480bc469b561",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 177.133,
           "track_id": 953032448,
           "fuentes_enlaces": [
@@ -2922,19 +2922,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/asintom-tico-2",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/asintom-tico-2?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/41bb6b442531500d055380087907b3cb/mp3-128/953032448?p=0&ts=1782686688&t=257f7739c5517d8d7dc2dab6658bc290366d2a56&token=1782686688_70bd681ac864d2e9c4d803596153480bc469b561",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -2945,9 +2945,9 @@
           "numero": 4,
           "titulo": "Hace Sol Y Es Viernes",
           "slug": "hace_sol_y_es_viernes",
-          "track_url": "https://upema.bandcamp.com/track/hace-sol-y-es-viernes",
-          "download_url": "https://upema.bandcamp.com/track/hace-sol-y-es-viernes?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/3bdd474c56797ab975aee30c690c8c57/mp3-128/1978114944?p=0&ts=1782686688&t=5ca021608230e59dc5e8fcd81ac8510d0d6f0164&token=1782686688_8fe1a7331d1f1b74eba11fac9625ab81ee66f0f4",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 174.893,
           "track_id": 1978114944,
           "fuentes_enlaces": [
@@ -2957,19 +2957,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/hace-sol-y-es-viernes",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/hace-sol-y-es-viernes?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/3bdd474c56797ab975aee30c690c8c57/mp3-128/1978114944?p=0&ts=1782686688&t=5ca021608230e59dc5e8fcd81ac8510d0d6f0164&token=1782686688_8fe1a7331d1f1b74eba11fac9625ab81ee66f0f4",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -2980,9 +2980,9 @@
           "numero": 5,
           "titulo": "¿Por Qué Ya No Salgo Nunca En El Hola?",
           "slug": "por_que_ya_no_salgo_nunca_en_el_hola",
-          "track_url": "https://upema.bandcamp.com/track/por-qu-ya-no-salgo-nunca-en-el-hola",
-          "download_url": "https://upema.bandcamp.com/track/por-qu-ya-no-salgo-nunca-en-el-hola?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/23b13d42aac41781a8ea2e73ab8418e1/mp3-128/1725603727?p=0&ts=1782686688&t=22ea899d7f4c69e535700fe9143af64fba11b429&token=1782686688_aed1dcb652f4cae296b41af17cef788d8cb80532",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 185.92,
           "track_id": 1725603727,
           "fuentes_enlaces": [
@@ -2992,19 +2992,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/por-qu-ya-no-salgo-nunca-en-el-hola",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/por-qu-ya-no-salgo-nunca-en-el-hola?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/23b13d42aac41781a8ea2e73ab8418e1/mp3-128/1725603727?p=0&ts=1782686688&t=22ea899d7f4c69e535700fe9143af64fba11b429&token=1782686688_aed1dcb652f4cae296b41af17cef788d8cb80532",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -3015,9 +3015,9 @@
           "numero": 6,
           "titulo": "Los Malos Te Gustan Más",
           "slug": "los_malos_te_gustan_mas",
-          "track_url": "https://upema.bandcamp.com/track/los-malos-te-gustan-m-s",
-          "download_url": "https://upema.bandcamp.com/track/los-malos-te-gustan-m-s?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/f4587aac1e901dd518503620b9ea6431/mp3-128/2117433627?p=0&ts=1782686688&t=a9a0f05eba3a4067564cadec8cda2b41ff7ec515&token=1782686688_bf160eca0e2e0d93a71633f234fc751cc129ba96",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 173.293,
           "track_id": 2117433627,
           "fuentes_enlaces": [
@@ -3027,19 +3027,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/los-malos-te-gustan-m-s",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/los-malos-te-gustan-m-s?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/f4587aac1e901dd518503620b9ea6431/mp3-128/2117433627?p=0&ts=1782686688&t=a9a0f05eba3a4067564cadec8cda2b41ff7ec515&token=1782686688_bf160eca0e2e0d93a71633f234fc751cc129ba96",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -3050,9 +3050,9 @@
           "numero": 7,
           "titulo": "Súper Gilipollas",
           "slug": "super_gilipollas",
-          "track_url": "https://upema.bandcamp.com/track/s-per-gilipollas",
-          "download_url": "https://upema.bandcamp.com/track/s-per-gilipollas?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/71340e398ef50523ede45f67a0b2d346/mp3-128/2208757820?p=0&ts=1782686688&t=c938a99e646820e0e598c2783587363a9d027baa&token=1782686688_2bfb90342f76f58825b42fff9c49ef42b0f8f976",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 170.64,
           "track_id": 2208757820,
           "fuentes_enlaces": [
@@ -3062,19 +3062,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/s-per-gilipollas",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/s-per-gilipollas?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/71340e398ef50523ede45f67a0b2d346/mp3-128/2208757820?p=0&ts=1782686688&t=c938a99e646820e0e598c2783587363a9d027baa&token=1782686688_2bfb90342f76f58825b42fff9c49ef42b0f8f976",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -3085,9 +3085,9 @@
           "numero": 8,
           "titulo": "Yo Quiero Que Me Llames tú, Pero Solo Me Llama Vodafón",
           "slug": "yo_quiero_que_me_llames_tu_pero_solo_me_llama_vodafon",
-          "track_url": "https://upema.bandcamp.com/track/yo-quiero-que-me-llames-t-pero-solo-me-llama-vodaf-n",
-          "download_url": "https://upema.bandcamp.com/track/yo-quiero-que-me-llames-t-pero-solo-me-llama-vodaf-n?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/7ff5b72457eb77eb6e8271a0fdac45f4/mp3-128/1928543585?p=0&ts=1782686688&t=52125ffae1f60a0e752bdb07afb1efc493634f1d&token=1782686688_406a26e003e8d27ea2332b9897b24bfeff8d84c2",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 111.987,
           "track_id": 1928543585,
           "fuentes_enlaces": [
@@ -3097,19 +3097,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/yo-quiero-que-me-llames-t-pero-solo-me-llama-vodaf-n",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/yo-quiero-que-me-llames-t-pero-solo-me-llama-vodaf-n?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/7ff5b72457eb77eb6e8271a0fdac45f4/mp3-128/1928543585?p=0&ts=1782686688&t=52125ffae1f60a0e752bdb07afb1efc493634f1d&token=1782686688_406a26e003e8d27ea2332b9897b24bfeff8d84c2",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -3120,9 +3120,9 @@
           "numero": 9,
           "titulo": "Qué Fue De Aquella Tía Que Buscaba A Jacq's?",
           "slug": "que_fue_de_aquella_tia_que_buscaba_a_jacq_s",
-          "track_url": "https://upema.bandcamp.com/track/qu-fue-de-aquella-t-a-que-buscaba-a-jacqs",
-          "download_url": "https://upema.bandcamp.com/track/qu-fue-de-aquella-t-a-que-buscaba-a-jacqs?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/8b0096abf09d46f4bd388c0240cb5c95/mp3-128/3057074766?p=0&ts=1782686688&t=5f8f6138d3d8fb4e46d3f953a66fe8d40c175311&token=1782686688_7be34dc1874942ebd97686876506e19a8b16e01c",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 160.48,
           "track_id": 3057074766,
           "fuentes_enlaces": [
@@ -3132,19 +3132,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/qu-fue-de-aquella-t-a-que-buscaba-a-jacqs",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/qu-fue-de-aquella-t-a-que-buscaba-a-jacqs?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/8b0096abf09d46f4bd388c0240cb5c95/mp3-128/3057074766?p=0&ts=1782686688&t=5f8f6138d3d8fb4e46d3f953a66fe8d40c175311&token=1782686688_7be34dc1874942ebd97686876506e19a8b16e01c",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -3155,9 +3155,9 @@
           "numero": 10,
           "titulo": "Como Un Calcetín Desparejado",
           "slug": "como_un_calcetin_desparejado",
-          "track_url": "https://upema.bandcamp.com/track/como-un-calcet-n-desparejado",
-          "download_url": "https://upema.bandcamp.com/track/como-un-calcet-n-desparejado?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/03d4d6f41beae2a2adbafd28a54539c5/mp3-128/2528567411?p=0&ts=1782686688&t=6df2db95a4804551c4d109701cfa8f813f0a517c&token=1782686688_d8620e01bb06b7de6276f9f559dca51b46c6772f",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 143.107,
           "track_id": 2528567411,
           "fuentes_enlaces": [
@@ -3167,19 +3167,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/como-un-calcet-n-desparejado",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/como-un-calcet-n-desparejado?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/03d4d6f41beae2a2adbafd28a54539c5/mp3-128/2528567411?p=0&ts=1782686688&t=6df2db95a4804551c4d109701cfa8f813f0a517c&token=1782686688_d8620e01bb06b7de6276f9f559dca51b46c6772f",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -3190,9 +3190,9 @@
           "numero": 11,
           "titulo": "¿Qué Tiene Él Que No Tenga Yo?",
           "slug": "que_tiene_el_que_no_tenga_yo",
-          "track_url": "https://upema.bandcamp.com/track/qu-tiene-l-que-no-tenga-yo",
-          "download_url": "https://upema.bandcamp.com/track/qu-tiene-l-que-no-tenga-yo?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/1b911348c85f44185cd2f411ca9fbf8c/mp3-128/1783785746?p=0&ts=1782686688&t=1fc31cf6c052074bf20929b79860264835087976&token=1782686688_0f179a55708e569417d23e1210b9184903828127",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 147.027,
           "track_id": 1783785746,
           "fuentes_enlaces": [
@@ -3202,19 +3202,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/qu-tiene-l-que-no-tenga-yo",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/qu-tiene-l-que-no-tenga-yo?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/1b911348c85f44185cd2f411ca9fbf8c/mp3-128/1783785746?p=0&ts=1782686688&t=1fc31cf6c052074bf20929b79860264835087976&token=1782686688_0f179a55708e569417d23e1210b9184903828127",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -3225,9 +3225,9 @@
           "numero": 12,
           "titulo": "Negacionista De Ti",
           "slug": "negacionista_de_ti",
-          "track_url": "https://upema.bandcamp.com/track/negacionista-de-ti",
-          "download_url": "https://upema.bandcamp.com/track/negacionista-de-ti?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/26ad743670b62d1249265ac21fc93825/mp3-128/4259138969?p=0&ts=1782686688&t=47c92b34b78a2784c8669ef38954d51e8a50eca4&token=1782686688_57b0df6f30b99ce0ab7c187d915bd39cea3ed3b4",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 83.4667,
           "track_id": 4259138969,
           "fuentes_enlaces": [
@@ -3237,19 +3237,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/negacionista-de-ti",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/negacionista-de-ti?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/26ad743670b62d1249265ac21fc93825/mp3-128/4259138969?p=0&ts=1782686688&t=47c92b34b78a2784c8669ef38954d51e8a50eca4&token=1782686688_57b0df6f30b99ce0ab7c187d915bd39cea3ed3b4",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -3260,9 +3260,9 @@
           "numero": 13,
           "titulo": "Aquí El Astronauta García",
           "slug": "aqui_el_astronauta_garcia",
-          "track_url": "https://upema.bandcamp.com/track/aqu-el-astronauta-garc-a",
-          "download_url": "https://upema.bandcamp.com/track/aqu-el-astronauta-garc-a?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/e0c60e5dbeecce116e536ade8f801288/mp3-128/3821232909?p=0&ts=1782686688&t=822c54f7c1fa8e72c3b9238bf436e83ea738db7e&token=1782686688_e0dde35d4bfe19af2dfdefc34b66f4c86724c750",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 252.493,
           "track_id": 3821232909,
           "fuentes_enlaces": [
@@ -3272,19 +3272,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/aqu-el-astronauta-garc-a",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/aqu-el-astronauta-garc-a?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/e0c60e5dbeecce116e536ade8f801288/mp3-128/3821232909?p=0&ts=1782686688&t=822c54f7c1fa8e72c3b9238bf436e83ea738db7e&token=1782686688_e0dde35d4bfe19af2dfdefc34b66f4c86724c750",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -3295,9 +3295,9 @@
           "numero": 14,
           "titulo": "Amor Naufragado",
           "slug": "amor_naufragado",
-          "track_url": "https://upema.bandcamp.com/track/amor-naufragado",
-          "download_url": "https://upema.bandcamp.com/track/amor-naufragado?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/9300515fafcacc8fa71f6b8a8bd5b2d6/mp3-128/3269200864?p=0&ts=1782686688&t=210bab9505a097799e53f4ebe66f79f7873da6b4&token=1782686688_0f373e785c8de41d153419341d098da36b0e84fa",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 198.5,
           "track_id": 3269200864,
           "fuentes_enlaces": [
@@ -3307,19 +3307,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/amor-naufragado",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/amor-naufragado?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/9300515fafcacc8fa71f6b8a8bd5b2d6/mp3-128/3269200864?p=0&ts=1782686688&t=210bab9505a097799e53f4ebe66f79f7873da6b4&token=1782686688_0f373e785c8de41d153419341d098da36b0e84fa",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -3329,9 +3329,9 @@
           "numero": 15,
           "titulo": "El Romance De La Mesita Lack",
           "slug": "el_romance_de_la_mesita_lack",
-          "track_url": "https://upema.bandcamp.com/track/el-romance-de-la-mesita-lack",
-          "download_url": "https://upema.bandcamp.com/track/el-romance-de-la-mesita-lack?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/d750b0f6b7ae54dd5b183020c874ddf5/mp3-128/3231590687?p=0&ts=1782686688&t=0f2c3b1687836267cb5632c0f85331e0f5bce84f&token=1782686688_c195ba1850ce9f2786cfa5c3959f06eaf924de85",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 282.5,
           "track_id": 3231590687,
           "fuentes_enlaces": [
@@ -3341,19 +3341,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/el-romance-de-la-mesita-lack",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/el-romance-de-la-mesita-lack?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/d750b0f6b7ae54dd5b183020c874ddf5/mp3-128/3231590687?p=0&ts=1782686688&t=0f2c3b1687836267cb5632c0f85331e0f5bce84f&token=1782686688_c195ba1850ce9f2786cfa5c3959f06eaf924de85",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming; puede caducar."
             }
@@ -3374,9 +3374,9 @@
           "numero": 1,
           "titulo": "La Banda De Ernesto (Feat. Emilio Sancho)",
           "slug": "la_banda_de_ernesto_feat_emilio_sancho",
-          "track_url": "https://upema.bandcamp.com/track/la-banda-de-ernesto-feat-emilio-sancho",
-          "download_url": "https://upema.bandcamp.com/track/la-banda-de-ernesto-feat-emilio-sancho?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/35e36608c5b8f440cabfceadf85f212b/mp3-128/508915543?p=0&ts=1782749434&t=3820816a9d096d5ae35226299cdbd563066e3f84&token=1782749434_1306a27f2e242e508ac0e29c6450770647fc86f3",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 164.228,
           "track_id": 508915543,
           "fuentes_enlaces": [
@@ -3386,19 +3386,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/la-banda-de-ernesto-feat-emilio-sancho",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/la-banda-de-ernesto-feat-emilio-sancho?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/35e36608c5b8f440cabfceadf85f212b/mp3-128/508915543?p=0&ts=1782749434&t=3820816a9d096d5ae35226299cdbd563066e3f84&token=1782749434_1306a27f2e242e508ac0e29c6450770647fc86f3",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -3408,9 +3408,9 @@
           "numero": 2,
           "titulo": "Venganza En El Hipermercado",
           "slug": "venganza_en_el_hipermercado",
-          "track_url": "https://upema.bandcamp.com/track/venganza-en-el-hipermercado",
-          "download_url": "https://upema.bandcamp.com/track/venganza-en-el-hipermercado?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/88eea03a1f9a8b1ac1e92f73ba423a62/mp3-128/2525048096?p=0&ts=1782749434&t=b6126a4995300d5372fa92f4f020aec167838f97&token=1782749434_f6e96d8a220f5b4a99b472ed587ebc36d898a652",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 154.587,
           "track_id": 2525048096,
           "fuentes_enlaces": [
@@ -3420,19 +3420,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/venganza-en-el-hipermercado",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/venganza-en-el-hipermercado?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/88eea03a1f9a8b1ac1e92f73ba423a62/mp3-128/2525048096?p=0&ts=1782749434&t=b6126a4995300d5372fa92f4f020aec167838f97&token=1782749434_f6e96d8a220f5b4a99b472ed587ebc36d898a652",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -3442,9 +3442,9 @@
           "numero": 3,
           "titulo": "La Criatura En Mi Nevera",
           "slug": "la_criatura_en_mi_nevera",
-          "track_url": "https://upema.bandcamp.com/track/la-criatura-en-mi-nevera",
-          "download_url": "https://upema.bandcamp.com/track/la-criatura-en-mi-nevera?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/6306b03d13211bfe15e6ee022d14faed/mp3-128/155386074?p=0&ts=1782749434&t=9fa44640e1e0363934a117eb59f9c7a95310e04d&token=1782749434_3718044cbea0eeb2adb23f8c27252c7a1815ba33",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 140.124,
           "track_id": 155386074,
           "fuentes_enlaces": [
@@ -3454,19 +3454,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/la-criatura-en-mi-nevera",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/la-criatura-en-mi-nevera?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/6306b03d13211bfe15e6ee022d14faed/mp3-128/155386074?p=0&ts=1782749434&t=9fa44640e1e0363934a117eb59f9c7a95310e04d&token=1782749434_3718044cbea0eeb2adb23f8c27252c7a1815ba33",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -3476,9 +3476,9 @@
           "numero": 4,
           "titulo": "Ataque Efectivo De La U.R.S.S.",
           "slug": "ataque_efectivo_de_la_u_r_s_s",
-          "track_url": "https://upema.bandcamp.com/track/ataque-efectivo-de-la-u-r-s-s",
-          "download_url": "https://upema.bandcamp.com/track/ataque-efectivo-de-la-u-r-s-s?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/af3e4c26bacc757852ad298d289583c9/mp3-128/3535384402?p=0&ts=1782749434&t=ecbe71cfa6c59e6152bcf59168ecaf57e06248ed&token=1782749434_3b08e765e6d3b2cd875e39f6cc02e4fa531b6719",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 110.985,
           "track_id": 3535384402,
           "fuentes_enlaces": [
@@ -3488,19 +3488,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/ataque-efectivo-de-la-u-r-s-s",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/ataque-efectivo-de-la-u-r-s-s?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/af3e4c26bacc757852ad298d289583c9/mp3-128/3535384402?p=0&ts=1782749434&t=ecbe71cfa6c59e6152bcf59168ecaf57e06248ed&token=1782749434_3b08e765e6d3b2cd875e39f6cc02e4fa531b6719",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -3510,9 +3510,9 @@
           "numero": 5,
           "titulo": "Nadie Me Quiere Besar",
           "slug": "nadie_me_quiere_besar",
-          "track_url": "https://upema.bandcamp.com/track/nadie-me-quiere-besar",
-          "download_url": "https://upema.bandcamp.com/track/nadie-me-quiere-besar?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/f9064ffab33d486429333c1c7109eaa0/mp3-128/317428250?p=0&ts=1782749434&t=a11641cc2eef7cc1fd9718de810971ad24d94582&token=1782749434_207033a91ea75734cba38ef9d592c143c84d0bc7",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 185.547,
           "track_id": 317428250,
           "fuentes_enlaces": [
@@ -3522,19 +3522,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/nadie-me-quiere-besar",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/nadie-me-quiere-besar?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/f9064ffab33d486429333c1c7109eaa0/mp3-128/317428250?p=0&ts=1782749434&t=a11641cc2eef7cc1fd9718de810971ad24d94582&token=1782749434_207033a91ea75734cba38ef9d592c143c84d0bc7",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -3544,9 +3544,9 @@
           "numero": 6,
           "titulo": "Billy Joe Presidente",
           "slug": "billy_joe_presidente",
-          "track_url": "https://upema.bandcamp.com/track/billy-joe-presidente",
-          "download_url": "https://upema.bandcamp.com/track/billy-joe-presidente?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/6da43e06840007bb100ed02364254063/mp3-128/2264893575?p=0&ts=1782749434&t=1d82d688ab8389b5a8f49d5d112771e2516eb124&token=1782749434_1fa16a7aedea38873ef7444b85e7cfbf598eb3fd",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 174.941,
           "track_id": 2264893575,
           "fuentes_enlaces": [
@@ -3556,19 +3556,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/billy-joe-presidente",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/billy-joe-presidente?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/6da43e06840007bb100ed02364254063/mp3-128/2264893575?p=0&ts=1782749434&t=1d82d688ab8389b5a8f49d5d112771e2516eb124&token=1782749434_1fa16a7aedea38873ef7444b85e7cfbf598eb3fd",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }
@@ -3578,9 +3578,9 @@
           "numero": 7,
           "titulo": "La Banda De Ernesto (los frikis de la ladera mix)",
           "slug": "la_banda_de_ernesto_los_frikis_de_la_ladera_mix",
-          "track_url": "https://upema.bandcamp.com/track/la-banda-de-ernesto-los-frikis-de-la-ladera-mix",
-          "download_url": "https://upema.bandcamp.com/track/la-banda-de-ernesto-los-frikis-de-la-ladera-mix?action=download",
-          "mp3_128_url_temporal": "https://t4.bcbits.com/stream/cc4f7c81e3755a7d84edff738a491114/mp3-128/2269436361?p=0&ts=1782749434&t=410c3c2d51158d57719df6e3bd268b3aa498ed57&token=1782749434_dc586e3920e2e48bec36cffe16dc2569940b4ae7",
+          "track_url": "",
+          "download_url": "",
+          "mp3_128_url_temporal": "",
           "duracion_segundos": 161.014,
           "track_id": 2269436361,
           "fuentes_enlaces": [
@@ -3590,19 +3590,19 @@
             {
               "tipo": "track",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/la-banda-de-ernesto-los-frikis-de-la-ladera-mix",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "download",
               "fuente": "Bandcamp",
-              "url": "https://upema.bandcamp.com/track/la-banda-de-ernesto-los-frikis-de-la-ladera-mix?action=download",
+              "url": "",
               "estable": true
             },
             {
               "tipo": "mp3-128",
               "fuente": "Bandcamp",
-              "url": "https://t4.bcbits.com/stream/cc4f7c81e3755a7d84edff738a491114/mp3-128/2269436361?p=0&ts=1782749434&t=410c3c2d51158d57719df6e3bd268b3aa498ed57&token=1782749434_dc586e3920e2e48bec36cffe16dc2569940b4ae7",
+              "url": "",
               "estable": false,
               "nota": "URL temporal de streaming extraída del HTML de Bandcamp; puede caducar."
             }

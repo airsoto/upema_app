@@ -18,7 +18,7 @@ final class CatalogStore: ObservableObject {
             let data = try Data(contentsOf: url)
             let decoded = try JSONDecoder().decode(Discography.self, from: data)
             artist = decoded.artista
-            albums = decoded.albumes.map { album in
+            let preparedAlbums = decoded.albumes.map { album in
                 let songs = album.canciones.map { raw in
                     var song = raw
                     song.albumTitle = album.titulo
@@ -28,6 +28,19 @@ final class CatalogStore: ObservableObject {
                 }
                 return Album(titulo: album.titulo, anio: album.anio, sello: album.sello,
                              tipo: album.tipo, portadaURL: album.portadaURL, canciones: songs)
+            }
+            let featuredOrder = ["Concierto", "Maquetas", "Libro de letras"]
+            albums = preparedAlbums.sorted { lhs, rhs in
+                let lhsFeatured = featuredOrder.firstIndex(of: lhs.titulo)
+                let rhsFeatured = featuredOrder.firstIndex(of: rhs.titulo)
+                switch (lhsFeatured, rhsFeatured) {
+                case let (left?, right?): return left < right
+                case (_?, nil): return true
+                case (nil, _?): return false
+                case (nil, nil):
+                    if lhs.anio != rhs.anio { return (lhs.anio ?? .max) < (rhs.anio ?? .max) }
+                    return lhs.titulo.localizedCaseInsensitiveCompare(rhs.titulo) == .orderedAscending
+                }
             }
             looseSongs = decoded.cancionesSueltas.map(\.asSong)
         } catch {

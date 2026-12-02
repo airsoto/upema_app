@@ -4,10 +4,11 @@ struct HistoryView: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 22) {
-                ZStack {
-                    RoundedRectangle(cornerRadius: 28).fill(LinearGradient(colors: [.upemaOrange, .black], startPoint: .topLeading, endPoint: .bottomTrailing))
-                    Image(systemName: "person.2.wave.2.fill").font(.system(size: 85)).foregroundStyle(.white.opacity(0.9))
-                }.frame(height: 210)
+                Image("HistoryHero")
+                    .resizable()
+                    .scaledToFit()
+                    .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+                    .accessibilityLabel("José Luis Moro y Mario Gil, integrantes de Un Pingüino En Mi Ascensor")
                 Text("Desde Madrid, 1985").font(.largeTitle.bold())
                 Text("Un Pingüino en mi Ascensor (UPEMA) es un grupo español de pop electrónico e irreverente formado en Madrid en 1985 por José Luis Moro, al que pronto se unió Mario Gil como productor y segundo integrante del dúo.")
                     .font(.title3).lineSpacing(7)
@@ -15,12 +16,18 @@ struct HistoryView: View {
                 Link(destination: URL(string: "https://en.wikipedia.org/wiki/Un_Ping%C3%BCino_en_mi_Ascensor")!) {
                     Label("Leer más en Wikipedia", systemImage: "arrow.up.right.square")
                 }
-                Text("Las carátulas, letras y enlaces de audio proceden del catálogo facilitado con este proyecto. Los audios siguen alojados en sus fuentes originales.")
-                    .font(.footnote).foregroundStyle(.secondary)
+                Divider()
+                VStack(alignment: .leading, spacing: 10) {
+                    Text("Desarrollado por: Angel Soto.")
+                    Text("Con autorización de Un Pingüino En Mi Ascensor (Jose Luis Moro & Mario Gil).")
+                    Text("Todos los derechos de la aplicación y de su contenido pertenecen a Un Pingüino En Mi Ascensor. Yo sólo me he divertido haciéndola.")
+                }
+                .font(.footnote)
+                .foregroundStyle(.secondary)
+                .lineSpacing(3)
             }.padding()
         }
         .background(Color.black)
         .navigationTitle("Historia")
     }
 }
-

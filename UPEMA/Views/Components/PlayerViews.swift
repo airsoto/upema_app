@@ -12,7 +12,11 @@ struct MiniPlayer: View {
                             .frame(width: proxy.size.width * progress, height: 2)
                     }.frame(height: 2)
                     HStack(spacing: 11) {
-                        ArtworkView(urlString: song.artworkURL, size: 45, cornerRadius: 8)
+                        AnimatedGIFView(resourceName: "PlayerCassette", isAnimating: player.isPlaying)
+                            .frame(width: 66, height: 39)
+                            .clipShape(RoundedRectangle(cornerRadius: 7, style: .continuous))
+                            .overlay(RoundedRectangle(cornerRadius: 7).stroke(.white.opacity(0.12)))
+                            .accessibilityHidden(true)
                         VStack(alignment: .leading, spacing: 2) {
                             Text(song.titulo).font(.subheadline.weight(.semibold)).lineLimit(1)
                             Text(song.albumTitle).font(.caption).foregroundStyle(.secondary).lineLimit(1)
@@ -56,8 +60,16 @@ struct FullPlayerView: View {
                     VStack(spacing: 24) {
                         Spacer(minLength: 10)
                         ArtworkView(urlString: song.artworkURL, cornerRadius: 26)
-                            .frame(maxWidth: 370).shadow(color: .black.opacity(0.55), radius: 30, y: 18)
+                            .frame(width: 210, height: 210)
+                            .shadow(color: .black.opacity(0.55), radius: 30, y: 18)
+                        AnimatedGIFView(resourceName: "PlayerCassette", isAnimating: player.isPlaying)
+                            .aspectRatio(500.0 / 293.0, contentMode: .fit)
+                            .frame(maxWidth: 300)
+                            .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
+                            .overlay(RoundedRectangle(cornerRadius: 18).stroke(.white.opacity(0.14)))
+                            .shadow(color: .black.opacity(0.45), radius: 18, y: 10)
                             .padding(.horizontal, 28)
+                            .accessibilityLabel(player.isPlaying ? "Casete en movimiento" : "Casete detenido")
                         VStack(spacing: 7) {
                             Text(song.titulo).font(.title2.bold()).multilineTextAlignment(.center)
                             Text(song.albumTitle).foregroundStyle(.secondary).multilineTextAlignment(.center)

@@ -18,7 +18,7 @@ workflows:
       vars:
         BUNDLE_ID: "es.angelsoto.upema"
         APP_STORE_APPLE_ID: "6839390735"
-        RELEASE_VERSION: "1.2.0"
+        RELEASE_VERSION: "1.3.0"
         XCODE_PROJECT: "UPEMA.xcodeproj"
         XCODE_SCHEME: "UPEMA"
       xcode: 26.6
@@ -105,6 +105,10 @@ workflows:
           fi
           if [ ! -f "$APP_DIR/discografia.json" ]; then
             echo "The music catalog is missing from the archived application."
+            exit 1
+          fi
+          if [ ! -f "$APP_DIR/PlayerCassette.gif" ]; then
+            echo "The animated cassette resource is missing from the archived application."
             exit 1
           fi
 

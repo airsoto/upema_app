@@ -46,10 +46,10 @@ struct AlbumDetailView: View {
                     HStack(spacing: 12) {
                         Button { player.playAll(album.canciones) } label: { Label("Reproducir", systemImage: "play.fill") }
                             .buttonStyle(.borderedProminent)
-                            .disabled(!album.canciones.contains(\.hasPlayableSource))
+                            .disabled(!album.canciones.contains { $0.hasPlayableSource })
                         Button { player.playAll(album.canciones, shuffled: true) } label: { Image(systemName: "shuffle") }
                             .buttonStyle(.bordered)
-                            .disabled(!album.canciones.contains(\.hasPlayableSource))
+                            .disabled(!album.canciones.contains { $0.hasPlayableSource })
                     }
                 }.padding(.bottom, 24)
                 if album.canciones.isEmpty {

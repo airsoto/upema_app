@@ -3706,176 +3706,7 @@
       "titulo": "Concierto",
       "tipo": "álbum",
       "portada_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/pinguino_concierto.png",
-      "canciones": [
-        {
-          "numero": 1,
-          "titulo": "1989. Arqueología En Mi Jardín. TV Gallega",
-          "slug": "1989_arqueologia_en_mi_jardin_tv_gallega",
-          "duracion_segundos": 188,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/1989.%20Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn.%20TV%20gallega.mp3",
-          "enlaces_audio": [
-            {
-              "tipo": "mp3",
-              "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/1989.%20Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn.%20TV%20gallega.mp3",
-              "estable": true,
-              "seccion": "Concierto",
-              "referencia": "Un Pingüino en mi Ascensor",
-              "descripcion": "",
-              "imagen": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/pinguino_concierto.png",
-              "imagen_alt": "1989. Arqueología En Mi Jardín. TV Gallega (Concierto)"
-            }
-          ],
-          "fuentes_enlaces": [
-            "github_mp3nuevos"
-          ],
-          "letra": ""
-        },
-        {
-          "numero": 2,
-          "titulo": "Juegas Con Mi Corazón (Un Pingüino En Mi Ascensor). En Directo En Joy Eslava, 2 2 2007",
-          "slug": "juegas_con_mi_corazon_un_pinguino_en_mi_ascensor_en_directo_en_joy_eslava_2_2_2007",
-          "duracion_segundos": 218,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/juegas%20con%20mi%20corazo%CC%81n%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor).%20En%20directo%20en%20Joy%20Eslava%2C%202-2-2007.mp3",
-          "enlaces_audio": [
-            {
-              "tipo": "mp3",
-              "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/juegas%20con%20mi%20corazo%CC%81n%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor).%20En%20directo%20en%20Joy%20Eslava%2C%202-2-2007.mp3",
-              "estable": true,
-              "seccion": "Concierto",
-              "referencia": "Un Pingüino en mi Ascensor",
-              "descripcion": "",
-              "imagen": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/pinguino_concierto.png",
-              "imagen_alt": "Juegas Con Mi Corazón (Un Pingüino En Mi Ascensor). En Directo En Joy Eslava, 2 2 2007 (Concierto)"
-            }
-          ],
-          "fuentes_enlaces": [
-            "github_mp3nuevos"
-          ],
-          "letra": ""
-        },
-        {
-          "numero": 3,
-          "titulo": "La Balada De Benito Carrizosa (Un Pingüino En Mi Ascensor), TV Gallega 1990",
-          "slug": "la_balada_de_benito_carrizosa_un_pinguino_en_mi_ascensor_tv_gallega_1990",
-          "duracion_segundos": 255,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/La%20Balada%20de%20Benito%20Carrizosa%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor)%2C%20TV%20Gallega%201990.mp3",
-          "enlaces_audio": [
-            {
-              "tipo": "mp3",
-              "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/La%20Balada%20de%20Benito%20Carrizosa%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor)%2C%20TV%20Gallega%201990.mp3",
-              "estable": true,
-              "seccion": "Concierto",
-              "referencia": "Un Pingüino en mi Ascensor",
-              "descripcion": "",
-              "imagen": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/pinguino_concierto.png",
-              "imagen_alt": "La Balada De Benito Carrizosa (Un Pingüino En Mi Ascensor), TV Gallega 1990 (Concierto)"
-            }
-          ],
-          "fuentes_enlaces": [
-            "github_mp3nuevos"
-          ],
-          "letra": ""
-        },
-        {
-          "numero": 4,
-          "titulo": "Los Papeles De Regalo Navideños De Un Pingüino En Mi Ascensor",
-          "slug": "los_papeles_de_regalo_navidenos_de_un_pinguino_en_mi_ascensor",
-          "duracion_segundos": 93,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Los%20papeles%20de%20regalo%20navide%C3%B1os%20de%20Un%20Ping%C3%BCino%20en%20mi%20Ascensor.mp3",
-          "enlaces_audio": [
-            {
-              "tipo": "mp3",
-              "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Los%20papeles%20de%20regalo%20navide%C3%B1os%20de%20Un%20Ping%C3%BCino%20en%20mi%20Ascensor.mp3",
-              "estable": true,
-              "seccion": "Concierto",
-              "referencia": "Un Pingüino en mi Ascensor",
-              "descripcion": "",
-              "imagen": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/pinguino_concierto.png",
-              "imagen_alt": "Los Papeles De Regalo Navideños De Un Pingüino En Mi Ascensor (Concierto)"
-            }
-          ],
-          "fuentes_enlaces": [
-            "github_mp3nuevos"
-          ],
-          "letra": ""
-        },
-        {
-          "numero": 5,
-          "titulo": "Un Pingüino En Mi Ascensor Pide Excusas Por La Campaña De Promoción Del Concierto En La Sala El Sol",
-          "slug": "un_pinguino_en_mi_ascensor_pide_excusas_por_la_campana_de_promocion_del_concierto_en_la_sala_el_sol",
-          "duracion_segundos": 38,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Un%20Ping%C3%BCino%20en%20mi%20Ascensor%20pide%20excusas%20por%20la%20campa%C3%B1a%20de%20promoci%C3%B3n%20del%20concierto%20en%20la%20sala%20El%20sol.mp3",
-          "enlaces_audio": [
-            {
-              "tipo": "mp3",
-              "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Un%20Ping%C3%BCino%20en%20mi%20Ascensor%20pide%20excusas%20por%20la%20campa%C3%B1a%20de%20promoci%C3%B3n%20del%20concierto%20en%20la%20sala%20El%20sol.mp3",
-              "estable": true,
-              "seccion": "Concierto",
-              "referencia": "Un Pingüino en mi Ascensor",
-              "descripcion": "",
-              "imagen": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/pinguino_concierto.png",
-              "imagen_alt": "Un Pingüino En Mi Ascensor Pide Excusas Por La Campaña De Promoción Del Concierto En La Sala El Sol (Concierto)"
-            }
-          ],
-          "fuentes_enlaces": [
-            "github_mp3nuevos"
-          ],
-          "letra": ""
-        },
-        {
-          "numero": 6,
-          "titulo": "Un Pingüino En Mi Ascensor Promo Concierto El Sol 23 6 2022",
-          "slug": "un_pinguino_en_mi_ascensor_promo_concierto_el_sol_23_6_2022",
-          "duracion_segundos": 110,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Un%20Ping%C3%BCino%20en%20mi%20Ascensor%20promo%20concierto%20El%20sol%2023-6-2022.mp3",
-          "enlaces_audio": [
-            {
-              "tipo": "mp3",
-              "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Un%20Ping%C3%BCino%20en%20mi%20Ascensor%20promo%20concierto%20El%20sol%2023-6-2022.mp3",
-              "estable": true,
-              "seccion": "Concierto",
-              "referencia": "Un Pingüino en mi Ascensor",
-              "descripcion": "",
-              "imagen": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/pinguino_concierto.png",
-              "imagen_alt": "Un Pingüino En Mi Ascensor Promo Concierto El Sol 23 6 2022 (Concierto)"
-            }
-          ],
-          "fuentes_enlaces": [
-            "github_mp3nuevos"
-          ],
-          "letra": ""
-        },
-        {
-          "numero": 7,
-          "titulo": "Como Se Grabó El Primer Disco De Un Pingüino En Mi Ascensor",
-          "slug": "como_se_grabo_el_primer_disco_de_un_pinguino_en_mi_ascensor",
-          "duracion_segundos": 575,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Como%20se%20grab%C3%B3%20el%20primer%20disco%20de%20Un%20ping%C3%BCino%20en%20mi%20ascensor.mp3",
-          "enlaces_audio": [
-            {
-              "tipo": "mp3",
-              "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Como%20se%20grab%C3%B3%20el%20primer%20disco%20de%20Un%20ping%C3%BCino%20en%20mi%20ascensor.mp3",
-              "estable": true,
-              "seccion": "Concierto",
-              "referencia": "Un Pingüino en mi Ascensor",
-              "descripcion": "",
-              "imagen": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/pinguino_concierto.png",
-              "imagen_alt": "Como Se Grabó El Primer Disco De Un Pingüino En Mi Ascensor (Concierto)"
-            }
-          ],
-          "fuentes_enlaces": [
-            "github_mp3nuevos"
-          ],
-          "letra": ""
-        }
-      ]
+      "canciones": []
     },
     {
       "titulo": "Maquetas",
@@ -4079,12 +3910,12 @@
           "titulo": "Arqueología En Mi Jardín (Un Pingüino En Mi Ascensor)",
           "slug": "arqueologia_en_mi_jardin_un_pinguino_en_mi_ascensor",
           "duracion_segundos": 191,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Arqueologi%CC%81a%20en%20mi%20jard%C3%ADn%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor).mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Arqueologi%CC%81a%20en%20mi%20jard%C3%ADn%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor).mp3",
+              "url": "",
               "estable": true,
               "seccion": "Maquetas",
               "referencia": "Un Pingüino en mi Ascensor",
@@ -4295,12 +4126,12 @@
           "titulo": "El Hombre De La Grua",
           "slug": "el_hombre_de_la_grua",
           "duracion_segundos": 237,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/el%20hombre%20de%20la%20grua.mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/el%20hombre%20de%20la%20grua.mp3",
+              "url": "",
               "estable": true,
               "seccion": "Maquetas",
               "referencia": "Un Pingüino en mi Ascensor",
@@ -4367,12 +4198,12 @@
           "titulo": "El Sangriento Final De Bobby Johnson (El Videoclip)",
           "slug": "el_sangriento_final_de_bobby_johnson_el_videoclip",
           "duracion_segundos": 151,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/El%20sangriento%20final%20de%20Bobby%20Johnson%20(El%20videoclip).mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/El%20sangriento%20final%20de%20Bobby%20Johnson%20(El%20videoclip).mp3",
+              "url": "",
               "estable": true,
               "seccion": "Maquetas",
               "referencia": "Un Pingüino en mi Ascensor",
@@ -4439,12 +4270,12 @@
           "titulo": "Esta Navidad No Deberia Haber Piedad",
           "slug": "esta_navidad_no_deberia_haber_piedad",
           "duracion_segundos": 175,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/esta%20navidad%20no%20deberia%20haber%20piedad.mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/esta%20navidad%20no%20deberia%20haber%20piedad.mp3",
+              "url": "",
               "estable": true,
               "seccion": "Maquetas",
               "referencia": "Un Pingüino en mi Ascensor",
@@ -4703,12 +4534,12 @@
           "titulo": "La Venganza De Miss Melilla, El Videoclip (Un Pingüino En Mi Ascensor)",
           "slug": "la_venganza_de_miss_melilla_el_videoclip_un_pinguino_en_mi_ascensor",
           "duracion_segundos": 153,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/La%20venganza%20de%20Miss%20Melilla%2C%20el%20videoclip%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor).mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/La%20venganza%20de%20Miss%20Melilla%2C%20el%20videoclip%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor).mp3",
+              "url": "",
               "estable": true,
               "seccion": "Maquetas",
               "referencia": "Un Pingüino en mi Ascensor",
@@ -4871,12 +4702,12 @@
           "titulo": "Popurrí Barbenheimer (Un Pingüino En Mi Ascensor)",
           "slug": "popurri_barbenheimer_un_pinguino_en_mi_ascensor",
           "duracion_segundos": 107,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Popurr%C3%AD%20Barbenheimer%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor).mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Popurr%C3%AD%20Barbenheimer%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor).mp3",
+              "url": "",
               "estable": true,
               "seccion": "Maquetas",
               "referencia": "Un Pingüino en mi Ascensor",
@@ -4919,12 +4750,12 @@
           "titulo": "Secuestrado Por Tu Amor (Un Pingüino En Mi Ascensor)",
           "slug": "secuestrado_por_tu_amor_un_pinguino_en_mi_ascensor",
           "duracion_segundos": 214,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Secuestrado%20por%20tu%20amor%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor).mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Secuestrado%20por%20tu%20amor%20(Un%20Ping%C3%BCino%20en%20mi%20Ascensor).mp3",
+              "url": "",
               "estable": true,
               "seccion": "Maquetas",
               "referencia": "Un Pingüino en mi Ascensor",
@@ -4991,12 +4822,12 @@
           "titulo": "Tu Carnicero Particular, Featuring Christopher Lee",
           "slug": "tu_carnicero_particular_featuring_christopher_lee",
           "duracion_segundos": 245,
-          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Tu%20carnicero%20particular%2C%20featuring%20Christopher%20Lee.mp3",
+          "pingui_mp3_url": "",
           "enlaces_audio": [
             {
               "tipo": "mp3",
               "fuente": "GitHub upema_app",
-              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Tu%20carnicero%20particular%2C%20featuring%20Christopher%20Lee.mp3",
+              "url": "",
               "estable": true,
               "seccion": "Maquetas",
               "referencia": "Un Pingüino en mi Ascensor",

@@ -2,7 +2,7 @@ import SwiftUI
 
 struct AlbumsView: View {
     @EnvironmentObject private var catalog: CatalogStore
-    private let columns = [GridItem(.adaptive(minimum: 155), spacing: 16)]
+    private let columns = [GridItem(.adaptive(minimum: 150, maximum: 220), spacing: 18, alignment: .top)]
 
     var body: some View {
         ScrollView {
@@ -10,10 +10,18 @@ struct AlbumsView: View {
                 ForEach(catalog.albums) { album in
                     NavigationLink(value: album) {
                         VStack(alignment: .leading, spacing: 7) {
-                            ArtworkView(urlString: album.portadaURL, cornerRadius: 18)
-                            Text(album.titulo).font(.headline).lineLimit(2)
+                            GeometryReader { proxy in
+                                ArtworkView(urlString: album.portadaURL, size: proxy.size.width, cornerRadius: 18)
+                            }
+                            .aspectRatio(1, contentMode: .fit)
+                            .clipped()
+                            Text(album.titulo)
+                                .font(.headline)
+                                .lineLimit(2)
+                                .frame(maxWidth: .infinity, minHeight: 44, alignment: .topLeading)
                             Text(album.subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(1)
                         }
+                        .frame(maxWidth: .infinity, alignment: .leading)
                     }.buttonStyle(.plain)
                 }
             }.padding()
@@ -36,13 +44,22 @@ struct AlbumDetailView: View {
                     Text(album.titulo).font(.title2.bold()).multilineTextAlignment(.center)
                     Text([album.tipo, album.subtitle].compactMap { $0 }.joined(separator: " · ")).font(.subheadline).foregroundStyle(.secondary).multilineTextAlignment(.center)
                     HStack(spacing: 12) {
-                        Button { player.playAll(album.canciones) } label: { Label("Reproducir", systemImage: "play.fill") }.buttonStyle(.borderedProminent)
-                        Button { player.playAll(album.canciones, shuffled: true) } label: { Image(systemName: "shuffle") }.buttonStyle(.bordered)
+                        Button { player.playAll(album.canciones) } label: { Label("Reproducir", systemImage: "play.fill") }
+                            .buttonStyle(.borderedProminent)
+                            .disabled(!album.canciones.contains(\.hasPlayableSource))
+                        Button { player.playAll(album.canciones, shuffled: true) } label: { Image(systemName: "shuffle") }
+                            .buttonStyle(.bordered)
+                            .disabled(!album.canciones.contains(\.hasPlayableSource))
                     }
                 }.padding(.bottom, 24)
-                ForEach(album.canciones) { song in
-                    SongRow(song: song, context: album.canciones).padding(.vertical, 7)
-                    Divider().padding(.leading, 48)
+                if album.canciones.isEmpty {
+                    ContentUnavailableView("Sin canciones", systemImage: "music.note.slash", description: Text("Este apartado no contiene entradas en el catálogo definitivo."))
+                        .padding(.vertical, 30)
+                } else {
+                    ForEach(album.canciones) { song in
+                        SongRow(song: song, context: album.canciones).padding(.vertical, 7)
+                        Divider().padding(.leading, 48)
+                    }
                 }
             }.padding()
         }
@@ -50,4 +67,3 @@ struct AlbumDetailView: View {
         .navigationBarTitleDisplayMode(.inline)
     }
 }
-

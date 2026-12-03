@@ -20,7 +20,6 @@ struct HomeView: View {
                 brandHeader
                 if query.isEmpty {
                     hero
-                    sectionTitle("Álbumes esenciales", caption: "Toda la discografía, desde 1987")
                     ScrollView(.horizontal, showsIndicators: false) {
                         LazyHStack(spacing: 15) {
                             ForEach(catalog.albums.prefix(8)) { album in
@@ -72,21 +71,22 @@ struct HomeView: View {
     }
 
     private var hero: some View {
-        ZStack(alignment: .bottomLeading) {
+        ZStack {
             LinearGradient(colors: [.upemaOrange, .upemaOrange.opacity(0.25), .upemaPanel], startPoint: .topLeading, endPoint: .bottomTrailing)
-            Image(systemName: "music.note.house.fill").font(.system(size: 150)).foregroundStyle(.black.opacity(0.13)).offset(x: 190, y: -15)
-            VStack(alignment: .leading, spacing: 10) {
-                Text("UN PINGÜINO EN\nMI ASCENSOR").font(.system(size: 31, weight: .black, design: .rounded)).tracking(-1.3)
-                Text("18 álbumes · 258 canciones · letras y rarezas").font(.subheadline).foregroundStyle(.white.opacity(0.82))
+            Image(systemName: "music.note.house.fill")
+                .font(.system(size: 95))
+                .foregroundStyle(.black.opacity(0.16))
+            VStack {
+                Spacer()
                 HStack {
                     Button { player.playAll(catalog.playableSongs) } label: { Label("Reproducir", systemImage: "play.fill") }
                         .buttonStyle(.borderedProminent).tint(.white).foregroundStyle(.black)
                     Button { player.playAll(catalog.playableSongs, shuffled: true) } label: { Image(systemName: "shuffle") }
                         .buttonStyle(.bordered)
                 }
-            }.padding(22)
+            }.padding(18)
         }
-        .frame(height: 245)
+        .frame(height: 160)
         .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
     }
 

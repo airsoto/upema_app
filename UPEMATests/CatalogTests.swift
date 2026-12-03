@@ -16,6 +16,9 @@ final class CatalogTests: XCTestCase {
         XCTAssertEqual(store.albums.first { $0.titulo == "Maquetas" }?.canciones.count, 51)
         XCTAssertEqual(store.albums.first { $0.titulo == "Libro de letras" }?.canciones.count, 20)
         XCTAssertEqual(store.albums.first { $0.titulo == "Inéditas" }?.canciones.count, 5)
+        XCTAssertEqual(store.albums.first { $0.titulo == "Concierto" }?.portadaURL, "asset://ConcertArtwork")
+        XCTAssertEqual(store.albums.first { $0.titulo == "Maquetas" }?.portadaURL, "asset://DemosArtwork")
+        XCTAssertEqual(store.albums.first { $0.titulo == "Libro de letras" }?.portadaURL, "asset://LyricsBookArtwork")
     }
 
     func testBandcampPageIsNotTreatedAsDirectAudio() {

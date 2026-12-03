@@ -3705,13 +3705,13 @@
     {
       "titulo": "Concierto",
       "tipo": "álbum",
-      "portada_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/pinguino_concierto.png",
+      "portada_url": "asset://ConcertArtwork",
       "canciones": []
     },
     {
       "titulo": "Maquetas",
       "tipo": "álbum",
-      "portada_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/pinguino_maqueta.png",
+      "portada_url": "asset://DemosArtwork",
       "canciones": [
         {
           "numero": 1,
@@ -4942,7 +4942,7 @@
     {
       "titulo": "Libro de letras",
       "tipo": "álbum",
-      "portada_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/pinguino_libro_letras.png",
+      "portada_url": "asset://LyricsBookArtwork",
       "canciones": [
         {
           "numero": 15,

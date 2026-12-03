@@ -30,4 +30,16 @@ assert next(album for album in albums if album["titulo"] == "Concierto")["cancio
 ineditas = next(album for album in albums if album["titulo"] == "Inéditas")
 assert len(ineditas["canciones"]) == 5
 assert all(has_audio(song) for song in ineditas["canciones"])
+
+special_artwork = {
+    "Concierto": "ConcertArtwork",
+    "Maquetas": "DemosArtwork",
+    "Libro de letras": "LyricsBookArtwork",
+    "Inéditas": "IneditasArtwork",
+}
+assets = path.parents[1] / "Assets.xcassets"
+for title, asset_name in special_artwork.items():
+    album = next(album for album in albums if album["titulo"] == title)
+    assert album["portada_url"] == f"asset://{asset_name}"
+    assert (assets / f"{asset_name}.imageset" / "Contents.json").is_file()
 print(f"Catálogo válido: {len(albums)} álbumes, {len(songs)} canciones, {len(playable)} con audio.")

@@ -6,22 +6,55 @@ struct AnimatedGIFView: UIViewRepresentable {
     let resourceName: String
     let isAnimating: Bool
 
-    func makeUIView(context: Context) -> UIImageView {
-        let imageView = UIImageView()
+    func makeUIView(context: Context) -> GIFContainerView {
+        GIFContainerView(animation: GIFAnimation.load(named: resourceName))
+    }
+
+    func updateUIView(_ containerView: GIFContainerView, context: Context) {
+        containerView.setAnimating(isAnimating)
+    }
+
+    func sizeThatFits(_ proposal: ProposedViewSize, uiView: GIFContainerView, context: Context) -> CGSize? {
+        guard let width = proposal.width, let height = proposal.height else { return nil }
+        return CGSize(width: width, height: height)
+    }
+}
+
+final class GIFContainerView: UIView {
+    private let imageView = UIImageView()
+
+    init(animation: GIFAnimation?) {
+        super.init(frame: .zero)
+
+        backgroundColor = .black
+        clipsToBounds = true
+        imageView.translatesAutoresizingMaskIntoConstraints = false
         imageView.contentMode = .scaleAspectFit
         imageView.backgroundColor = .black
         imageView.clipsToBounds = true
+        addSubview(imageView)
 
-        if let animation = GIFAnimation.load(named: resourceName) {
+        NSLayoutConstraint.activate([
+            imageView.leadingAnchor.constraint(equalTo: leadingAnchor),
+            imageView.trailingAnchor.constraint(equalTo: trailingAnchor),
+            imageView.topAnchor.constraint(equalTo: topAnchor),
+            imageView.bottomAnchor.constraint(equalTo: bottomAnchor)
+        ])
+
+        if let animation {
             imageView.image = animation.frames.first
             imageView.animationImages = animation.frames
             imageView.animationDuration = animation.duration
             imageView.animationRepeatCount = 0
         }
-        return imageView
     }
 
-    func updateUIView(_ imageView: UIImageView, context: Context) {
+    @available(*, unavailable)
+    required init?(coder: NSCoder) {
+        fatalError("init(coder:) has not been implemented")
+    }
+
+    func setAnimating(_ isAnimating: Bool) {
         if isAnimating {
             if !imageView.isAnimating { imageView.startAnimating() }
         } else if imageView.isAnimating {
@@ -30,7 +63,7 @@ struct AnimatedGIFView: UIViewRepresentable {
     }
 }
 
-private struct GIFAnimation {
+struct GIFAnimation {
     let frames: [UIImage]
     let duration: TimeInterval
 

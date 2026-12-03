@@ -2,27 +2,39 @@ import SwiftUI
 
 struct AlbumsView: View {
     @EnvironmentObject private var catalog: CatalogStore
+    @EnvironmentObject private var favorites: FavoriteStore
     private let columns = [GridItem(.adaptive(minimum: 150, maximum: 220), spacing: 18, alignment: .top)]
 
     var body: some View {
         ScrollView {
             LazyVGrid(columns: columns, alignment: .leading, spacing: 22) {
                 ForEach(catalog.albums) { album in
-                    NavigationLink(value: album) {
-                        VStack(alignment: .leading, spacing: 7) {
-                            GeometryReader { proxy in
-                                ArtworkView(urlString: album.portadaURL, size: proxy.size.width, cornerRadius: 18)
+                    ZStack(alignment: .topTrailing) {
+                        NavigationLink(value: album) {
+                            VStack(alignment: .leading, spacing: 7) {
+                                GeometryReader { proxy in
+                                    ArtworkView(urlString: album.portadaURL, size: proxy.size.width, cornerRadius: 18)
+                                }
+                                .aspectRatio(1, contentMode: .fit)
+                                .clipped()
+                                Text(album.titulo)
+                                    .font(.headline)
+                                    .lineLimit(2)
+                                    .frame(maxWidth: .infinity, minHeight: 44, alignment: .topLeading)
+                                Text(album.subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(1)
                             }
-                            .aspectRatio(1, contentMode: .fit)
-                            .clipped()
-                            Text(album.titulo)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                        }.buttonStyle(.plain)
+                        Button { favorites.toggle(album) } label: {
+                            Image(systemName: favorites.contains(album) ? "heart.fill" : "heart")
                                 .font(.headline)
-                                .lineLimit(2)
-                                .frame(maxWidth: .infinity, minHeight: 44, alignment: .topLeading)
-                            Text(album.subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                                .foregroundStyle(favorites.contains(album) ? Color.upemaOrange : .white)
+                                .padding(10)
+                                .background(.black.opacity(0.72), in: Circle())
                         }
-                        .frame(maxWidth: .infinity, alignment: .leading)
-                    }.buttonStyle(.plain)
+                        .padding(8)
+                        .accessibilityLabel(favorites.contains(album) ? "Quitar álbum de favoritos" : "Añadir álbum a favoritos")
+                    }
                 }
             }.padding()
         }
@@ -35,6 +47,7 @@ struct AlbumsView: View {
 struct AlbumDetailView: View {
     let album: Album
     @EnvironmentObject private var player: PlayerStore
+    @EnvironmentObject private var favorites: FavoriteStore
 
     var body: some View {
         ScrollView {
@@ -50,6 +63,11 @@ struct AlbumDetailView: View {
                         Button { player.playAll(album.canciones, shuffled: true) } label: { Image(systemName: "shuffle") }
                             .buttonStyle(.bordered)
                             .disabled(!album.canciones.contains { $0.hasPlayableSource })
+                        Button { favorites.toggle(album) } label: {
+                            Image(systemName: favorites.contains(album) ? "heart.fill" : "heart")
+                        }
+                        .buttonStyle(.bordered)
+                        .accessibilityLabel(favorites.contains(album) ? "Quitar álbum de favoritos" : "Añadir álbum a favoritos")
                     }
                 }.padding(.bottom, 24)
                 if album.canciones.isEmpty {

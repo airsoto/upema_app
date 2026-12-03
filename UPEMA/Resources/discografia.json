@@ -5425,6 +5425,103 @@
           "letra": ""
         }
       ]
+    },
+    {
+      "titulo": "Inéditas",
+      "anio": null,
+      "sello": "Obra Social",
+      "tipo": "temas inéditos",
+      "portada_url": "asset://IneditasArtwork",
+      "canciones": [
+        {
+          "numero": 1,
+          "titulo": "Tu amigo fiel",
+          "slug": "tu_amigo_fiel",
+          "pingui_mp3_url": "http://pingui.net/fitxers/tu_amigo_fiel.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "pingui.net descargas",
+              "url": "http://pingui.net/fitxers/tu_amigo_fiel.mp3",
+              "estable": true,
+              "seccion": "Obra Social - Originales y demos",
+              "referencia": "BSO Cheers",
+              "descripcion": "Where everybody knows your name"
+            }
+          ],
+          "letra": "Cuando parece que tu suerte nunca va a mejorar,\ncuando la vida te maltrata como un animal.\nCuando nada te sale bien,\npuedes buscar un bar\ny encomendarte a San Miguel,\na Bacardi o a J&B,\nwhisky, ginebra, vodka, ron,\npacharán o moscatel,\nporque el alcohol será siempre tu amigo fiel.\nNacional o de importación,\nen botella o a granel,\nporque el alcohol será siempre tu amigo fiel.\nSi mañana te levantas y todo sigue igual,\ntal vez te jures a ti mismo que no beberás más.\nPero sé que vas a volver\na la barra del bar\ny encomendarte a San Miguel,\na Bacardi o a J&B,\nwhisky, ginebra, vodka, ron,\npacharán o moscatel,\nporque el alcohol será siempre tu amigo fiel.\nNacional o de importación,\nen botella o a granel,\nporque el alcohol será siempre tu amigo fiel.\nnanarana nanarana\nnanarana nanarana\nnananarananananana\nnananarananana\nnananaranananananananana"
+        },
+        {
+          "numero": 2,
+          "titulo": "El Bonobús",
+          "slug": "el_bonobus",
+          "pingui_mp3_url": "http://pingui.net/fitxers/el_bonobus.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "pingui.net descargas",
+              "url": "http://pingui.net/fitxers/el_bonobus.mp3",
+              "estable": true,
+              "seccion": "Obra Social - Conciertos (Baja calidad)",
+              "referencia": "José Luis Perales",
+              "descripcion": "Tu como yo"
+            }
+          ],
+          "letra": "Tú, como yo,\nhas perdido alguna vez el bonobús,\nte has tenido que colar,\nte has tenido que esconder,\ny saltar, y correr.\nTú, como yo,\nte has parado alguna vez a meditar,\nuna pasta hay que pagar,\npor un simple bonobús,\nbonobús, caro estás.\nPero cuánto darías por volver,\na tener en tu mano un bonobús,\na escuchar ese ritmo una vez más,\nel sonido del bono al cancelar.\nPero cuánto darías por volver,\na tomarte otro whopper sin pagar,\nes una gentileza de la EMT,\nda la vuelta a tu bono y lo verás.\nTú, como yo,\ntú, como yo,\ntú, como yo,\ntú, como yo...\nTú, como yo,\nte has cansado alguna vez del bonobús,\nlo has querido fulminar,\nlo has querido destruir,\ny matar o morir.\nPero cuánto darías por volver,\na tener en tu mano un bonobús,\na escuchar ese ritmo una vez más,\nel sonido del bono al cancelar.\nPero cuánto darías por volver,\na tomarte otro whopper sin pagar,\nes una gentileza de la EMT,\nda la vuelta a tu bono y lo verás.\nTú, como yo,\ntú, como yo,\ntú, como yo,\n\ntú, como yo..."
+        },
+        {
+          "numero": 3,
+          "titulo": "Chopped",
+          "slug": "chopped",
+          "pingui_mp3_url": "http://pingui.net/fitxers/chopped.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "pingui.net descargas",
+              "url": "http://pingui.net/fitxers/chopped.mp3",
+              "estable": true,
+              "seccion": "Obra Social - Conciertos (Baja calidad)",
+              "referencia": "Village People",
+              "descripcion": "YMCA"
+            }
+          ]
+        },
+        {
+          "numero": 4,
+          "titulo": "Centella",
+          "slug": "centella",
+          "pingui_mp3_url": "http://pingui.net/fitxers/centella.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "pingui.net descargas",
+              "url": "http://pingui.net/fitxers/centella.mp3",
+              "estable": true,
+              "seccion": "Obra Social - Conciertos (Baja calidad)",
+              "referencia": "Los Jumentos",
+              "descripcion": "Sintonía del anuncio de Centella"
+            }
+          ]
+        },
+        {
+          "numero": 5,
+          "titulo": "Dime niño",
+          "slug": "dime_nino",
+          "pingui_mp3_url": "http://pingui.net/fitxers/dime_ninyo.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "pingui.net descargas",
+              "url": "http://pingui.net/fitxers/dime_ninyo.mp3",
+              "estable": true,
+              "seccion": "Obra Social - Conciertos (Baja calidad)",
+              "referencia": "Los Jumentos",
+              "descripcion": "Versión del villancico"
+            }
+          ]
+        }
+      ],
+      "total_canciones": 5
     }
   ],
   "recopilaciones_y_ediciones": [
@@ -5958,77 +6055,9 @@
       "total_canciones": 12
     }
   ],
-  "total_albumes_principales": 18,
+  "total_albumes_principales": 19,
   "total_recopilaciones_y_ediciones": 8,
-  "canciones_sueltas_con_audio": [
-    {
-      "numero": 1,
-      "titulo": "Tu amigo fiel",
-      "slug": "tu_amigo_fiel",
-      "seccion": "Obra Social - Originales y demos",
-      "referencia": "BSO Cheers",
-      "descripcion": "Where everybody knows your name",
-      "audio_url": "http://pingui.net/fitxers/tu_amigo_fiel.mp3",
-      "formato": "mp3",
-      "imagen_url": "https://www.pingui.net/assets/images/cheers-320x317.jpg",
-      "imagen_alt": "Where everybody knows your name",
-      "fuente": "pingui.net descargas",
-      "letra": "Cuando parece que tu suerte nunca va a mejorar,\ncuando la vida te maltrata como un animal.\nCuando nada te sale bien,\npuedes buscar un bar\ny encomendarte a San Miguel,\na Bacardi o a J&B,\nwhisky, ginebra, vodka, ron,\npacharán o moscatel,\nporque el alcohol será siempre tu amigo fiel.\nNacional o de importación,\nen botella o a granel,\nporque el alcohol será siempre tu amigo fiel.\nSi mañana te levantas y todo sigue igual,\ntal vez te jures a ti mismo que no beberás más.\nPero sé que vas a volver\na la barra del bar\ny encomendarte a San Miguel,\na Bacardi o a J&B,\nwhisky, ginebra, vodka, ron,\npacharán o moscatel,\nporque el alcohol será siempre tu amigo fiel.\nNacional o de importación,\nen botella o a granel,\nporque el alcohol será siempre tu amigo fiel.\nnanarana nanarana\nnanarana nanarana\nnananarananananana\nnananarananana\nnananaranananananananana"
-    },
-    {
-      "numero": 2,
-      "titulo": "El Bonobús",
-      "slug": "el_bonobus",
-      "seccion": "Obra Social - Conciertos (Baja calidad)",
-      "referencia": "José Luis Perales",
-      "descripcion": "Tu como yo",
-      "audio_url": "http://pingui.net/fitxers/el_bonobus.mp3",
-      "formato": "mp3",
-      "imagen_url": "https://www.pingui.net/assets/images/tucomoyo-320x317.png",
-      "imagen_alt": "Tu como yo",
-      "fuente": "pingui.net descargas",
-      "letra": "Tú, como yo,\nhas perdido alguna vez el bonobús,\nte has tenido que colar,\nte has tenido que esconder,\ny saltar, y correr.\nTú, como yo,\nte has parado alguna vez a meditar,\nuna pasta hay que pagar,\npor un simple bonobús,\nbonobús, caro estás.\nPero cuánto darías por volver,\na tener en tu mano un bonobús,\na escuchar ese ritmo una vez más,\nel sonido del bono al cancelar.\nPero cuánto darías por volver,\na tomarte otro whopper sin pagar,\nes una gentileza de la EMT,\nda la vuelta a tu bono y lo verás.\nTú, como yo,\ntú, como yo,\ntú, como yo,\ntú, como yo...\nTú, como yo,\nte has cansado alguna vez del bonobús,\nlo has querido fulminar,\nlo has querido destruir,\ny matar o morir.\nPero cuánto darías por volver,\na tener en tu mano un bonobús,\na escuchar ese ritmo una vez más,\nel sonido del bono al cancelar.\nPero cuánto darías por volver,\na tomarte otro whopper sin pagar,\nes una gentileza de la EMT,\nda la vuelta a tu bono y lo verás.\nTú, como yo,\ntú, como yo,\ntú, como yo,\n\ntú, como yo..."
-    },
-    {
-      "numero": 3,
-      "titulo": "Chopped",
-      "slug": "chopped",
-      "seccion": "Obra Social - Conciertos (Baja calidad)",
-      "referencia": "Village People",
-      "descripcion": "YMCA",
-      "audio_url": "http://pingui.net/fitxers/chopped.mp3",
-      "formato": "mp3",
-      "imagen_url": "https://www.pingui.net/assets/images/ymca-320x315.png",
-      "imagen_alt": "YMCA",
-      "fuente": "pingui.net descargas"
-    },
-    {
-      "numero": 4,
-      "titulo": "Centella",
-      "slug": "centella",
-      "seccion": "Obra Social - Conciertos (Baja calidad)",
-      "referencia": "Los Jumentos",
-      "descripcion": "Sintonía del anuncio de Centella",
-      "audio_url": "http://pingui.net/fitxers/centella.mp3",
-      "formato": "mp3",
-      "imagen_url": "https://www.pingui.net/assets/images/jlm1-351x350.jpg",
-      "imagen_alt": "Centella",
-      "fuente": "pingui.net descargas"
-    },
-    {
-      "numero": 5,
-      "titulo": "Dime niño",
-      "slug": "dime_nino",
-      "seccion": "Obra Social - Conciertos (Baja calidad)",
-      "referencia": "Los Jumentos",
-      "descripcion": "Versión del villancico",
-      "audio_url": "http://pingui.net/fitxers/dime_ninyo.mp3",
-      "formato": "mp3",
-      "imagen_url": "https://www.pingui.net/assets/images/jlm1-351x350.jpg",
-      "imagen_alt": "Dime niño",
-      "fuente": "pingui.net descargas"
-    }
-  ],
+  "canciones_sueltas_con_audio": [],
   "actualizado_con": [
     "hace_sol_y_es_viernes_canciones_links(1).json",
     "espantapalomas_mp3_links (1).json",
@@ -6050,7 +6079,7 @@
   "resumen_enlaces": {
     "canciones_en_albumes_con_algun_enlace_audio": 92,
     "total_enlaces_audio_integrados_en_albumes": 248,
-    "canciones_sueltas_con_audio_no_asignadas_a_album": 5,
+    "canciones_sueltas_con_audio_no_asignadas_a_album": 0,
     "secuelas_canciones_actualizadas_con_audio": 7,
     "blanca_y_negra_navidad_canciones_actualizadas_con_audio": 4,
     "fascinante_universo_vol1_canciones_actualizadas_con_audio": 4,

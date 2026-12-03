@@ -18,7 +18,7 @@ workflows:
       vars:
         BUNDLE_ID: "es.angelsoto.upema"
         APP_STORE_APPLE_ID: "6839390735"
-        RELEASE_VERSION: "1.1.0"
+        RELEASE_VERSION: "1.2.0"
         XCODE_PROJECT: "UPEMA.xcodeproj"
         XCODE_SCHEME: "UPEMA"
       xcode: 26.6

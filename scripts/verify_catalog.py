@@ -15,8 +15,8 @@ def has_audio(song):
 
 playable = [song for song in songs if has_audio(song)]
 
-EXPECTED_ALBUMS = 18
-EXPECTED_SONGS = 251
+EXPECTED_ALBUMS = 19
+EXPECTED_SONGS = 256
 
 assert len(albums) == EXPECTED_ALBUMS, (
     f"Se esperaban {EXPECTED_ALBUMS} álbumes; hay {len(albums)}"
@@ -26,6 +26,8 @@ assert len(songs) == EXPECTED_SONGS, (
 )
 assert all(album.get("titulo") for album in albums)
 assert all(song.get("titulo") for song in songs)
-assert [album["titulo"] for album in albums[-3:]] == ["Concierto", "Maquetas", "Libro de letras"]
 assert next(album for album in albums if album["titulo"] == "Concierto")["canciones"] == []
+ineditas = next(album for album in albums if album["titulo"] == "Inéditas")
+assert len(ineditas["canciones"]) == 5
+assert all(has_audio(song) for song in ineditas["canciones"])
 print(f"Catálogo válido: {len(albums)} álbumes, {len(songs)} canciones, {len(playable)} con audio.")

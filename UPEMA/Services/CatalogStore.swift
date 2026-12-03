@@ -29,7 +29,7 @@ final class CatalogStore: ObservableObject {
                 return Album(titulo: album.titulo, anio: album.anio, sello: album.sello,
                              tipo: album.tipo, portadaURL: album.portadaURL, canciones: songs)
             }
-            let featuredOrder = ["Concierto", "Maquetas", "Libro de letras"]
+            let featuredOrder = ["Concierto", "Maquetas", "Libro de letras", "Inéditas"]
             albums = preparedAlbums.sorted { lhs, rhs in
                 let lhsFeatured = featuredOrder.firstIndex(of: lhs.titulo)
                 let rhsFeatured = featuredOrder.firstIndex(of: rhs.titulo)
@@ -49,6 +49,7 @@ final class CatalogStore: ObservableObject {
     }
 
     func song(withID id: String) -> Song? { songs.first { $0.id == id } }
+    func album(withID id: String) -> Album? { albums.first { $0.id == id } }
 }
 
 private enum CatalogError: LocalizedError {

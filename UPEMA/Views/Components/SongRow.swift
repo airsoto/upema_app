@@ -6,6 +6,7 @@ struct SongRow: View {
     var showArtwork = false
     @EnvironmentObject private var player: PlayerStore
     @EnvironmentObject private var playlists: PlaylistStore
+    @EnvironmentObject private var favorites: FavoriteStore
     @State private var showLyrics = false
 
     var body: some View {
@@ -45,6 +46,17 @@ struct SongRow: View {
             .buttonStyle(.plain)
             .disabled(!song.hasPlayableSource)
 
+            Button {
+                favorites.toggle(song)
+            } label: {
+                Image(systemName: favorites.contains(song) ? "heart.fill" : "heart")
+                    .foregroundStyle(favorites.contains(song) ? Color.upemaOrange : .secondary)
+                    .frame(width: 30, height: 38)
+                    .contentShape(Rectangle())
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel(favorites.contains(song) ? "Quitar de favoritas" : "Añadir a favoritas")
+
             Menu {
                 if song.hasPlayableSource {
                     Button { player.play(song, in: context) } label: { Label("Reproducir", systemImage: "play.fill") }
@@ -52,6 +64,10 @@ struct SongRow: View {
                 }
                 if song.lyrics != nil {
                     Button { showLyrics = true } label: { Label("Ver letra", systemImage: "text.quote") }
+                }
+                Button { favorites.toggle(song) } label: {
+                    Label(favorites.contains(song) ? "Quitar de favoritas" : "Añadir a favoritas",
+                          systemImage: favorites.contains(song) ? "heart.slash" : "heart")
                 }
                 if playlists.playlists.isEmpty {
                     Text("Crea una lista para añadir canciones")

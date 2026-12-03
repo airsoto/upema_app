@@ -8,7 +8,8 @@ struct AnimatedGIFView: UIViewRepresentable {
 
     func makeUIView(context: Context) -> UIImageView {
         let imageView = UIImageView()
-        imageView.contentMode = .scaleAspectFill
+        imageView.contentMode = .scaleAspectFit
+        imageView.backgroundColor = .black
         imageView.clipsToBounds = true
 
         if let animation = GIFAnimation.load(named: resourceName) {

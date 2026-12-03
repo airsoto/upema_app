@@ -13,7 +13,8 @@ struct MiniPlayer: View {
                     }.frame(height: 2)
                     HStack(spacing: 11) {
                         AnimatedGIFView(resourceName: "PlayerCassette", isAnimating: player.isPlaying)
-                            .frame(width: 66, height: 39)
+                            .aspectRatio(500.0 / 293.0, contentMode: .fit)
+                            .frame(width: 68, height: 40)
                             .clipShape(RoundedRectangle(cornerRadius: 7, style: .continuous))
                             .overlay(RoundedRectangle(cornerRadius: 7).stroke(.white.opacity(0.12)))
                             .accessibilityHidden(true)

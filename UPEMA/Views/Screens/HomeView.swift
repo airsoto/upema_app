@@ -59,8 +59,8 @@ struct HomeView: View {
             Image("AppLogo")
                 .resizable()
                 .scaledToFill()
-                .frame(width: 42, height: 42)
-                .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
+                .frame(width: 84, height: 84)
+                .clipShape(RoundedRectangle(cornerRadius: 18, style: .continuous))
             Text("Un Pingüino En Mi Ascensor")
                 .font(.title2.bold())
                 .lineLimit(2)
@@ -73,21 +73,20 @@ struct HomeView: View {
     private var hero: some View {
         ZStack {
             LinearGradient(colors: [.upemaOrange, .upemaOrange.opacity(0.25), .upemaPanel], startPoint: .topLeading, endPoint: .bottomTrailing)
-            Image(systemName: "music.note.house.fill")
-                .font(.system(size: 95))
-                .foregroundStyle(.black.opacity(0.16))
-            VStack {
-                Spacer()
-                HStack {
-                    Button { player.playAll(catalog.playableSongs) } label: { Label("Reproducir", systemImage: "play.fill") }
-                        .buttonStyle(.borderedProminent).tint(.white).foregroundStyle(.black)
-                    Button { player.playAll(catalog.playableSongs, shuffled: true) } label: { Image(systemName: "shuffle") }
-                        .buttonStyle(.bordered)
+            HStack(spacing: 10) {
+                Button { player.playAll(catalog.playableSongs, shuffled: true) } label: {
+                    Label("Comenzar a escuchar", systemImage: "play.fill")
+                        .font(.subheadline.weight(.semibold))
                 }
-            }.padding(18)
+                .buttonStyle(.borderedProminent).tint(.white).foregroundStyle(.black)
+                Button { player.playAll(catalog.playableSongs, shuffled: true) } label: { Image(systemName: "shuffle") }
+                    .buttonStyle(.bordered)
+                    .accessibilityLabel("Comenzar una reproducción aleatoria")
+            }
+            .padding(.horizontal, 12)
         }
-        .frame(height: 160)
-        .clipShape(RoundedRectangle(cornerRadius: 28, style: .continuous))
+        .frame(height: 96)
+        .clipShape(RoundedRectangle(cornerRadius: 24, style: .continuous))
     }
 
     private func sectionTitle(_ title: String, caption: String) -> some View {

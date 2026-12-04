@@ -16,7 +16,7 @@ def has_audio(song):
 playable = [song for song in songs if has_audio(song)]
 
 EXPECTED_ALBUMS = 19
-EXPECTED_SONGS = 256
+EXPECTED_SONGS = 262
 
 assert len(albums) == EXPECTED_ALBUMS, (
     f"Se esperaban {EXPECTED_ALBUMS} álbumes; hay {len(albums)}"
@@ -28,8 +28,19 @@ assert all(album.get("titulo") for album in albums)
 assert all(song.get("titulo") for song in songs)
 assert next(album for album in albums if album["titulo"] == "Concierto")["canciones"] == []
 ineditas = next(album for album in albums if album["titulo"] == "Inéditas")
-assert len(ineditas["canciones"]) == 5
+assert len(ineditas["canciones"]) == 11
 assert all(has_audio(song) for song in ineditas["canciones"])
+expected_new_ineditas = {
+    "Anis Del Mono Jingle": "Anis%20Del%20Mono%20Jingle.mp3",
+    "La piña colada": "La%20pi%C3%B1a%20colada.mp3",
+    "Triste": "Triste.mp3",
+    "La diligencia": "la%20diligencia.mp3",
+    "Polkas de la edad": "Polkas%20de%20la%20edad.mp3",
+    "Tu como yo": "Tu%20como%20yo.mp3",
+}
+ineditas_by_title = {song["titulo"]: song for song in ineditas["canciones"]}
+for title, filename in expected_new_ineditas.items():
+    assert ineditas_by_title[title]["pingui_mp3_url"].endswith(f"/mp3nuevos/{filename}")
 
 special_artwork = {
     "Concierto": "ConcertArtwork",

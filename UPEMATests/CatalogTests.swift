@@ -7,15 +7,15 @@ final class CatalogTests: XCTestCase {
         let store = CatalogStore()
         XCTAssertNil(store.loadError)
         XCTAssertEqual(store.albums.count, 19)
-        XCTAssertEqual(store.albums.flatMap(\.canciones).count, 256)
-        XCTAssertEqual(store.playableSongs.count, 99)
+        XCTAssertEqual(store.albums.flatMap(\.canciones).count, 262)
+        XCTAssertEqual(store.playableSongs.count, 105)
 
         XCTAssertEqual(Array(store.albums.prefix(4).map(\.titulo)), ["Concierto", "Maquetas", "Libro de letras", "Inéditas"])
 
         XCTAssertEqual(store.albums.first { $0.titulo == "Concierto" }?.canciones.count, 0)
         XCTAssertEqual(store.albums.first { $0.titulo == "Maquetas" }?.canciones.count, 51)
         XCTAssertEqual(store.albums.first { $0.titulo == "Libro de letras" }?.canciones.count, 20)
-        XCTAssertEqual(store.albums.first { $0.titulo == "Inéditas" }?.canciones.count, 5)
+        XCTAssertEqual(store.albums.first { $0.titulo == "Inéditas" }?.canciones.count, 11)
         XCTAssertEqual(store.albums.first { $0.titulo == "Concierto" }?.portadaURL, "asset://ConcertArtwork")
         XCTAssertEqual(store.albums.first { $0.titulo == "Maquetas" }?.portadaURL, "asset://DemosArtwork")
         XCTAssertEqual(store.albums.first { $0.titulo == "Libro de letras" }?.portadaURL, "asset://LyricsBookArtwork")

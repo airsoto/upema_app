@@ -5519,9 +5519,135 @@
               "descripcion": "Versión del villancico"
             }
           ]
+        },
+        {
+          "numero": 6,
+          "titulo": "Anis Del Mono Jingle",
+          "slug": "anis_del_mono_jingle",
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Anis%20Del%20Mono%20Jingle.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Anis%20Del%20Mono%20Jingle.mp3",
+              "estable": true,
+              "seccion": "Inéditas",
+              "referencia": "Un Pingüino en mi Ascensor",
+              "descripcion": ""
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": ""
+        },
+        {
+          "numero": 7,
+          "titulo": "La piña colada",
+          "slug": "la_pina_colada",
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/La%20pi%C3%B1a%20colada.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/La%20pi%C3%B1a%20colada.mp3",
+              "estable": true,
+              "seccion": "Inéditas",
+              "referencia": "Un Pingüino en mi Ascensor",
+              "descripcion": ""
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": ""
+        },
+        {
+          "numero": 8,
+          "titulo": "Triste",
+          "slug": "triste",
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Triste.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Triste.mp3",
+              "estable": true,
+              "seccion": "Inéditas",
+              "referencia": "Un Pingüino en mi Ascensor",
+              "descripcion": ""
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": ""
+        },
+        {
+          "numero": 9,
+          "titulo": "La diligencia",
+          "slug": "la_diligencia",
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/la%20diligencia.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/la%20diligencia.mp3",
+              "estable": true,
+              "seccion": "Inéditas",
+              "referencia": "Un Pingüino en mi Ascensor",
+              "descripcion": ""
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": ""
+        },
+        {
+          "numero": 10,
+          "titulo": "Polkas de la edad",
+          "slug": "polkas_de_la_edad",
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Polkas%20de%20la%20edad.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Polkas%20de%20la%20edad.mp3",
+              "estable": true,
+              "seccion": "Inéditas",
+              "referencia": "Un Pingüino en mi Ascensor",
+              "descripcion": ""
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": ""
+        },
+        {
+          "numero": 11,
+          "titulo": "Tu como yo",
+          "slug": "tu_como_yo",
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Tu%20como%20yo.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/Tu%20como%20yo.mp3",
+              "estable": true,
+              "seccion": "Inéditas",
+              "referencia": "Un Pingüino en mi Ascensor",
+              "descripcion": ""
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": ""
         }
       ],
-      "total_canciones": 5
+      "total_canciones": 11
     }
   ],
   "recopilaciones_y_ediciones": [

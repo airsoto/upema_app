@@ -1,6 +1,8 @@
 import SwiftUI
 
 struct HistoryView: View {
+    var showsNavigationTitle = true
+
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 22) {
@@ -28,6 +30,6 @@ struct HistoryView: View {
             }.padding()
         }
         .background(Color.black)
-        .navigationTitle("Historia")
+        .navigationTitle(showsNavigationTitle ? "El grupo" : "")
     }
 }

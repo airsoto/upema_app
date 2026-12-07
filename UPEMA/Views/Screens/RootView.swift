@@ -12,8 +12,8 @@ struct RootView: View {
                     .tabItem { Label("Álbumes", systemImage: "square.stack.fill") }
                 NavigationStack { PlaylistsView() }
                     .tabItem { Label("Listas", systemImage: "music.note.list") }
-                NavigationStack { HistoryView() }
-                    .tabItem { Label("Historia", systemImage: "clock.arrow.circlepath") }
+                NavigationStack { AscensorView() }
+                    .tabItem { Label("Ascensor", systemImage: "arrow.up.arrow.down.square.fill") }
             }
             if player.currentSong != nil {
                 MiniPlayer().padding(.bottom, 49)
@@ -25,4 +25,3 @@ struct RootView: View {
         } message: { Text(player.errorMessage ?? "") }
     }
 }
-

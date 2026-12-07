@@ -74,7 +74,7 @@ struct HomeView: View {
                 .lineLimit(2)
                 .minimumScaleFactor(0.7)
                 .allowsTightening(true)
-                .frame(width: 150, minHeight: 38, alignment: .topLeading)
+                .frame(width: 150, height: 38, alignment: .topLeading)
             Text(album.anio.map(String.init) ?? "")
                 .font(.caption)
                 .foregroundStyle(.secondary)

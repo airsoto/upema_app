@@ -3703,10 +3703,960 @@
       "total_canciones": 13
     },
     {
-      "titulo": "Concierto",
-      "tipo": "álbum",
+      "titulo": "Concierto Becerril 2001",
+      "anio": 2001,
+      "sello": "Directo",
+      "tipo": "concierto",
       "portada_url": "asset://ConcertArtwork",
-      "canciones": []
+      "canciones": [
+        {
+          "numero": 1,
+          "titulo": "Arqueología en mi jardín",
+          "slug": "arqueologia_en_mi_jardin_concierto_becerril_2001",
+          "duracion_segundos": 186,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 01:20–04:26",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Arqueología en mi jardín (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Ya no me preocupa la postura en que duermo\ncada noche una aventura, ya no me amuermo\ntodo mi tiempo es para la arqueología\nes mi ilusión, mi sustento, mi única alegría\nblandiendo mi pequeño azadón\nsoy carne de una superproducción\nvoy a encontrar el arca\no tal vez una sandalia de Amílcar Barca\nPor fin\narqueología en mi jardín\nAh um para yeh, yeh, yeh\nse que algún día encontraré\nlo que busco\nBusca con cuidado, mira en ese pedrusco\nes el sitio indicado, hay un sarcófago etrusco\nla palangana de Poncio Pilato\n\nuna lentilla del primo de Viriato\ndetrás de cada maceta\npuedes encontrar una teta\nde la Venus de Milo\nhay que actuar con sigilo\nPor fin\narqueología en mi jardín\nSe que no debo traspasar la línea negra\nque separa los lindes del huerto de mi suegra\npero es que al fondo hay algo que brilla\naunque me matará si me pilla\nJuro que sólo será un momento\nestoy cavando, esto es más duro que el cemento\nvuelo por los aires, vieja borracha\nsembraste de minas tu campo de remolacha\nQue bien, que bien\narqueología en el edén."
+        },
+        {
+          "numero": 2,
+          "titulo": "Tú me indices al mal",
+          "slug": "tu_me_indices_al_mal_concierto_becerril_2001",
+          "duracion_segundos": 213,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/T%C3%BA%20me%20indices%20al%20mal_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/T%C3%BA%20me%20indices%20al%20mal_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 04:32–08:05",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Tú me indices al mal (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo nunca hubiera irrumpido a tiros\nen el restaurante chino\nno se me habría ocurrido\nquemar a lo bonzo a la nieta de vecino\nnunca lo hubiera hecho por propia iniciativa\nacaso me crees capaz de una crueldad tan excesiva\nhipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal.\nYo nunca hubiera metido\nel gato en el microondas\nno se me habría ocurrido\nllenar la bañera de anacondas\nnunca lo hubiera hecho...\nYo no habría atropellado\na la anciana que cruzaba el paso de cebra\nnunca hubiera dejado\nen el parvulario la botella de ginebra\nnunca lo hubiera hecho por propia iniciativa\nacaso me crees capaz de una crueldad tan excesiva\nhipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal.\nEncerrado en la celda de aislamiento\nespero el veredicto del juez\nsolo en el último momento\nme di cuenta de que hice una estupidez\nme engatusaste con tus encantos\nme fascinó tu tono de voz\nte decía por ti viviría en Tres Cantos\npor ti viviré en Badajoz.\nHipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal."
+        },
+        {
+          "numero": 3,
+          "titulo": "C.A.M.P.",
+          "slug": "c_a_m_p_concierto_becerril_2001",
+          "duracion_segundos": 163,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/C.A.M.P_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/C.A.M.P_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 08:05–10:48",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "C.A.M.P. (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo no sabía qué hacer para lavar más blanco que mi vecina\na mi marido le echaron del banco y se dio a la cocaína\nraya que te ralla\nnos dejábamos la vida en la nariz\nhasta que apareciste en la pantalla\ny me hiciste feliz\nDéjame ser tu bote de Colón\ndéjame ser tu paquete de Kalia\nquiero que me hagas tuya en la televisión\ny no pienso buscar\ny no pienso comparar\nporque sé que no voy a encontrar a nadie como tú\nManuel Luque.\nFaltaban cuatro días para la comunión de mi Mari Puri\nse echó el bote de ácido sulfúrico encima, quedando peor que Ian Dury\nmi marido empezó a fumar porros\npero a mí todo me da igual\nporque aunque mi hija esté hecha unos zorros\nse que ahora todo va a cambiar\nDéjame ser tu bote de Colón\ndéjame ser tu paquete de Kalia\nquiero que me hagas tuya en la televisión\ny no pienso buscar\ny no pienso comparar\nporque sé que no voy a encontrar a nadie como tú\nManuel Luque."
+        },
+        {
+          "numero": 4,
+          "titulo": "Salchichon",
+          "slug": "salchichon_concierto_becerril_2001",
+          "duracion_segundos": 168,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Salchichon_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Salchichon_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 10:47–13:35",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Salchichon (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Es un domingo aburrido aquí en la ciudad\ny hemos pensado ir al campo a merendar\nasí que coge los sandwiches, los canapés,\ny la radio.\nEl salchichón, el Nescafé,\nlos bollicaos, pastas de té,\nel Bitter Kas,\nla vichissoise,\nel salchichón.\nEl pollo asao, la bechamel,\nel bacalao, el JB,\nel Bitter Kas, mucho foie gras,\nel salchichón.\nDemos las gracias, amigos, a nuestra mamá\nque trabajó todo el día sin parar\nha preparado los sandwiches, los canapés,\ny la radio.\nEl ColaCao, el Tulipan,\ny la cassette de Georgie Dann,\nel Bitter Kas, el Diario As,\nel salchichón.\nPero al llegar al pinar, empezó a diluviar\n\ny nadie había traído el anorak\ncogimos todos los sandwiches, los canapés,\ny la radio.\nY aquí nos ves,\nde vuelta en la ciudad,\ncon la tortilla, el chorizo,\nlas pastas de té y el salchichón,\nel bacalao, la fabada,\nel pastel de nuez y el salchichón,\nel Bitter Kas, la cerveza,\nla Leche Pascual\ny el salchichón."
+        },
+        {
+          "numero": 5,
+          "titulo": "Piernas ortopédicas",
+          "slug": "piernas_ortopedicas_concierto_becerril_2001",
+          "duracion_segundos": 161,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Piernas%20ortop%C3%A9dicas_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Piernas%20ortop%C3%A9dicas_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 13:40–16:21",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Piernas ortopédicas (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Me he comprado unas piernas\npiernas ortopédicas\n\nson el último grito\nde la industria médica.\nSon de aluminio y fibra de vidrio\nhechas en América\ny son la envidia de mis amigos\npues me siento tan bien al andar\nque me dan ganas de cantar.\nDesde que tengo piernas\npiernas ortopédicas\nlas mujeres me acosan\nse ponen histéricas.\nQuieren tocarlas, acariciar mis...\npiernas ortopédicas.\ny yo las dejo, no soy de piedra\nsino de una extraña aleación\nde aluminio, fibra y carbón.\nNonainonai, nainonai, nanonai, nonai, nonai\nNonainonai, nainonai, nanonai, nonai, nonai\nNainonai, nainonai\nMe he comprado unas piernas\npiernas ortopédicas\nson el último grito\nde la industria médica.\nSon de aluminio y fibra de vidrio\nhechas en América\ny son la envidia de mis amigos\npues me siento tan bien al andar\nque me dan ganas de cantar.\nNonainonai, nainonai, nanonai, nonai, nonai\nNonainonai, nainonai, nanonai, nonai, nonai\nHey ou, hey ou, hey ou, hey ou\nHey ou, hey ou, hey ou, hey ou\nNainonai, nainonai"
+        },
+        {
+          "numero": 6,
+          "titulo": "Juegas con mi corazón",
+          "slug": "juegas_con_mi_corazon_concierto_becerril_2001",
+          "duracion_segundos": 241,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Juegas%20con%20mi%20coraz%C3%B3n_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Juegas%20con%20mi%20coraz%C3%B3n_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 16:28–20:29",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Juegas con mi corazón (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Cuantas veces te he pedido, nena\nven conmigo esta noche a la verbena\ny tu te acabas tranquila tu caña\ny me dices que soy un hortera\nque ya no se bailan suspiros de España\nque estamos en una nueva era.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?, wo, wo, wo.\nY mañana yo tendré una horrible resaca\ny tú traerás tu petaca\nllena de Patxaran, ua, ua, ua, ua.\nDirás que me vieron bailar sevillanas\ncon unas hippies alemanas\nque piense en el \"que dirán\", ua, ua, ua, ua.\nSabía que pondrías las cosas claras\nlos puntos sobre las íes\npero nunca imaginé que me amenazaras\ncon irte a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\nwo, oh, oh\nwo, oh, oh\nno, no, no, no, no, no, no.\nCuantas veces te he pedido, nena\nven conmigo a ver la luna llena\ny tu te vas a ver a Ciento bailando\nno me engañas, se que te gusta Fernando.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿que te he hecho yo?, wo, wo, wo\nY mañana tu tendrás una horrible resaca\ny no traerás tu petaca\npedirás un Tilenol, wo, wo, wo, wo.\nCreo que te vieron tirada en la calle\ndemasiados Tequilas en El valle\n¡Qué degeneración! no, no, no, no.\nY yo no puedo aunque quiero\nponer los puntos sobre las íes\nporque no tengo dinero\npara irme a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\n¿Por qué me tratas así?\nsi sabes que estoy loco por tí\ny tu:\nJuegas con mi corazón."
+        },
+        {
+          "numero": 7,
+          "titulo": "Arzobispo Makarios",
+          "slug": "arzobispo_makarios_concierto_becerril_2001",
+          "duracion_segundos": 199,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Arzobispo%20Makarios_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Arzobispo%20Makarios_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 20:41–24:00",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Arzobispo Makarios (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "En su despacho presidencial\nSu eminencia lo intuye, algo va mal\noigo voces fuera, ¿qué es lo que pasa?\nlos turcos han rodeado la casa\nNo queda tiempo para reaccionar\nsuspira y se dirige hacia el mueble-bar\ndónde está la ginebra, quiero hacerme un cubata\nnecesito algo fuerte, estoy harto de horchata.\nArzobispo Makarios, se acabó tu botella de Larios\ntraicionaste al pueblo chipriota\nahora estás ahí, echando la pota\nLlora, llora como mujer\nlo que no supiste defender como hombre.\nEs el final, la rebelión ha triunfado\nel arzobispo ha sido desterrado\nahora vive en una isla griega\ny sólo se preocupa de su bodega\nunas cuantas botellas de vino de Rioja\ny la discografía de Isabel Pantoja\nson la única ilusión en su eterno veraneo\nen el marco incomparable del azul mar Egeo.\nArzobispo Makarios, se acabó tu botella de Larios\ntraicionaste al pueblo chipriota\nahora estás ahí, echando la pota\nLlora, llora como mujer\nlo que no supiste defender como hombre."
+        },
+        {
+          "numero": 8,
+          "titulo": "Mi Café",
+          "slug": "mi_cafe_concierto_becerril_2001",
+          "duracion_segundos": 197,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Mi%20Caf%C3%A9_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Mi%20Caf%C3%A9_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 25:11–28:28",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Mi Café (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Es un largo camino el que conduce al Aconcagua\ny Juan Valdés lo sabe mientras rema en su piragua\ndía tras día la misma travesía\nme fastidia esta selva\nNo pude comprar el Telva.\nEl bara de Saimaza vendrá hoy o mañana\na ver el café en su Suzuki Santana\ndía tras día la misma tonteria:\n\"Este año va güeno\", yo un día le enveneno.\nYo odio el café\ny es que no se dan cuenta de que odio el café\ncon leche o cortado\nyo odio el café\ny es que a nadie le importa que yo odie el café\ny estoy hasta la coronilla\nlo que a mí me gusta es la manzanilla\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans.\nSería más fácil cultivarlo en la llanura\nsubir al Aconcagua es una tarea dura\ndía tras día la misma agonía\nmi burra ha dimitido, ¡bastante ha resistido!\npero el que crece en el monte tiene todo el sabor\nel café de Colombia es el mejor\ndía tras día yo esto no lo sabía\nni un anuncio más, ¡se acabó la publicidad!.\nYo odio el café\nes que no se dan cuenta de que odio el café\ncon leche o cortado\nyo odio el café\ny es que a nadie le importa que yo odie el café\ny estoy hasta la coronilla\nlo que a mí me gusta es la manzanilla\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans.\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans."
+        },
+        {
+          "numero": 9,
+          "titulo": "Tengo alopecia",
+          "slug": "tengo_alopecia_concierto_becerril_2001",
+          "duracion_segundos": 140,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Tengo%20alopecia_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Tengo%20alopecia_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 29:53–32:13",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Tengo alopecia (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Tengo alopecia no me importa decirlo aquí\nTelly Savalas siempre fué un héroe para mí\nMi serie favorita era Kojak, ¡claro está!\ny la que más odiaba era Sandokán, ...vaya gañán.\n\nTengo alopecia y no me duele confesar\nque Lluís Llongueras siempre me ha caido fatal\nenriquecido tomando el pelo a los demás\ny eso me irrita porque yo no gasto en champú\n¿qué te creías tu?\n¡la caspa nunca me afectó!\nNo uso fijador, tampoco secador\ndel peine yo me he hecho objetor.\nTengo alopecia como Zinedine Zidane\ncomo Guardiola y como el malo de Supermán\nVarufakis, Synead O'connor y John Malkovich\nTengo alopecia y eso no me impide ser feliz uouooohhh."
+        },
+        {
+          "numero": 10,
+          "titulo": "El balneario",
+          "slug": "el_balneario_concierto_becerril_2001",
+          "duracion_segundos": 249,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/El%20balneario_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/El%20balneario_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 32:16–36:25",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El balneario (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo solía ser fuerte como un roble\npero nada es perdurable\nhoy mi cuerpo es delicado y sensible\nmi salud bastante endeble.\nEn este balneario\ndonde vine a acabar mis días\nse empeñó mi sobrino Zacarías\nen que era lo mejor.\nNada como las aguas termales\npara mi problema de cervicales\nmis afecciones renales\ny mi cáncer de pulmón.\nPero en este balneario\nla comida es asquerosa\nlas enfermeras espantosas\nel servicio es demencial.\nY ya tengo avisado al notario\npara que desherede a mi sobrino\nese pelota cretino\nque me metió en este lugar.\nEstoy harto de fuentes medicinales\nde baños en oscuros manantiales\n\nde la importancia de las sales\ndel agua mineral sin gas.\nY a cada día que pasa en el balneario\nse acrecienta mi odio a este mundo ingrato.\nAumenta mi pasión por el asesinato\nmi único deseo es matar\ny sé que el comisario\nno sospecharía de un pobre anciano\nabstraído al estudio del derecho romano\ny la filosofía oriental.\nEn este sanatorio\nlos demás pierden el tiempo jugando al mus\nyo repaso mi arsenal y escucho a Obús\na volumen brutal.\nEn este purgatorio\nencontré mi entretenimiento\nel remedio al aburrimiento\nliquidando visitantes sin piedad.\nAyer estrangulé a una concejala\ncuando inauguraba la nueva sala\ny tengo guardada una bala\npara el ministro de Sanidad.\nHoy va a correr la sangre en el balneario."
+        },
+        {
+          "numero": 11,
+          "titulo": "Pruebas de paternidad",
+          "slug": "pruebas_de_paternidad_concierto_becerril_2001",
+          "duracion_segundos": 165,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Pruebas%20de%20paternidad_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Pruebas%20de%20paternidad_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 36:34–39:19",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Pruebas de paternidad (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "No me vengas con que soy el clásico hispano\nlos celos nunca me impidieron dormir\naunque creo que esta vez se te ha ido la mano\nporque este niño es igual que el del butano.\nTú dices que soy muy moro, nena, pero...\n\nni siquiera mi apellido te servirá\npregunta a los vecinos si exagero\nporque este niño es igual que el panadero.\nNunca me importaron tus amantes\nsi yo soy fiel es por pura timidez\npor eso si ahora quiero estrangularte\nes porque este niño es igual que el de Espasa Calpe.\nY ahora entiendo porque tenemos\nla colección del Capitán Trueno.\nLucky Luke, Asterix, Tintin,\nRoberto Alcazar y Pedrín.\nEl Corán y la Biblia en verso.\nLas maravillas del universo.\nLa enciclopedia del bricolaje.\n50 historias de espionaje.\nNuevas recetas de cocina.\nLa historia de Japón y China.\n¿Cómo lo hacen los animales?.\nLos episodios nacionales.\nLas 1.000 mejores poesías\ny aprenda alemán en 7 días.\nPero lo que más me jode de este asunto\nes que el padre nunca pasa de presunto\nno me pienso hacer análisis de orina\nporque este niño es del que limpia la piscina."
+        },
+        {
+          "numero": 12,
+          "titulo": "Atrapados en el ascensor",
+          "slug": "atrapados_en_el_ascensor_concierto_becerril_2001",
+          "duracion_segundos": 213,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Atrapados%20en%20el%20ascensor_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Atrapados%20en%20el%20ascensor_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 39:22–42:55",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Atrapados en el ascensor (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Una noche más te espero en el portal\nfingiré de nuevo un encuentro casual\nuna de cal y otra de arena\nesta noche, nena\nharemos el amor\natrapados en el ascensor.\nAtrapados en el ascensor\nesta noche, nena, es para los dos\nNo trates de alcanzar el timbre de alarma\ntu resistencia me desarma\ntus padres no nos van a oír\nles encerré en el montacargas\nhoy no puedes darme largas\nhoy no podrás resistir.\nAtrapados en el ascensor\nesta noche, nena, es para los dos\nSácame de una vez el codo de la boca\nsabes que no me va el rollo masoca\ndeja de llamar a la portera\ncontigo no hay manera\nyo que puse toda mi ilusión\nen esta violación.\nAtrapados en el ascensor\nesta noche, nena, es para los dos"
+        },
+        {
+          "numero": 13,
+          "titulo": "Tu amigo fiel",
+          "slug": "tu_amigo_fiel_concierto_becerril_2001",
+          "duracion_segundos": 137,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Tu%20amigo%20fiel_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Tu%20amigo%20fiel_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 43:08–45:25",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Tu amigo fiel (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Cuando parece que tu suerte nunca va a mejorar,\ncuando la vida te maltrata como un animal.\nCuando nada te sale bien,\npuedes buscar un bar\ny encomendarte a San Miguel,\na Bacardi o a J&B,\nwhisky, ginebra, vodka, ron,\npacharán o moscatel,\nporque el alcohol será siempre tu amigo fiel.\nNacional o de importación,\nen botella o a granel,\nporque el alcohol será siempre tu amigo fiel.\nSi mañana te levantas y todo sigue igual,\ntal vez te jures a ti mismo que no beberás más.\nPero sé que vas a volver\na la barra del bar\ny encomendarte a San Miguel,\na Bacardi o a J&B,\nwhisky, ginebra, vodka, ron,\npacharán o moscatel,\nporque el alcohol será siempre tu amigo fiel.\nNacional o de importación,\nen botella o a granel,\nporque el alcohol será siempre tu amigo fiel.\nnanarana nanarana\nnanarana nanarana\nnananarananananana\nnananarananana\nnananaranananananananana"
+        },
+        {
+          "numero": 14,
+          "titulo": "Hey vicky",
+          "slug": "hey_vicky_concierto_becerril_2001",
+          "duracion_segundos": 148,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Hey%20vicky_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Hey%20vicky_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 45:38–48:06",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Hey vicky (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": ""
+        },
+        {
+          "numero": 15,
+          "titulo": "El sangriento final de Bobby Johnson",
+          "slug": "el_sangriento_final_de_bobby_johnson_concierto_becerril_2001",
+          "duracion_segundos": 144,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/El%20sangriento%20final%20de%20Bobby%20Johnson_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/El%20sangriento%20final%20de%20Bobby%20Johnson_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 48:07–50:31",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El sangriento final de Bobby Johnson (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Nunca debió amanecer aquel día gris en Nueva York\nen que a los Johnson se les ocurrió ir de visita al zoo\nnunca debió amanecer para el pequeño Bobby.\nQue quiso realizar el sueño de tantos escolares\nmetiéndose en la jaula de los osos polares\nnunca debió amanecer.\nY ahora todo el mundo llora\nMr. Johnson echa la culpa a su señora\nmaldito el día en que se te ocurrió\nllevar al niño de paseo al zoo de Nueva York\nEl presidente de la compañía de seguros\nllora desconsoladamente\ny soportando las estúpidas miradas de la estúpida gente\nlos pingüinos no dejan de llorar.\nLos osos no fueron conscientes de su error\nnotaron, eso sí, un ligero cambio de sabor\nno les acabó de convencer el pequeño Bobby.\nEstaba poco hecho, yo lo hubiera dejado diez minutos más en la sartén\nyo le habría añadido una pastilla de Avecrem\na cualquier cosa le llaman hoy comer.\nY ahora todo el mundo llora\nMr. Johnson echa la culpa a su señora\nmaldito el día en que se te ocurrió\nllevar al niño de paseo al zoo de Nueva York\nEl presidente de la compañía de seguros\nllora desconsoladamente\ny soportando las estúpidas miradas de la estúpida gente\nlos pingüinos no dejan de llorar."
+        },
+        {
+          "numero": 16,
+          "titulo": "Qué hay en mi pis?",
+          "slug": "que_hay_en_mi_pis_concierto_becerril_2001",
+          "duracion_segundos": 149,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Qu%C3%A9%20hay%20en%20mi%20pis%3F_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Qu%C3%A9%20hay%20en%20mi%20pis%3F_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 50:53–53:22",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Qué hay en mi pis? (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Qué hay en mi pis\nque ha encontrao doctor en mi análisis\nsi voy a morirme quiero saberlo\nno me tenga en un tris.\nQué hay en mi pis\nque me tiene al borde del paralís\nno quiero acabar en un sanatorio\nde Cangas de Onís.\nLo peor de todo es que muchas veces\nno les basta mi pipí\nquieren examinar mis heces\ny eso me saca de mí.\n\nQué hay en mi pis\nque hace que lo empiece a ver todo gris\nesto es peor que un programa doble\nde Ágata Lys.\nLo peor de todo es que muchas veces\nno les basta mi pipí\nquieren examinar mis heces\ny eso me saca de mí.\nQué hay en mi pis\nme encomiendo a San Francisco de Asís\nestoy tan acojonado que canto\nigual que los Bee Gees\nDíga qué hay en mi pis,\ndiga qué hay en mi pis,\ndiga qué hay en mi pis."
+        },
+        {
+          "numero": 17,
+          "titulo": "Espiando a mi vecina",
+          "slug": "espiando_a_mi_vecina_concierto_becerril_2001",
+          "duracion_segundos": 257,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Espiando%20a%20mi%20vecina_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Espiando%20a%20mi%20vecina_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 53:31–57:48",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Espiando a mi vecina (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "He cobrado el sueldo del último mes\nla paga extraordinaria, la primi de tres\nempeñé los candelabros, vendí el pequinés\ny ya tengo por fin en casa el telescopio Japonés\nes el último modelo\nideal para mi nueva perversión\nla causa de mi desvelo\nmi vicio inconfesable\nla conducta más reprobable.\nNo se lo que me pasa últimamente\nno dejo de espiar a mi vecina de enfrente.\nTumbada en la piscina con aire provocador\nvoluptuosamente se aplica el bronceador\nla veo nadar a braza\nla veo nadar a crol\nni siquiera Esther Williams lo haría mejor\nmaldigo a Mariano Medina\ncada vez que las nubes ocultan el sol\npor favor baja de nuevo a la piscina\nsaluda al verano con tu cuerpo serrano.\nNo se lo que me pasa últimamente\nno dejo de espiar a mi vecina de enfrente.\nAlgo me ha despertado\nme quedé dormido\nno tengo telescopio\nni nada parecido\nenfrente de mi casa\nla obra de siempre\nla misma excavadora\nese ruido estridente\ny el café se ha quedado frío\nla resaca de anoche va a durarme un mes\nel libro de derecho administrativo\nsigue en la página número seis.\nNo se lo que me pasa últimamente\nno dejo de espiar a mi vecina de enfrente."
+        },
+        {
+          "numero": 18,
+          "titulo": "Me han sodomizao",
+          "slug": "me_han_sodomizao_concierto_becerril_2001",
+          "duracion_segundos": 191,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Me%20han%20sodomizao_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Me%20han%20sodomizao_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 57:49–1:01:00",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Me han sodomizao (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Hace un mes que no me puedo sentar\ny la razón os la voy a contar\nMe han sodomizao\nuouo, me han sodomizao.\nFue en un pasillo de esos sin final\nen el metro de Ciudad Lineal\nMe han porculizao\nuouo, me han porculizao.\nSe me beneficiaron entre tres\ndos Nigerianos y uno de Leganés\nMe han agujereao\nuouo, me han agujereao.\nVaselina no quisieron usar...\nvaselina no quisieron usar\nni mantequilla, ni Tulipan\nme han atravesao\nuouo, me han atravesao.\nCuando pensé que ya iban a terminar\nuno gritó: ¡Quiero mear!\nY me han orinao\nuouo, y me han orinao.\nMe han sodomizao\nuouo, me han sodomizao.\nPara acabar os diré: ¡menos mal...\n...que han inventado el Hemoal!\nEl cacas me han petao\nuouo, el cacas me han petao.\nMe han sodomizao\nuouo, me han sodomizao.\nuouo, me han sodomizao.\nuouo, me han porculizao.\nuouo, ha sido Manu Chao.\nMe ha puesto mirando para Bilbao."
+        },
+        {
+          "numero": 19,
+          "titulo": "He-Man y Barbie",
+          "slug": "he_man_y_barbie_concierto_becerril_2001",
+          "duracion_segundos": 184,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/He-Man%20y%20Barbie_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/He-Man%20y%20Barbie_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 1:01:14–1:04:18",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "He-Man y Barbie (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Dices que tengo mala reputación\nque soy malvado y perverso\nBarbie no hagas caso corazón\nsólo soy un máster del universo\nYo te contaría que estoy loco por tí\npero cómo quieres que lo pruebe\nsi lo único que sabes de mí\nes que valgo 999\nTú necesitas un macho hispano\nun hombre de los de antes\ny no ese impresentable americano\nque te han encasquetao los fabricantes\nHoy romperé el envoltorio\nque impide nuestro amor\ndéjame ser tu tenorio\nescápate conmigo por favor\nBarbie coge tu mejor vestido\nhe robado un coche teledirigido\nnos iremos de viaje\na la planta de menaje\ny entre botes de Mister Proper\nte enseñaré lo que en la tele no se ve\nte enseñaré lo que en la tele no se me ve\nte enseñaré lo que en la tele no se puede ver\nEsos maricones de clicks de Famobil\nno paran con sus estupideces\npero yo no voy a quedarme inmóvil\nse lo diré a Ramón Areces\nY a pesar de mi espada asesina\ny mi aspecto tan fiero\nse me pone la carne de gallina\ncuando un niño me mira y dice: \"¡Lo Quiero!\"\nA mi hermano lo compró el hijo de un taxista\nayer enterramos sus restos\nel chico quiso jugar a paracaidistas\ny le tiró a la calle desde el 6º\nDecídete pronto muñeca\nme han rebajado a 650\nhaz funcionar tu cabecita hueca\nque estoy viendo venir a la dependienta.\nBarbie coge tu mejor vestido\nhe robado un coche teledirigido\nnos iremos de viaje\na la planta de menaje\ny entre botes de Mister Proper\nte enseñaré lo que en la tele no se ve\nte enseñaré lo que en la tele no se me ve\nte enseñaré lo que en la tele no se puede ver\nBarbie Superstar"
+        },
+        {
+          "numero": 20,
+          "titulo": "Jota Jota",
+          "slug": "jota_jota_concierto_becerril_2001",
+          "duracion_segundos": 346,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Jota%20Jota_concierto_becerril_2001.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_becerril_2001/Jota%20Jota_concierto_becerril_2001.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto Becerril-2001",
+              "descripcion": "Grabación en directo · 1:04:39–1:10:25",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Jota Jota (Concierto Becerril 2001)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Él tenía una Vespa roja toda llena de adhesivos\nun descapotable especial y dos preciosos deportivos\ntodas las chicas suspiraban por su amor\nse llamaba Jota Jota, era el \"Relaciones\" de OH.\nTenía un apartamento en Majadahonda y un chalet en La Florida\ntodos se reían con sus gracias sobre el Sida\nveraneaba en Marbella y en Navidades iba a Ibiza\ny en Semana Santa esquiaba en Suiza.\nUna noche, mientras sus amiguetes jugaban la última partida de billar\nen el cuarto de baño Jota Jota se quiso suicidar\nle ingresaron medio muerto en la UVI del \"Ramón y Cajal\"\nla sala de espera abarrotada, lo mejor de la Jet municipal.\nHoy hace un año de eso y Jota Jota vive en El Escorial\nsiempre está en una silla de ruedas, se quedó paralítico cerebral\nsus más fieles amigas, que una vez al mes le vienen a ver\nse marchan a toda prisa, han quedado en \"Blues\" Alberto Alcocer\nSus amiguetes se han repartido la Vespa y la mesa de billar\nlos tres coches están en Londres, en Sotheby´s los van a subastar.\n\nY hoy Jota Jota parece cansado, sentado delante del gran ventanal\nla mirada en el infinito, quién sabe en lo que pensará."
+        }
+      ],
+      "total_canciones": 20
+    },
+    {
+      "titulo": "Concierto Sala Kaya (Guadarrama) 2025",
+      "anio": 2025,
+      "sello": "Directo",
+      "tipo": "concierto",
+      "portada_url": "asset://ConcertArtwork",
+      "canciones": [
+        {
+          "numero": 1,
+          "titulo": "Arqueología en mi jardín",
+          "slug": "arqueologia_en_mi_jardin_concierto_guadarrama_2025",
+          "duracion_segundos": 236,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 00:21–04:17",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Arqueología en mi jardín (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Ya no me preocupa la postura en que duermo\ncada noche una aventura, ya no me amuermo\ntodo mi tiempo es para la arqueología\nes mi ilusión, mi sustento, mi única alegría\nblandiendo mi pequeño azadón\nsoy carne de una superproducción\nvoy a encontrar el arca\no tal vez una sandalia de Amílcar Barca\nPor fin\narqueología en mi jardín\nAh um para yeh, yeh, yeh\nse que algún día encontraré\nlo que busco\nBusca con cuidado, mira en ese pedrusco\nes el sitio indicado, hay un sarcófago etrusco\nla palangana de Poncio Pilato\n\nuna lentilla del primo de Viriato\ndetrás de cada maceta\npuedes encontrar una teta\nde la Venus de Milo\nhay que actuar con sigilo\nPor fin\narqueología en mi jardín\nSe que no debo traspasar la línea negra\nque separa los lindes del huerto de mi suegra\npero es que al fondo hay algo que brilla\naunque me matará si me pilla\nJuro que sólo será un momento\nestoy cavando, esto es más duro que el cemento\nvuelo por los aires, vieja borracha\nsembraste de minas tu campo de remolacha\nQue bien, que bien\narqueología en el edén."
+        },
+        {
+          "numero": 2,
+          "titulo": "Juegas con mi corazón",
+          "slug": "juegas_con_mi_corazon_concierto_guadarrama_2025",
+          "duracion_segundos": 217,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Juegas%20con%20mi%20coraz%C3%B3n_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Juegas%20con%20mi%20coraz%C3%B3n_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 04:18–07:55",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Juegas con mi corazón (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Cuantas veces te he pedido, nena\nven conmigo esta noche a la verbena\ny tu te acabas tranquila tu caña\ny me dices que soy un hortera\nque ya no se bailan suspiros de España\nque estamos en una nueva era.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?, wo, wo, wo.\nY mañana yo tendré una horrible resaca\ny tú traerás tu petaca\nllena de Patxaran, ua, ua, ua, ua.\nDirás que me vieron bailar sevillanas\ncon unas hippies alemanas\nque piense en el \"que dirán\", ua, ua, ua, ua.\nSabía que pondrías las cosas claras\nlos puntos sobre las íes\npero nunca imaginé que me amenazaras\ncon irte a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\nwo, oh, oh\nwo, oh, oh\nno, no, no, no, no, no, no.\nCuantas veces te he pedido, nena\nven conmigo a ver la luna llena\ny tu te vas a ver a Ciento bailando\nno me engañas, se que te gusta Fernando.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿que te he hecho yo?, wo, wo, wo\nY mañana tu tendrás una horrible resaca\ny no traerás tu petaca\npedirás un Tilenol, wo, wo, wo, wo.\nCreo que te vieron tirada en la calle\ndemasiados Tequilas en El valle\n¡Qué degeneración! no, no, no, no.\nY yo no puedo aunque quiero\nponer los puntos sobre las íes\nporque no tengo dinero\npara irme a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\n¿Por qué me tratas así?\nsi sabes que estoy loco por tí\ny tu:\nJuegas con mi corazón."
+        },
+        {
+          "numero": 3,
+          "titulo": "El sendero luminoso",
+          "slug": "el_sendero_luminoso_concierto_guadarrama_2025",
+          "duracion_segundos": 167,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/El%20sendero%20luminoso_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/El%20sendero%20luminoso_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 08:11–10:58",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El sendero luminoso (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Columpiándome en mi hamaca\njunto al lago Titicaca\nestudio la escarlatina\nen la población alpina.\nYo hacía fotografías\npara llevar a mis tías\ncon la nueva Kodak Disco\nque me había comprado en Frisco.\nCómo podía yo prever\nque esto me iba a suceder\nla querrilla me ha tomado\npor un agente infiltrado.\n\nEl sendero luminoso\nme persigue sin reposo\nvan gritando: Che boludo\ndeténgase pelotudo.\nEl cóndor pasa\ny quiero volver a casa.\nEl cóndor pasa\ny quiero volver a casa.\nHe acudido a las misiones\nsólo me han dado sermones\nel procónsul honorario\nestá reunido con Belisario.\nEn todas la embajadas\nme despiden a patadas\nllevo más de cuatro lunas\nescondido entre las dunas.\nComo congelados Frinca\nsoy un auténtico Inca\nsi se entera Vargas Llosa\nmi historia será famosa.\nEl sendero luminoso\nme persigue sin reposo\nvan gritando: Che boludo\ndeténgase pelotudo.\nEl cóndor pasa\ny quiero volver a casa.\nEl cóndor pasa\ny quiero volver a casa.\nEl sendero luminoso\nme persigue sin reposo\nvan gritando: Che boludo\ndeténgase pelotudo.\nEl cóndor pasa\ny quiero volver a casa.\nEl cóndor pasa\ny quiero volver a casa."
+        },
+        {
+          "numero": 4,
+          "titulo": "Foie gras",
+          "slug": "foie_gras_concierto_guadarrama_2025",
+          "duracion_segundos": 190,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Foie%20gras_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Foie%20gras_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 12:21–15:31",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Foie gras (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Ni las ostras, ni el caviar,\npara mí no existe otro manjar,\nfoie gras, foie gras\npara merendar.\nEl chorizo es tan vulgar,\nla Nocilla me hace vomitar,\nfoie gras, foie gras\nalimento sin par.\nSi estás untado en pan\neres como un imán,\nyo soy tu superfán.\nFoie gras, foie gras\nsolo tú sacias mi apetito,\nfoie gras\nLa Piara es mi favorito,\nfoie gras, foie gras\nsi lo como siempre repito,\nfoie gras\nyo te necesito.\nLas galletas Chiquilín\ndas más asco que un disco de Queen,\nfoie gras, foie gras\nno te cambio jamás.\nSi me das un Actimel\nyo te pego en la cara con él,\nfoie gras, foie gras\ntú si que eres lo más.\nSi estás untado en pan\neres como un imán,\nyo soy tu superfán.\nFoie gras, foie gras\nsolo tú sacias mi apetito,\nfoie gras\nLa Piara es mi favorito,\nfoie gras, foie gras\nsi lo como siempre repito,\nfoie gras\nyo te necesito."
+        },
+        {
+          "numero": 5,
+          "titulo": "C.A.M.P.",
+          "slug": "c_a_m_p_concierto_guadarrama_2025",
+          "duracion_segundos": 166,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/C.A.M.P_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/C.A.M.P_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 16:18–19:04",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "C.A.M.P. (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo no sabía qué hacer para lavar más blanco que mi vecina\na mi marido le echaron del banco y se dio a la cocaína\nraya que te ralla\nnos dejábamos la vida en la nariz\nhasta que apareciste en la pantalla\ny me hiciste feliz\nDéjame ser tu bote de Colón\ndéjame ser tu paquete de Kalia\nquiero que me hagas tuya en la televisión\ny no pienso buscar\ny no pienso comparar\nporque sé que no voy a encontrar a nadie como tú\nManuel Luque.\nFaltaban cuatro días para la comunión de mi Mari Puri\nse echó el bote de ácido sulfúrico encima, quedando peor que Ian Dury\nmi marido empezó a fumar porros\npero a mí todo me da igual\nporque aunque mi hija esté hecha unos zorros\nse que ahora todo va a cambiar\nDéjame ser tu bote de Colón\ndéjame ser tu paquete de Kalia\nquiero que me hagas tuya en la televisión\ny no pienso buscar\ny no pienso comparar\nporque sé que no voy a encontrar a nadie como tú\nManuel Luque."
+        },
+        {
+          "numero": 6,
+          "titulo": "Jota Jota",
+          "slug": "jota_jota_concierto_guadarrama_2025",
+          "duracion_segundos": 221,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Jota%20Jota_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Jota%20Jota_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 19:30–23:11",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Jota Jota (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Él tenía una Vespa roja toda llena de adhesivos\nun descapotable especial y dos preciosos deportivos\ntodas las chicas suspiraban por su amor\nse llamaba Jota Jota, era el \"Relaciones\" de OH.\nTenía un apartamento en Majadahonda y un chalet en La Florida\ntodos se reían con sus gracias sobre el Sida\nveraneaba en Marbella y en Navidades iba a Ibiza\ny en Semana Santa esquiaba en Suiza.\nUna noche, mientras sus amiguetes jugaban la última partida de billar\nen el cuarto de baño Jota Jota se quiso suicidar\nle ingresaron medio muerto en la UVI del \"Ramón y Cajal\"\nla sala de espera abarrotada, lo mejor de la Jet municipal.\nHoy hace un año de eso y Jota Jota vive en El Escorial\nsiempre está en una silla de ruedas, se quedó paralítico cerebral\nsus más fieles amigas, que una vez al mes le vienen a ver\nse marchan a toda prisa, han quedado en \"Blues\" Alberto Alcocer\nSus amiguetes se han repartido la Vespa y la mesa de billar\nlos tres coches están en Londres, en Sotheby´s los van a subastar.\n\nY hoy Jota Jota parece cansado, sentado delante del gran ventanal\nla mirada en el infinito, quién sabe en lo que pensará."
+        },
+        {
+          "numero": 7,
+          "titulo": "No es el mejor momento para hacerse perro-flauta",
+          "slug": "no_es_el_mejor_momento_para_hacerse_perro_flauta_concierto_guadarrama_2025",
+          "duracion_segundos": 263,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/No%20es%20el%20mejor%20momento%20para%20hacerse%20perro-flauta_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/No%20es%20el%20mejor%20momento%20para%20hacerse%20perro-flauta_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 24:24–28:47",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "No es el mejor momento para hacerse perro-flauta (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Y hay una asesino en serie suelto en la ciudad\ntiene atemorizada a toda la comunidad\nsus crímenes responden a una misma pauta\nsólo liquida\nperroflautas\nPerroflautas, tralará\nperroflautas, tralará\ndesde luego, hay que ver\nY a mi prima que siempre había sido supertrendy\nle ha dado por ponerse camisetas de Melendi\nyo le digo prima cuidao que hay un asesino\nquítate por Dios ese pañuelo Palestino\nPalestino, tralará\nPalestino tralará\ny le digo también\nYo creo que deberías depilarte el sobaco\nyo creo que deberías no escuchar tanto a Macaco\nyo creo que deberías ser un poco más cauta\nno es el mejor momento\npara hacerse perroflauta\nMi prima no me escucha y se ha ido a una casa okupa\ny ha pintado el signo hippy con tippex en su chupa\nse ha apuntado a un taller de payaso callejero\nque incluye monociclo, diábolo y tragafuegos\nTragafuegos, tralará\ntragafuegos, tralará\nesto va a acabar mal\nYo creo que deberías depilarte el sobaco\nyo creo que deberías no escuchar tanto a Macaco\nyo creo que deberías ser un poco más cauta\nno es el mejor momento\npara hacerse perroflauta\nY hoy han encontrado el cadáver de mi prima\nlo que quedaba de su perro lo habían colocado encima\nsus efectos personales me los trajo un tío con rastas\ny yo se los he vendido a una casa de subastas\nDe subastas tralará\nde subastas tralará\nmira que te advertí\nYo creo que deberías depilarte el sobaco\nyo creo que deberías no escuchar tanto a Macaco\nyo creo que deberías ser un poco más cauta\nno es el mejor momento\npara hacerse perroflauta\nPara hacerse perroflauta"
+        },
+        {
+          "numero": 8,
+          "titulo": "Qué hay en mi pis",
+          "slug": "que_hay_en_mi_pis_concierto_guadarrama_2025",
+          "duracion_segundos": 154,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Qu%C3%A9%20hay%20en%20mi%20pis_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Qu%C3%A9%20hay%20en%20mi%20pis_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 30:32–33:06",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Qué hay en mi pis (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Qué hay en mi pis\nque ha encontrao doctor en mi análisis\nsi voy a morirme quiero saberlo\nno me tenga en un tris.\nQué hay en mi pis\nque me tiene al borde del paralís\nno quiero acabar en un sanatorio\nde Cangas de Onís.\nLo peor de todo es que muchas veces\nno les basta mi pipí\nquieren examinar mis heces\ny eso me saca de mí.\n\nQué hay en mi pis\nque hace que lo empiece a ver todo gris\nesto es peor que un programa doble\nde Ágata Lys.\nLo peor de todo es que muchas veces\nno les basta mi pipí\nquieren examinar mis heces\ny eso me saca de mí.\nQué hay en mi pis\nme encomiendo a San Francisco de Asís\nestoy tan acojonado que canto\nigual que los Bee Gees\nDíga qué hay en mi pis,\ndiga qué hay en mi pis,\ndiga qué hay en mi pis."
+        },
+        {
+          "numero": 9,
+          "titulo": "Tú me indices al mal",
+          "slug": "tu_me_indices_al_mal_concierto_guadarrama_2025",
+          "duracion_segundos": 215,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/T%C3%BA%20me%20indices%20al%20mal_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/T%C3%BA%20me%20indices%20al%20mal_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 34:02–37:37",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Tú me indices al mal (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo nunca hubiera irrumpido a tiros\nen el restaurante chino\nno se me habría ocurrido\nquemar a lo bonzo a la nieta de vecino\nnunca lo hubiera hecho por propia iniciativa\nacaso me crees capaz de una crueldad tan excesiva\nhipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal.\nYo nunca hubiera metido\nel gato en el microondas\nno se me habría ocurrido\nllenar la bañera de anacondas\nnunca lo hubiera hecho...\nYo no habría atropellado\na la anciana que cruzaba el paso de cebra\nnunca hubiera dejado\nen el parvulario la botella de ginebra\nnunca lo hubiera hecho por propia iniciativa\nacaso me crees capaz de una crueldad tan excesiva\nhipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal.\nEncerrado en la celda de aislamiento\nespero el veredicto del juez\nsolo en el último momento\nme di cuenta de que hice una estupidez\nme engatusaste con tus encantos\nme fascinó tu tono de voz\nte decía por ti viviría en Tres Cantos\npor ti viviré en Badajoz.\nHipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal."
+        },
+        {
+          "numero": 10,
+          "titulo": "La balada de Benito Carrizosa",
+          "slug": "la_balada_de_benito_carrizosa_concierto_guadarrama_2025",
+          "duracion_segundos": 256,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/La%20balada%20de%20Benito%20Carrizosa_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/La%20balada%20de%20Benito%20Carrizosa_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 37:52–42:08",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "La balada de Benito Carrizosa (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Benito Carrizosa había perdido\nsu fortuna en el casino\ny además del tabaco\nhabía perdido medio kilo\ny además de estar flaco\nse dejó todo el dinero\nen la cruel ruleta del destino\n\nLa novia de Benito se fue con su mejor amigo\nel clásico flechazo\ncogieron un tren a Vigo\nla muy perra que ayer aún me decía te quiero\nte adoro, no me dejes, siempre voy a estar contigo\nA Benito sólo le quedaba\nsu Golf GTI turbo inyección\npero se jodió el invento\nno pasó la revisión\ntal vez tú puedas pensar\nque todo esto es un desatino\npero Benito Carrizosa está contento\nporque tiene un disco del Pingüino\nA Benito le echaron por las buenas del trabajo\nsin más explicaciones le mandaron al carajo\nsu brillante carrera se tornó en vil carrerilla\nsu porvenir dorado se lo cortaron de un tajo\nBenito se quiso librar\nde la mili por pies planos\npero en la tentativa se le fueron las manos\nno le sirvió de nada, le mandaron a Melilla\na defender la patria de intereses mahometanos.\nA Benito sólo le quedaba\nsu Golf GTI turbo inyección\npero se jodió el invento\nno pasó la revisión\ntal vez tú puedas pensar\nque todo esto es un desatino\npero Benito Carrizosa está contento\nporque tiene un disco del Pingüino"
+        },
+        {
+          "numero": 11,
+          "titulo": "Supergilipollas",
+          "slug": "supergilipollas_concierto_guadarrama_2025",
+          "duracion_segundos": 161,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Supergilipollas_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Supergilipollas_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 43:08–45:49",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Supergilipollas (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Eres elegante y guapo por no hablar de tu talento\nun líder innato, un capo, un auténtico portento\ntriunfan todas tus ideas en cuanto las desarrollas\nes una pena que seas supergilipollas.\nUn cerebro extraordinario, aún diría que te sales\nte conceden a diario premios internacionales\nBrilla todo lo que creas, conviertes piedras en joyas\nes una pena que seas supergilipollas.\nY tienes la sensación\nfastidiosa e irritante\nde que en la celebración\nno te aplauden lo bastante.\nNo comprendes que te ignoren pese a tu excelso trabajo\ny que sin embargo adoren a otros que están por debajo\nsi aunque es lo que más deseas nunca eres el que más follas\ntal vez se deba a que seas supergilipollas."
+        },
+        {
+          "numero": 12,
+          "titulo": "Un disco del Fary",
+          "slug": "un_disco_del_fary_concierto_guadarrama_2025",
+          "duracion_segundos": 224,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Un%20disco%20del%20Fary_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Un%20disco%20del%20Fary_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 46:46–50:30",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Un disco del Fary (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Fue al cumplir\nlos cuarenta y dos\ntu regalo\nme produjo un shock\nNo era una Nintendo,\nun móvil, ni un iPod\ntodavía no entiendo\nque me regalaras\nun disco del Fary\n\nNainonai, nainonai, nainonai\nCuando vi\nel paquete pensé\ndebe ser\nuna PSP\nLuego lo fui abriendo\ny me entró un temblor\ntodavía no entiendo\nque me regalaras\nun disco del Fary\nNainonai, nainonai, nainonai\nFary\nNainonai, nainonai, nainonai\n(ese solito, solito guapo)\nAl final\nme he hecho superfan\nvoy a ir\na verle a Guarromán\nQuiero ir con mi suegra\na ella siempre le gustó\noye, pues me alegra\nque me regalaras\nun disco del Fary\nNainionai, nainonai, nainonai"
+        },
+        {
+          "numero": 13,
+          "titulo": "Mi café",
+          "slug": "mi_cafe_concierto_guadarrama_2025",
+          "duracion_segundos": 468,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Mi%20caf%C3%A9_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Mi%20caf%C3%A9_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 52:30–1:00:18",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Mi café (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Es un largo camino el que conduce al Aconcagua\ny Juan Valdés lo sabe mientras rema en su piragua\ndía tras día la misma travesía\nme fastidia esta selva\nNo pude comprar el Telva.\nEl bara de Saimaza vendrá hoy o mañana\na ver el café en su Suzuki Santana\ndía tras día la misma tonteria:\n\"Este año va güeno\", yo un día le enveneno.\nYo odio el café\ny es que no se dan cuenta de que odio el café\ncon leche o cortado\nyo odio el café\ny es que a nadie le importa que yo odie el café\ny estoy hasta la coronilla\nlo que a mí me gusta es la manzanilla\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans.\nSería más fácil cultivarlo en la llanura\nsubir al Aconcagua es una tarea dura\ndía tras día la misma agonía\nmi burra ha dimitido, ¡bastante ha resistido!\npero el que crece en el monte tiene todo el sabor\nel café de Colombia es el mejor\ndía tras día yo esto no lo sabía\nni un anuncio más, ¡se acabó la publicidad!.\nYo odio el café\nes que no se dan cuenta de que odio el café\ncon leche o cortado\nyo odio el café\ny es que a nadie le importa que yo odie el café\ny estoy hasta la coronilla\nlo que a mí me gusta es la manzanilla\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans.\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans."
+        },
+        {
+          "numero": 14,
+          "titulo": "Pitis",
+          "slug": "pitis_concierto_guadarrama_2025",
+          "duracion_segundos": 157,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Pitis_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Pitis_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 1:01:33–1:04:10",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Pitis (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "(Estimados viajeros,\nel tren parará en todas las estaciones de su recorrido.\nExceptuando: Pitis)\nCuando yo era pequeño iba en tren de excursión,\nla gente se bajaba en cada estación\npero yo nunca vi\na nadie que bajara en Pitis,\nPitis\nLa gente se subía en Galapagar,\nen Torrelodones y en el Espinar,\npero yo nunca vi a nadie que subiera en Pitis,\nA nadie que subiera\nen Pitis, Pitis,\nPitis, Pitis\n¿Quién puede vivir en Pitis?\nconozco gente hasta en Palamós,\npero yo no conozco ni Dios\nde Pitis,\nen Pitis\nde Pitis\nen Pitis\nYo no sé porque coño han puesto una estación\nsi allí no se vea nadie debe ser de cartón\nno hay nadie en el andén,\nnadie que espere al tren en Pitis\nPitis\nEs como un decorado de ciencia ficción,\nun pueblo devastado por el sarampión,\nalgo debió ocurrir,\nno lo quieren decir en Pitis\nAlgo debió ocurrir\nen Pitis, Pitis,\nPitis, Pitis\n¿Quién puede vivir en Pitis?\nconozco gente hasta en Palamós,\npero yo no conozco ni Dios\nde Pitis, Pitis,\nPitis, Pitis\n¿Quién coño vive en Pitis?\nconozco gente hasta en Palamós,\npero yo no conozco ni Dios\nde Pitis, Pitis, Pitis\nPitis, Pitis, Pitis\nPitis, Pitis, Pitis\nPitis, Pitis, Pitis\nPitis!"
+        },
+        {
+          "numero": 15,
+          "titulo": "41 películas porno",
+          "slug": "41_peliculas_porno_concierto_guadarrama_2025",
+          "duracion_segundos": 279,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/41%20pel%C3%ADculas%20porno_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/41%20pel%C3%ADculas%20porno_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 1:05:54–1:10:33",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "41 películas porno (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Sucedió en los 90\ncuando aún existían los videoclubs\nBjork todavía cantaba\ncon los Sugarcubes\nYo estaba eligiendo películas\npara ver el fin de semana\ny entró la chica a la que quería\nno precisamente como hermana\nY mi fortuna sufrió\nel peor de los reveses\ncuando ella vio los títulos\nde mis uve hache eses\nLos títulos de mis uve hache eses\nEl silencio de los conejos\nEduardo Manospajeras\nCabalgando a Miss Daisy\nSodomiza como puedas\n7 pollas para 7 hermanas\nEntrevista con el pepino\nLa delgada raja roja\n20.000 lenguas de viaje intrauterino\nFollando con lobas\nAbierta hasta el amanecer\nPollón imposible\nLa princesa Chocholoko\nEl cartero siempre llama con el rabo\n\nAlguien penetró en el nido de Cuco\ny Si no soy Curro Jiménez, qué hago con este trabuco\nAsí ella vio que yo no era\nprecisamente un intelectual\nsino un desequiibrado\nun pervertido sexual\nUn tío con alguna clase de trastorno\ncapaz de ver cuarenta y una\npelículas porno\nCuarenta y una películas porno\nLa guarra de las galaxias\nEl polvo sobre el río Kwai\nEl club de la ducha\nSalvad la polla de Ryan\nArma rectal\nPolvo jurásico\nCariño me he follado a los niños\nMujeres al borde de un ataque de miembros\nEnculando a Forrester\nLos Pichapiedra\nNo sin mi polla\nPene de muerte\nEl cartero siempre llama con el rabo\nAlguien penetró en el nido de Cuco\nY Si no soy Curro Jiménez, qué hago con este trabuco\nNo entiendo a esas ridículas\nque piensan que es perverso\nque me gusten las películas\ncon títulos en verso\nEnsalada de pepino en colegio femenino\nNo es país para viejos, pero si para Conejos\nSe fue en busca de trabajo y le comieron lo de abajo\nCaray con el mayordomo qué largo tiene el maromo\nColegialas en celo aprenden ingles a pelo\nUna rajita madura para esta cosa tan dura\nLas Azafatas Se Abren De Patas\nCrema jugosa para jóvenes ansiosas\nVicky, Cristina, Barcelona y el señor de la bombona\nGepetto y Pepito Grillo a Pinocho sacan brillo\nMétemela tu mismo, mientras hacemos turismo\nSueca bisexual busca semental\nEn boca cerrada no entran moscas, pero entran pollas como roscas\nCura depravado busca coño depilado\nPara el estrés, polvos de tres en tres\nSúbeme una de butano y rómpeme todo el ano\nVacaciones de verano con el pepino en la mano\nGrandes tetas levantan braguetas\nEl cartero siempre llama con el rabo\nAlguien penetró en el nido de Cuco\nY Si no soy Curro Jiménez, qué hago con este trabuco"
+        },
+        {
+          "numero": 16,
+          "titulo": "Atrapados en el ascensor",
+          "slug": "atrapados_en_el_ascensor_concierto_guadarrama_2025",
+          "duracion_segundos": 263,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Atrapados%20en%20el%20ascensor_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Atrapados%20en%20el%20ascensor_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 1:10:56–1:15:19",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Atrapados en el ascensor (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Una noche más te espero en el portal\nfingiré de nuevo un encuentro casual\nuna de cal y otra de arena\nesta noche, nena\nharemos el amor\natrapados en el ascensor.\nAtrapados en el ascensor\nesta noche, nena, es para los dos\nNo trates de alcanzar el timbre de alarma\ntu resistencia me desarma\ntus padres no nos van a oír\nles encerré en el montacargas\nhoy no puedes darme largas\nhoy no podrás resistir.\nAtrapados en el ascensor\nesta noche, nena, es para los dos\nSácame de una vez el codo de la boca\nsabes que no me va el rollo masoca\ndeja de llamar a la portera\ncontigo no hay manera\nyo que puse toda mi ilusión\nen esta violación.\nAtrapados en el ascensor\nesta noche, nena, es para los dos"
+        },
+        {
+          "numero": 17,
+          "titulo": "El sangriento final de Bobby Johnson",
+          "slug": "el_sangriento_final_de_bobby_johnson_concierto_guadarrama_2025",
+          "duracion_segundos": 161,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/El%20sangriento%20final%20de%20Bobby%20Johnson_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/El%20sangriento%20final%20de%20Bobby%20Johnson_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 1:15:23–1:18:04",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El sangriento final de Bobby Johnson (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Nunca debió amanecer aquel día gris en Nueva York\nen que a los Johnson se les ocurrió ir de visita al zoo\nnunca debió amanecer para el pequeño Bobby.\nQue quiso realizar el sueño de tantos escolares\nmetiéndose en la jaula de los osos polares\nnunca debió amanecer.\nY ahora todo el mundo llora\nMr. Johnson echa la culpa a su señora\nmaldito el día en que se te ocurrió\nllevar al niño de paseo al zoo de Nueva York\nEl presidente de la compañía de seguros\nllora desconsoladamente\ny soportando las estúpidas miradas de la estúpida gente\nlos pingüinos no dejan de llorar.\nLos osos no fueron conscientes de su error\nnotaron, eso sí, un ligero cambio de sabor\nno les acabó de convencer el pequeño Bobby.\nEstaba poco hecho, yo lo hubiera dejado diez minutos más en la sartén\nyo le habría añadido una pastilla de Avecrem\na cualquier cosa le llaman hoy comer.\nY ahora todo el mundo llora\nMr. Johnson echa la culpa a su señora\nmaldito el día en que se te ocurrió\nllevar al niño de paseo al zoo de Nueva York\nEl presidente de la compañía de seguros\nllora desconsoladamente\ny soportando las estúpidas miradas de la estúpida gente\nlos pingüinos no dejan de llorar."
+        },
+        {
+          "numero": 18,
+          "titulo": "Vuelo en RyanAir",
+          "slug": "vuelo_en_ryanair_concierto_guadarrama_2025",
+          "duracion_segundos": 249,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Vuelo%20en%20RyanAir_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Vuelo%20en%20RyanAir_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 1:18:54–1:23:03",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Vuelo en RyanAir (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Vuelo en Ryanair\nno se si llegaré\nVuelo en Ryanair\nes una cuestión de fe\nAntes de entrar al avión\nya hemos tenido follón\nsolo te dejan pasar un bulto\ny un señor ha montado un tumulto\nVuelo en Ryanair\nya vamos a despegar\nVuelo en Ryanair\nno me dan de merendar\nPero me han vendido un rasca y gana\nque el premio es un fin de semana\nen un hotel, sin desayuno\naunque no le ha tocado a ninguno\nVuelo en Ryanair, vuelo en Ryanair\nVuelo en Ryanair\nes un auténtico infierno\nVuelo en Ryanair\nel viaje se hace eterno\nLa azafata me habla en inglés\ny a mi lado hay un senegalés\nque se ha quitado los calcetines\npor favor tráigame un Ballantines\nVuelo en Ryanair\ntremendo aterrizaje\nVuelo en Ryanair\nno encuentro mi equipaje\nMe han dicho que una maleta\nva en una avión hacia Creta\ny la otra rumbo a Siberia\nla próxima vez en Iberia\nVuelo en Ryanair, vuelo en Ryanair"
+        },
+        {
+          "numero": 19,
+          "titulo": "Espiando a mi vecina",
+          "slug": "espiando_a_mi_vecina_concierto_guadarrama_2025",
+          "duracion_segundos": 304,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Espiando%20a%20mi%20vecina_concierto_guadarrama_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_guadarrama_2025/Espiando%20a%20mi%20vecina_concierto_guadarrama_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala Kaya (Guadarrama) 05-04-2025",
+              "descripcion": "Grabación en directo · 1:24:51–1:29:55",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Espiando a mi vecina (Concierto Sala Kaya (Guadarrama) 2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "He cobrado el sueldo del último mes\nla paga extraordinaria, la primi de tres\nempeñé los candelabros, vendí el pequinés\ny ya tengo por fin en casa el telescopio Japonés\nes el último modelo\nideal para mi nueva perversión\nla causa de mi desvelo\nmi vicio inconfesable\nla conducta más reprobable.\nNo se lo que me pasa últimamente\nno dejo de espiar a mi vecina de enfrente.\nTumbada en la piscina con aire provocador\nvoluptuosamente se aplica el bronceador\nla veo nadar a braza\nla veo nadar a crol\nni siquiera Esther Williams lo haría mejor\nmaldigo a Mariano Medina\ncada vez que las nubes ocultan el sol\npor favor baja de nuevo a la piscina\nsaluda al verano con tu cuerpo serrano.\nNo se lo que me pasa últimamente\nno dejo de espiar a mi vecina de enfrente.\nAlgo me ha despertado\nme quedé dormido\nno tengo telescopio\nni nada parecido\nenfrente de mi casa\nla obra de siempre\nla misma excavadora\nese ruido estridente\ny el café se ha quedado frío\nla resaca de anoche va a durarme un mes\nel libro de derecho administrativo\nsigue en la página número seis.\nNo se lo que me pasa últimamente\nno dejo de espiar a mi vecina de enfrente."
+        }
+      ],
+      "total_canciones": 19
     },
     {
       "titulo": "Maquetas",
@@ -6181,7 +7131,7 @@
       "total_canciones": 12
     }
   ],
-  "total_albumes_principales": 19,
+  "total_albumes_principales": 20,
   "total_recopilaciones_y_ediciones": 8,
   "canciones_sueltas_con_audio": [],
   "actualizado_con": [
@@ -6199,12 +7149,13 @@
     "un_pinguino_discografia_fascinante_universo_actualizado.json",
     "Pegado text.txt (HTML Bandcamp Piromanía + extras)",
     "discografia_nuevas_canciones_2026-11-26.json",
-    "Verificación de enlaces de álbum con la discografía oficial de upema.bandcamp.com (2026-11-26)"
+    "Verificación de enlaces de álbum con la discografía oficial de upema.bandcamp.com (2026-11-26)",
+    "Conciertos Becerril 2001 y Sala Kaya Guadarrama 2025 (MP3 GitHub)"
   ],
   "nota_enlaces": "Los album_url, track_url y download_url son páginas estables de Bandcamp, pero no son archivos de audio directos. Los mp3_128_url_temporal son URLs directas de streaming extraídas del HTML de Bandcamp y pueden caducar.",
   "resumen_enlaces": {
-    "canciones_en_albumes_con_algun_enlace_audio": 92,
-    "total_enlaces_audio_integrados_en_albumes": 248,
+    "canciones_en_albumes_con_algun_enlace_audio": 144,
+    "total_enlaces_audio_integrados_en_albumes": 194,
     "canciones_sueltas_con_audio_no_asignadas_a_album": 0,
     "secuelas_canciones_actualizadas_con_audio": 7,
     "blanca_y_negra_navidad_canciones_actualizadas_con_audio": 4,
@@ -6224,10 +7175,11 @@
       "Fichar a Punset de director de marketing de Bimbo (extra)",
       "Mi chica me dejó (extra)"
     ],
-    "nuevos_albumes_github_anadidos": 3,
-    "nuevas_canciones_github_anadidas": 78,
+    "nuevos_albumes_github_anadidos": 4,
+    "nuevas_canciones_github_anadidas": 110,
     "nuevas_canciones_github_por_album": {
-      "Concierto": 7,
+      "Concierto Becerril 2001": 20,
+      "Concierto Sala Kaya (Guadarrama) 2025": 19,
       "Maquetas": 51,
       "Libro de letras": 20
     }

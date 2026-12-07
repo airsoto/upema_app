@@ -29,7 +29,13 @@ final class CatalogStore: ObservableObject {
                 return Album(titulo: album.titulo, anio: album.anio, sello: album.sello,
                              tipo: album.tipo, portadaURL: album.portadaURL, canciones: songs)
             }
-            let featuredOrder = ["Concierto", "Maquetas", "Libro de letras", "Inéditas"]
+            let featuredOrder = [
+                "Concierto Becerril 2001",
+                "Concierto Sala Kaya (Guadarrama) 2025",
+                "Maquetas",
+                "Libro de letras",
+                "Inéditas"
+            ]
             albums = preparedAlbums.sorted { lhs, rhs in
                 let lhsFeatured = featuredOrder.firstIndex(of: lhs.titulo)
                 let rhsFeatured = featuredOrder.firstIndex(of: rhs.titulo)

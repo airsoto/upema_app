@@ -24,16 +24,7 @@ struct HomeView: View {
                         LazyHStack(spacing: 15) {
                             ForEach(catalog.albums.prefix(8)) { album in
                                 NavigationLink(value: album) {
-                                    VStack(alignment: .leading, spacing: 7) {
-                                        ArtworkView(urlString: album.portadaURL, size: 150, cornerRadius: 18)
-                                        Text(album.titulo)
-                                            .font(.subheadline.weight(.semibold))
-                                            .lineLimit(2)
-                                            .minimumScaleFactor(0.7)
-                                            .allowsTightening(true)
-                                            .frame(width: 150, minHeight: 38, alignment: .topLeading)
-                                        Text(album.anio.map(String.init) ?? "").font(.caption).foregroundStyle(.secondary)
-                                    }
+                                    albumPreview(album)
                                 }.buttonStyle(.plain)
                             }
                         }.padding(.horizontal)
@@ -73,6 +64,21 @@ struct HomeView: View {
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .accessibilityElement(children: .combine)
+    }
+
+    private func albumPreview(_ album: Album) -> some View {
+        VStack(alignment: .leading, spacing: 7) {
+            ArtworkView(urlString: album.portadaURL, size: 150, cornerRadius: 18)
+            Text(album.titulo)
+                .font(.subheadline.weight(.semibold))
+                .lineLimit(2)
+                .minimumScaleFactor(0.7)
+                .allowsTightening(true)
+                .frame(width: 150, minHeight: 38, alignment: .topLeading)
+            Text(album.anio.map(String.init) ?? "")
+                .font(.caption)
+                .foregroundStyle(.secondary)
+        }
     }
 
     private var hero: some View {

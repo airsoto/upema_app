@@ -4798,6 +4798,568 @@
       "total_canciones": 19
     },
     {
+      "titulo": "Concierto Marbella 22-Ago-2025",
+      "anio": 2025,
+      "sello": "Directo",
+      "tipo": "concierto",
+      "portada_url": "asset://ConcertArtwork",
+      "canciones": [
+        {
+          "numero": 1,
+          "titulo": "Arqueología en mi jardín",
+          "slug": "arqueologia_en_mi_jardin_concierto_marbella_2025",
+          "duracion_segundos": 267,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 00:39–05:06",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Arqueología en mi jardín (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Ya no me preocupa la postura en que duermo\ncada noche una aventura, ya no me amuermo\ntodo mi tiempo es para la arqueología\nes mi ilusión, mi sustento, mi única alegría\nblandiendo mi pequeño azadón\nsoy carne de una superproducción\nvoy a encontrar el arca\no tal vez una sandalia de Amílcar Barca\nPor fin\narqueología en mi jardín\nAh um para yeh, yeh, yeh\nse que algún día encontraré\nlo que busco\nBusca con cuidado, mira en ese pedrusco\nes el sitio indicado, hay un sarcófago etrusco\nla palangana de Poncio Pilato\n\nuna lentilla del primo de Viriato\ndetrás de cada maceta\npuedes encontrar una teta\nde la Venus de Milo\nhay que actuar con sigilo\nPor fin\narqueología en mi jardín\nSe que no debo traspasar la línea negra\nque separa los lindes del huerto de mi suegra\npero es que al fondo hay algo que brilla\naunque me matará si me pilla\nJuro que sólo será un momento\nestoy cavando, esto es más duro que el cemento\nvuelo por los aires, vieja borracha\nsembraste de minas tu campo de remolacha\nQue bien, que bien\narqueología en el edén."
+        },
+        {
+          "numero": 2,
+          "titulo": "Juegas con mi corazón",
+          "slug": "juegas_con_mi_corazon_concierto_marbella_2025",
+          "duracion_segundos": 307,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Juegas%20con%20mi%20coraz%C3%B3n_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Juegas%20con%20mi%20coraz%C3%B3n_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 05:07–10:14",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Juegas con mi corazón (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Cuantas veces te he pedido, nena\nven conmigo esta noche a la verbena\ny tu te acabas tranquila tu caña\ny me dices que soy un hortera\nque ya no se bailan suspiros de España\nque estamos en una nueva era.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?, wo, wo, wo.\nY mañana yo tendré una horrible resaca\ny tú traerás tu petaca\nllena de Patxaran, ua, ua, ua, ua.\nDirás que me vieron bailar sevillanas\ncon unas hippies alemanas\nque piense en el \"que dirán\", ua, ua, ua, ua.\nSabía que pondrías las cosas claras\nlos puntos sobre las íes\npero nunca imaginé que me amenazaras\ncon irte a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\nwo, oh, oh\nwo, oh, oh\nno, no, no, no, no, no, no.\nCuantas veces te he pedido, nena\nven conmigo a ver la luna llena\ny tu te vas a ver a Ciento bailando\nno me engañas, se que te gusta Fernando.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿que te he hecho yo?, wo, wo, wo\nY mañana tu tendrás una horrible resaca\ny no traerás tu petaca\npedirás un Tilenol, wo, wo, wo, wo.\nCreo que te vieron tirada en la calle\ndemasiados Tequilas en El valle\n¡Qué degeneración! no, no, no, no.\nY yo no puedo aunque quiero\nponer los puntos sobre las íes\nporque no tengo dinero\npara irme a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\n¿Por qué me tratas así?\nsi sabes que estoy loco por tí\ny tu:\nJuegas con mi corazón."
+        },
+        {
+          "numero": 3,
+          "titulo": "Foie gras",
+          "slug": "foie_gras_concierto_marbella_2025",
+          "duracion_segundos": 280,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Foie%20gras_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Foie%20gras_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 10:15–14:55",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Foie gras (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Ni las ostras, ni el caviar,\npara mí no existe otro manjar,\nfoie gras, foie gras\npara merendar.\nEl chorizo es tan vulgar,\nla Nocilla me hace vomitar,\nfoie gras, foie gras\nalimento sin par.\nSi estás untado en pan\neres como un imán,\nyo soy tu superfán.\nFoie gras, foie gras\nsolo tú sacias mi apetito,\nfoie gras\nLa Piara es mi favorito,\nfoie gras, foie gras\nsi lo como siempre repito,\nfoie gras\nyo te necesito.\nLas galletas Chiquilín\ndas más asco que un disco de Queen,\nfoie gras, foie gras\nno te cambio jamás.\nSi me das un Actimel\nyo te pego en la cara con él,\nfoie gras, foie gras\ntú si que eres lo más.\nSi estás untado en pan\neres como un imán,\nyo soy tu superfán.\nFoie gras, foie gras\nsolo tú sacias mi apetito,\nfoie gras\nLa Piara es mi favorito,\nfoie gras, foie gras\nsi lo como siempre repito,\nfoie gras\nyo te necesito."
+        },
+        {
+          "numero": 4,
+          "titulo": "Mi café",
+          "slug": "mi_cafe_concierto_marbella_2025",
+          "duracion_segundos": 290,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Mi%20caf%C3%A9_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Mi%20caf%C3%A9_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 14:55–19:45",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Mi café (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Es un largo camino el que conduce al Aconcagua\ny Juan Valdés lo sabe mientras rema en su piragua\ndía tras día la misma travesía\nme fastidia esta selva\nNo pude comprar el Telva.\nEl bara de Saimaza vendrá hoy o mañana\na ver el café en su Suzuki Santana\ndía tras día la misma tonteria:\n\"Este año va güeno\", yo un día le enveneno.\nYo odio el café\ny es que no se dan cuenta de que odio el café\ncon leche o cortado\nyo odio el café\ny es que a nadie le importa que yo odie el café\ny estoy hasta la coronilla\nlo que a mí me gusta es la manzanilla\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans.\nSería más fácil cultivarlo en la llanura\nsubir al Aconcagua es una tarea dura\ndía tras día la misma agonía\nmi burra ha dimitido, ¡bastante ha resistido!\npero el que crece en el monte tiene todo el sabor\nel café de Colombia es el mejor\ndía tras día yo esto no lo sabía\nni un anuncio más, ¡se acabó la publicidad!.\nYo odio el café\nes que no se dan cuenta de que odio el café\ncon leche o cortado\nyo odio el café\ny es que a nadie le importa que yo odie el café\ny estoy hasta la coronilla\nlo que a mí me gusta es la manzanilla\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans.\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans."
+        },
+        {
+          "numero": 5,
+          "titulo": "Pruebas de paternidad",
+          "slug": "pruebas_de_paternidad_concierto_marbella_2025",
+          "duracion_segundos": 205,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Pruebas%20de%20paternidad_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Pruebas%20de%20paternidad_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 19:45–23:10",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Pruebas de paternidad (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "No me vengas con que soy el clásico hispano\nlos celos nunca me impidieron dormir\naunque creo que esta vez se te ha ido la mano\nporque este niño es igual que el del butano.\nTú dices que soy muy moro, nena, pero...\n\nni siquiera mi apellido te servirá\npregunta a los vecinos si exagero\nporque este niño es igual que el panadero.\nNunca me importaron tus amantes\nsi yo soy fiel es por pura timidez\npor eso si ahora quiero estrangularte\nes porque este niño es igual que el de Espasa Calpe.\nY ahora entiendo porque tenemos\nla colección del Capitán Trueno.\nLucky Luke, Asterix, Tintin,\nRoberto Alcazar y Pedrín.\nEl Corán y la Biblia en verso.\nLas maravillas del universo.\nLa enciclopedia del bricolaje.\n50 historias de espionaje.\nNuevas recetas de cocina.\nLa historia de Japón y China.\n¿Cómo lo hacen los animales?.\nLos episodios nacionales.\nLas 1.000 mejores poesías\ny aprenda alemán en 7 días.\nPero lo que más me jode de este asunto\nes que el padre nunca pasa de presunto\nno me pienso hacer análisis de orina\nporque este niño es del que limpia la piscina."
+        },
+        {
+          "numero": 6,
+          "titulo": "He-man y Barbie",
+          "slug": "he_man_y_barbie_concierto_marbella_2025",
+          "duracion_segundos": 286,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/He-man%20y%20Barbie_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/He-man%20y%20Barbie_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 23:10–27:56",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "He-man y Barbie (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Dices que tengo mala reputación\nque soy malvado y perverso\nBarbie no hagas caso corazón\nsólo soy un máster del universo\nYo te contaría que estoy loco por tí\npero cómo quieres que lo pruebe\nsi lo único que sabes de mí\nes que valgo 999\nTú necesitas un macho hispano\nun hombre de los de antes\ny no ese impresentable americano\nque te han encasquetao los fabricantes\nHoy romperé el envoltorio\nque impide nuestro amor\ndéjame ser tu tenorio\nescápate conmigo por favor\nBarbie coge tu mejor vestido\nhe robado un coche teledirigido\nnos iremos de viaje\na la planta de menaje\ny entre botes de Mister Proper\nte enseñaré lo que en la tele no se ve\nte enseñaré lo que en la tele no se me ve\nte enseñaré lo que en la tele no se puede ver\nEsos maricones de clicks de Famobil\nno paran con sus estupideces\npero yo no voy a quedarme inmóvil\nse lo diré a Ramón Areces\nY a pesar de mi espada asesina\ny mi aspecto tan fiero\nse me pone la carne de gallina\ncuando un niño me mira y dice: \"¡Lo Quiero!\"\nA mi hermano lo compró el hijo de un taxista\nayer enterramos sus restos\nel chico quiso jugar a paracaidistas\ny le tiró a la calle desde el 6º\nDecídete pronto muñeca\nme han rebajado a 650\nhaz funcionar tu cabecita hueca\nque estoy viendo venir a la dependienta.\nBarbie coge tu mejor vestido\nhe robado un coche teledirigido\nnos iremos de viaje\na la planta de menaje\ny entre botes de Mister Proper\nte enseñaré lo que en la tele no se ve\nte enseñaré lo que en la tele no se me ve\nte enseñaré lo que en la tele no se puede ver\nBarbie Superstar"
+        },
+        {
+          "numero": 7,
+          "titulo": "Un disco del Fary",
+          "slug": "un_disco_del_fary_concierto_marbella_2025",
+          "duracion_segundos": 242,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Un%20disco%20del%20Fary_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Un%20disco%20del%20Fary_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 27:56–31:58",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Un disco del Fary (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Fue al cumplir\nlos cuarenta y dos\ntu regalo\nme produjo un shock\nNo era una Nintendo,\nun móvil, ni un iPod\ntodavía no entiendo\nque me regalaras\nun disco del Fary\n\nNainonai, nainonai, nainonai\nCuando vi\nel paquete pensé\ndebe ser\nuna PSP\nLuego lo fui abriendo\ny me entró un temblor\ntodavía no entiendo\nque me regalaras\nun disco del Fary\nNainonai, nainonai, nainonai\nFary\nNainonai, nainonai, nainonai\n(ese solito, solito guapo)\nAl final\nme he hecho superfan\nvoy a ir\na verle a Guarromán\nQuiero ir con mi suegra\na ella siempre le gustó\noye, pues me alegra\nque me regalaras\nun disco del Fary\nNainionai, nainonai, nainonai"
+        },
+        {
+          "numero": 8,
+          "titulo": "Perestroika",
+          "slug": "perestroika_concierto_marbella_2025",
+          "duracion_segundos": 280,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Perestroika_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Perestroika_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 31:58–36:38",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Perestroika (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Sabes que no me hizo feliz que viniera la policía\npor qué te empeñas en decir que toda la culpa fue mía\ndesde que te deportaron a Siberia\nvivo en la mayor de las miserias.\nNo es fácil cuidar yo sólo de los niños\n\npatinando sobre el Volga me dejé ayer los piños\nDimitri, saca el Vodka, voy a echar un trago\nno quiero jugar más a ser el Doctor Zhivago.\nVuelve a casa ya...\nPara tí ya no existían los planes quinquenales\ntus costumbres se volvieron totalmente occidentales\ngastaste nuestros rublos en la Plaza Roja\ncomprando a los turistas productos de La Toja\nTe pasabas el día mirando esas revistas\nlos vecinos denunciaron tus vicios capitalistas\nA la gorda del sexto nunca le perdonaré\nsu cara de alegría al llegar la KGB.\nVuelve a casa ya...\nEs duro trabajar en este koljós\nen los últimos meses padezco de la tos\ntal vez el clima sea demasiado hostil\nel médico aconseja mi traslado a Chernobyl.\nSabes que no me hizo feliz que viniera la policía."
+        },
+        {
+          "numero": 9,
+          "titulo": "C.A.M.P.",
+          "slug": "c_a_m_p_concierto_marbella_2025",
+          "duracion_segundos": 203,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/C.A.M.P_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/C.A.M.P_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 36:37–40:00",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "C.A.M.P. (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo no sabía qué hacer para lavar más blanco que mi vecina\na mi marido le echaron del banco y se dio a la cocaína\nraya que te ralla\nnos dejábamos la vida en la nariz\nhasta que apareciste en la pantalla\ny me hiciste feliz\nDéjame ser tu bote de Colón\ndéjame ser tu paquete de Kalia\nquiero que me hagas tuya en la televisión\ny no pienso buscar\ny no pienso comparar\nporque sé que no voy a encontrar a nadie como tú\nManuel Luque.\nFaltaban cuatro días para la comunión de mi Mari Puri\nse echó el bote de ácido sulfúrico encima, quedando peor que Ian Dury\nmi marido empezó a fumar porros\npero a mí todo me da igual\nporque aunque mi hija esté hecha unos zorros\nse que ahora todo va a cambiar\nDéjame ser tu bote de Colón\ndéjame ser tu paquete de Kalia\nquiero que me hagas tuya en la televisión\ny no pienso buscar\ny no pienso comparar\nporque sé que no voy a encontrar a nadie como tú\nManuel Luque."
+        },
+        {
+          "numero": 10,
+          "titulo": "Jota Jota",
+          "slug": "jota_jota_concierto_marbella_2025",
+          "duracion_segundos": 271,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Jota%20Jota_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Jota%20Jota_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 40:01–44:32",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Jota Jota (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Él tenía una Vespa roja toda llena de adhesivos\nun descapotable especial y dos preciosos deportivos\ntodas las chicas suspiraban por su amor\nse llamaba Jota Jota, era el \"Relaciones\" de OH.\nTenía un apartamento en Majadahonda y un chalet en La Florida\ntodos se reían con sus gracias sobre el Sida\nveraneaba en Marbella y en Navidades iba a Ibiza\ny en Semana Santa esquiaba en Suiza.\nUna noche, mientras sus amiguetes jugaban la última partida de billar\nen el cuarto de baño Jota Jota se quiso suicidar\nle ingresaron medio muerto en la UVI del \"Ramón y Cajal\"\nla sala de espera abarrotada, lo mejor de la Jet municipal.\nHoy hace un año de eso y Jota Jota vive en El Escorial\nsiempre está en una silla de ruedas, se quedó paralítico cerebral\nsus más fieles amigas, que una vez al mes le vienen a ver\nse marchan a toda prisa, han quedado en \"Blues\" Alberto Alcocer\nSus amiguetes se han repartido la Vespa y la mesa de billar\nlos tres coches están en Londres, en Sotheby´s los van a subastar.\n\nY hoy Jota Jota parece cansado, sentado delante del gran ventanal\nla mirada en el infinito, quién sabe en lo que pensará."
+        },
+        {
+          "numero": 11,
+          "titulo": "Otro brick de Don Simón",
+          "slug": "otro_brick_de_don_simon_concierto_marbella_2025",
+          "duracion_segundos": 171,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Otro%20brick%20de%20Don%20Sim%C3%B3n_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Otro%20brick%20de%20Don%20Sim%C3%B3n_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 44:36–47:27",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Otro brick de Don Simón (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Y en la Ribera del Duero\nhacen los vinos más chic,\nsin embargo yo prefiero\nlos que van en tetra brick.\n¡Hey, \"pisha\"!\n¡pásame el cartón!\nTodo lo que quiero es otro brick de Don Simón,\ntodo lo que quiero es otro brick de Don Simón.\nSi es del año 88\ncomo si es de antes de ayer,\npara hacerme un kalimotxo\nno hace falta sommelier.\n¡Hey, \"pisha\"!\n¡pásame el cartón!\nTodo lo que quiero es otro brick de Don Simón,\ntodo lo que quiero es otro brick de Don Simón."
+        },
+        {
+          "numero": 12,
+          "titulo": "Tú me indices al mal",
+          "slug": "tu_me_indices_al_mal_concierto_marbella_2025",
+          "duracion_segundos": 253,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/T%C3%BA%20me%20indices%20al%20mal_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/T%C3%BA%20me%20indices%20al%20mal_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 47:27–51:40",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Tú me indices al mal (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo nunca hubiera irrumpido a tiros\nen el restaurante chino\nno se me habría ocurrido\nquemar a lo bonzo a la nieta de vecino\nnunca lo hubiera hecho por propia iniciativa\nacaso me crees capaz de una crueldad tan excesiva\nhipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal.\nYo nunca hubiera metido\nel gato en el microondas\nno se me habría ocurrido\nllenar la bañera de anacondas\nnunca lo hubiera hecho...\nYo no habría atropellado\na la anciana que cruzaba el paso de cebra\nnunca hubiera dejado\nen el parvulario la botella de ginebra\nnunca lo hubiera hecho por propia iniciativa\nacaso me crees capaz de una crueldad tan excesiva\nhipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal.\nEncerrado en la celda de aislamiento\nespero el veredicto del juez\nsolo en el último momento\nme di cuenta de que hice una estupidez\nme engatusaste con tus encantos\nme fascinó tu tono de voz\nte decía por ti viviría en Tres Cantos\npor ti viviré en Badajoz.\nHipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal."
+        },
+        {
+          "numero": 13,
+          "titulo": "La balada de Benito Carrizosa",
+          "slug": "la_balada_de_benito_carrizosa_concierto_marbella_2025",
+          "duracion_segundos": 344,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/La%20balada%20de%20Benito%20Carrizosa_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/La%20balada%20de%20Benito%20Carrizosa_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 51:41–57:25",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "La balada de Benito Carrizosa (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Benito Carrizosa había perdido\nsu fortuna en el casino\ny además del tabaco\nhabía perdido medio kilo\ny además de estar flaco\nse dejó todo el dinero\nen la cruel ruleta del destino\n\nLa novia de Benito se fue con su mejor amigo\nel clásico flechazo\ncogieron un tren a Vigo\nla muy perra que ayer aún me decía te quiero\nte adoro, no me dejes, siempre voy a estar contigo\nA Benito sólo le quedaba\nsu Golf GTI turbo inyección\npero se jodió el invento\nno pasó la revisión\ntal vez tú puedas pensar\nque todo esto es un desatino\npero Benito Carrizosa está contento\nporque tiene un disco del Pingüino\nA Benito le echaron por las buenas del trabajo\nsin más explicaciones le mandaron al carajo\nsu brillante carrera se tornó en vil carrerilla\nsu porvenir dorado se lo cortaron de un tajo\nBenito se quiso librar\nde la mili por pies planos\npero en la tentativa se le fueron las manos\nno le sirvió de nada, le mandaron a Melilla\na defender la patria de intereses mahometanos.\nA Benito sólo le quedaba\nsu Golf GTI turbo inyección\npero se jodió el invento\nno pasó la revisión\ntal vez tú puedas pensar\nque todo esto es un desatino\npero Benito Carrizosa está contento\nporque tiene un disco del Pingüino"
+        },
+        {
+          "numero": 14,
+          "titulo": "No es el mejor momento para hacerse perroflauta",
+          "slug": "no_es_el_mejor_momento_para_hacerse_perroflauta_concierto_marbella_2025",
+          "duracion_segundos": 439,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/No%20es%20el%20mejor%20momento%20para%20hacerse%20perroflauta_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/No%20es%20el%20mejor%20momento%20para%20hacerse%20perroflauta_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 57:26–1:04:45",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "No es el mejor momento para hacerse perroflauta (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Y hay una asesino en serie suelto en la ciudad\ntiene atemorizada a toda la comunidad\nsus crímenes responden a una misma pauta\nsólo liquida\nperroflautas\nPerroflautas, tralará\nperroflautas, tralará\ndesde luego, hay que ver\nY a mi prima que siempre había sido supertrendy\nle ha dado por ponerse camisetas de Melendi\nyo le digo prima cuidao que hay un asesino\nquítate por Dios ese pañuelo Palestino\nPalestino, tralará\nPalestino tralará\ny le digo también\nYo creo que deberías depilarte el sobaco\nyo creo que deberías no escuchar tanto a Macaco\nyo creo que deberías ser un poco más cauta\nno es el mejor momento\npara hacerse perroflauta\nMi prima no me escucha y se ha ido a una casa okupa\ny ha pintado el signo hippy con tippex en su chupa\nse ha apuntado a un taller de payaso callejero\nque incluye monociclo, diábolo y tragafuegos\nTragafuegos, tralará\ntragafuegos, tralará\nesto va a acabar mal\nYo creo que deberías depilarte el sobaco\nyo creo que deberías no escuchar tanto a Macaco\nyo creo que deberías ser un poco más cauta\nno es el mejor momento\npara hacerse perroflauta\nY hoy han encontrado el cadáver de mi prima\nlo que quedaba de su perro lo habían colocado encima\nsus efectos personales me los trajo un tío con rastas\ny yo se los he vendido a una casa de subastas\nDe subastas tralará\nde subastas tralará\nmira que te advertí\nYo creo que deberías depilarte el sobaco\nyo creo que deberías no escuchar tanto a Macaco\nyo creo que deberías ser un poco más cauta\nno es el mejor momento\npara hacerse perroflauta\nPara hacerse perroflauta"
+        },
+        {
+          "numero": 15,
+          "titulo": "Mándame un giro",
+          "slug": "mandame_un_giro_concierto_marbella_2025",
+          "duracion_segundos": 280,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/M%C3%A1ndame%20un%20giro_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/M%C3%A1ndame%20un%20giro_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 1:04:46–1:09:26",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Mándame un giro (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Me fui con una beca Erasmus\na Londres a estudiar\npara darme la gran vida\nun año a lo Marichalar\nPero aquí te crujen por todo\nte clavan sin piedad\nno podré sobrevivir\nvoy a morir en esta ciudad\nMándame un giro\nmándame por Dios un giro\nno me queda un chelín\nya no puedo ir al pub\nsólo como Kebab\ny kétchup del Burger King\nMándame un giro\nmándame por Dios un giro\nesto es más caro que el Vips\ntendré que mendigar\nno me quieren fiar\nni siquiera en el Fish & Chips\nMándame un giro\nOdio Picadilly Circus\nodio a Lady Di\n¿quién coño me mandaría\nvenir a estudiar aquí?\nEmpeñé el cepillo de dientes,\nel violín y el secador\ntendré que prostituirme\nmándame algo, por favor\nMándame un giro\nmándame por Dios un giro\nno me queda un chelín\nya no puedo ir al pub\nsólo como Kebab\ny kétchup del Burger King\nMándame un giro\nmándame por Dios un giro\nesto es más caro que el Vips\ntendré que mendigar\nno me quieren fiar\nni siquiera en el Fish & Chips\nMándame un giro\nPor favor mándame un giro,\nPor favor mándame un giro\nPor favor mándame un giro,\nPor favor mándame un giro\n\nMándame un giro\nmándame por Dios un giro\nno me queda un chelín\nya no puedo ir al pub\nsólo como Kebab\ny kétchup del Burger King\nMándame un giro\nmándame por Dios un giro\nesto es más caro que el Vips\ntendré que mendigar\nno me quieren fiar\nni siquiera en el Fish & Chips\nMándame un giro"
+        },
+        {
+          "numero": 16,
+          "titulo": "Arzobispo Makarios",
+          "slug": "arzobispo_makarios_concierto_marbella_2025",
+          "duracion_segundos": 190,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Arzobispo%20Makarios_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Arzobispo%20Makarios_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 1:09:27–1:12:37",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Arzobispo Makarios (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "En su despacho presidencial\nSu eminencia lo intuye, algo va mal\noigo voces fuera, ¿qué es lo que pasa?\nlos turcos han rodeado la casa\nNo queda tiempo para reaccionar\nsuspira y se dirige hacia el mueble-bar\ndónde está la ginebra, quiero hacerme un cubata\nnecesito algo fuerte, estoy harto de horchata.\nArzobispo Makarios, se acabó tu botella de Larios\ntraicionaste al pueblo chipriota\nahora estás ahí, echando la pota\nLlora, llora como mujer\nlo que no supiste defender como hombre.\nEs el final, la rebelión ha triunfado\nel arzobispo ha sido desterrado\nahora vive en una isla griega\ny sólo se preocupa de su bodega\nunas cuantas botellas de vino de Rioja\ny la discografía de Isabel Pantoja\nson la única ilusión en su eterno veraneo\nen el marco incomparable del azul mar Egeo.\nArzobispo Makarios, se acabó tu botella de Larios\ntraicionaste al pueblo chipriota\nahora estás ahí, echando la pota\nLlora, llora como mujer\nlo que no supiste defender como hombre."
+        },
+        {
+          "numero": 17,
+          "titulo": "Supergilipollas",
+          "slug": "supergilipollas_concierto_marbella_2025",
+          "duracion_segundos": 182,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Supergilipollas_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Supergilipollas_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 1:14:05–1:17:07",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Supergilipollas (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Eres elegante y guapo por no hablar de tu talento\nun líder innato, un capo, un auténtico portento\ntriunfan todas tus ideas en cuanto las desarrollas\nes una pena que seas supergilipollas.\nUn cerebro extraordinario, aún diría que te sales\nte conceden a diario premios internacionales\nBrilla todo lo que creas, conviertes piedras en joyas\nes una pena que seas supergilipollas.\nY tienes la sensación\nfastidiosa e irritante\nde que en la celebración\nno te aplauden lo bastante.\nNo comprendes que te ignoren pese a tu excelso trabajo\ny que sin embargo adoren a otros que están por debajo\nsi aunque es lo que más deseas nunca eres el que más follas\ntal vez se deba a que seas supergilipollas."
+        },
+        {
+          "numero": 18,
+          "titulo": "El balneario",
+          "slug": "el_balneario_concierto_marbella_2025",
+          "duracion_segundos": 276,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/El%20balneario_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/El%20balneario_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 1:17:07–1:21:43",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El balneario (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo solía ser fuerte como un roble\npero nada es perdurable\nhoy mi cuerpo es delicado y sensible\nmi salud bastante endeble.\nEn este balneario\ndonde vine a acabar mis días\nse empeñó mi sobrino Zacarías\nen que era lo mejor.\nNada como las aguas termales\npara mi problema de cervicales\nmis afecciones renales\ny mi cáncer de pulmón.\nPero en este balneario\nla comida es asquerosa\nlas enfermeras espantosas\nel servicio es demencial.\nY ya tengo avisado al notario\npara que desherede a mi sobrino\nese pelota cretino\nque me metió en este lugar.\nEstoy harto de fuentes medicinales\nde baños en oscuros manantiales\n\nde la importancia de las sales\ndel agua mineral sin gas.\nY a cada día que pasa en el balneario\nse acrecienta mi odio a este mundo ingrato.\nAumenta mi pasión por el asesinato\nmi único deseo es matar\ny sé que el comisario\nno sospecharía de un pobre anciano\nabstraído al estudio del derecho romano\ny la filosofía oriental.\nEn este sanatorio\nlos demás pierden el tiempo jugando al mus\nyo repaso mi arsenal y escucho a Obús\na volumen brutal.\nEn este purgatorio\nencontré mi entretenimiento\nel remedio al aburrimiento\nliquidando visitantes sin piedad.\nAyer estrangulé a una concejala\ncuando inauguraba la nueva sala\ny tengo guardada una bala\npara el ministro de Sanidad.\nHoy va a correr la sangre en el balneario."
+        },
+        {
+          "numero": 19,
+          "titulo": "Atrapados en el ascensor",
+          "slug": "atrapados_en_el_ascensor_concierto_marbella_2025",
+          "duracion_segundos": 264,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Atrapados%20en%20el%20ascensor_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Atrapados%20en%20el%20ascensor_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 1:21:50–1:26:14",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Atrapados en el ascensor (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Una noche más te espero en el portal\nfingiré de nuevo un encuentro casual\nuna de cal y otra de arena\nesta noche, nena\nharemos el amor\natrapados en el ascensor.\nAtrapados en el ascensor\nesta noche, nena, es para los dos\nNo trates de alcanzar el timbre de alarma\ntu resistencia me desarma\ntus padres no nos van a oír\nles encerré en el montacargas\nhoy no puedes darme largas\nhoy no podrás resistir.\nAtrapados en el ascensor\nesta noche, nena, es para los dos\nSácame de una vez el codo de la boca\nsabes que no me va el rollo masoca\ndeja de llamar a la portera\ncontigo no hay manera\nyo que puse toda mi ilusión\nen esta violación.\nAtrapados en el ascensor\nesta noche, nena, es para los dos"
+        },
+        {
+          "numero": 20,
+          "titulo": "El sangriento final de Bobby Johnson",
+          "slug": "el_sangriento_final_de_bobby_johnson_concierto_marbella_2025",
+          "duracion_segundos": 265,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/El%20sangriento%20final%20de%20Bobby%20Johnson_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/El%20sangriento%20final%20de%20Bobby%20Johnson_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 1:26:14–1:30:39",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El sangriento final de Bobby Johnson (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Nunca debió amanecer aquel día gris en Nueva York\nen que a los Johnson se les ocurrió ir de visita al zoo\nnunca debió amanecer para el pequeño Bobby.\nQue quiso realizar el sueño de tantos escolares\nmetiéndose en la jaula de los osos polares\nnunca debió amanecer.\nY ahora todo el mundo llora\nMr. Johnson echa la culpa a su señora\nmaldito el día en que se te ocurrió\nllevar al niño de paseo al zoo de Nueva York\nEl presidente de la compañía de seguros\nllora desconsoladamente\ny soportando las estúpidas miradas de la estúpida gente\nlos pingüinos no dejan de llorar.\nLos osos no fueron conscientes de su error\nnotaron, eso sí, un ligero cambio de sabor\nno les acabó de convencer el pequeño Bobby.\nEstaba poco hecho, yo lo hubiera dejado diez minutos más en la sartén\nyo le habría añadido una pastilla de Avecrem\na cualquier cosa le llaman hoy comer.\nY ahora todo el mundo llora\nMr. Johnson echa la culpa a su señora\nmaldito el día en que se te ocurrió\nllevar al niño de paseo al zoo de Nueva York\nEl presidente de la compañía de seguros\nllora desconsoladamente\ny soportando las estúpidas miradas de la estúpida gente\nlos pingüinos no dejan de llorar."
+        },
+        {
+          "numero": 21,
+          "titulo": "Vuelo en Ryanair",
+          "slug": "vuelo_en_ryanair_concierto_marbella_2025",
+          "duracion_segundos": 253,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Vuelo%20en%20Ryanair_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Vuelo%20en%20Ryanair_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 1:30:39–1:34:52",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Vuelo en Ryanair (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Vuelo en Ryanair\nno se si llegaré\nVuelo en Ryanair\nes una cuestión de fe\nAntes de entrar al avión\nya hemos tenido follón\nsolo te dejan pasar un bulto\ny un señor ha montado un tumulto\nVuelo en Ryanair\nya vamos a despegar\nVuelo en Ryanair\nno me dan de merendar\nPero me han vendido un rasca y gana\nque el premio es un fin de semana\nen un hotel, sin desayuno\naunque no le ha tocado a ninguno\nVuelo en Ryanair, vuelo en Ryanair\nVuelo en Ryanair\nes un auténtico infierno\nVuelo en Ryanair\nel viaje se hace eterno\nLa azafata me habla en inglés\ny a mi lado hay un senegalés\nque se ha quitado los calcetines\npor favor tráigame un Ballantines\nVuelo en Ryanair\ntremendo aterrizaje\nVuelo en Ryanair\nno encuentro mi equipaje\nMe han dicho que una maleta\nva en una avión hacia Creta\ny la otra rumbo a Siberia\nla próxima vez en Iberia\nVuelo en Ryanair, vuelo en Ryanair"
+        },
+        {
+          "numero": 22,
+          "titulo": "Espiando a mi vecina",
+          "slug": "espiando_a_mi_vecina_concierto_marbella_2025",
+          "duracion_segundos": 501,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Espiando%20a%20mi%20vecina_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/Espiando%20a%20mi%20vecina_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 1:34:52–1:43:13",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Espiando a mi vecina (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "He cobrado el sueldo del último mes\nla paga extraordinaria, la primi de tres\nempeñé los candelabros, vendí el pequinés\ny ya tengo por fin en casa el telescopio Japonés\nes el último modelo\nideal para mi nueva perversión\nla causa de mi desvelo\nmi vicio inconfesable\nla conducta más reprobable.\nNo se lo que me pasa últimamente\nno dejo de espiar a mi vecina de enfrente.\nTumbada en la piscina con aire provocador\nvoluptuosamente se aplica el bronceador\nla veo nadar a braza\nla veo nadar a crol\nni siquiera Esther Williams lo haría mejor\nmaldigo a Mariano Medina\ncada vez que las nubes ocultan el sol\npor favor baja de nuevo a la piscina\nsaluda al verano con tu cuerpo serrano.\nNo se lo que me pasa últimamente\nno dejo de espiar a mi vecina de enfrente.\nAlgo me ha despertado\nme quedé dormido\nno tengo telescopio\nni nada parecido\nenfrente de mi casa\nla obra de siempre\nla misma excavadora\nese ruido estridente\ny el café se ha quedado frío\nla resaca de anoche va a durarme un mes\nel libro de derecho administrativo\nsigue en la página número seis.\nNo se lo que me pasa últimamente\nno dejo de espiar a mi vecina de enfrente."
+        },
+        {
+          "numero": 23,
+          "titulo": "En la variedad está la diversión",
+          "slug": "en_la_variedad_esta_la_diversion_concierto_marbella_2025",
+          "duracion_segundos": 238,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/En%20la%20variedad%20est%C3%A1%20la%20diversi%C3%B3n_concierto_marbella_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_marbella_2025/En%20la%20variedad%20est%C3%A1%20la%20diversi%C3%B3n_concierto_marbella_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Auditorio del Parque de la Constitución, Marbella 22-08-2025",
+              "descripcion": "Grabación en directo · 1:43:13–1:47:11",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "En la variedad está la diversión (Concierto Marbella 22-Ago-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo buscaba una muchacha a la que dar mi corazón,\na la que ofrecer mi alma, mi cuerpo y mi libretón\npor fin la localicé y la convertí en mi enamorada\ny vivimos felices una buena temporada.\nY lo pasé bien, y me gustó un montón,\nporque en la variedad está la diversión.\nNo me llames traidor, eso sería una infamia,\nsimplemente me aburrí de practicar la monogamia\nconocí nuevas mujeres y con todas me lo hice\ny no es por vacilar pero creo que las satisfice.\nY lo pasé bien, y me gustó un montón,\nporque en la variedad está la diversión.\nTe lo confesaré aunque es posible que te asombres\ndespués de las mujeres quise probar a los hombres\nA aquel señor que vino a arreglar la televisión\nle arrinconé en la esquina más oscura del salón.\nY lo pasé bien, y me gustó un montón,\nporque en la variedad está la diversión.\nPronto me cansé de tantos seres racionales\ny me dio por emprenderla con los animales\ncon el perro del vecino cayó el primer revolcón\nluego el gato de la abuela, cuatro truchas y un gorrión.\nY lo pasé bien, y me gustó un montón,\nporque en la variedad está la diversión.\nDebo reconocer que los bichos son geniales\npero no puedo olvidarme de los verdes vegetales\norganicé una orgía en la selva de Paraguay\ny hasta corrompí menores, me acosté con un bonsai\nY lo pasé bien, y me gustó un montón,\nporque en la variedad está la diversión.\nY por qué limitarnos a los entes animados\nteniendo en nuestras manos objetos tan variados\nsecadores, lapiceros, rifles de repetición,\nmicroondas, chubasqueros, aviones a reacción.\nPara pasarlo bien, te gustará un montón,\nporque en la variedad está la diversión."
+        }
+      ],
+      "total_canciones": 23
+    },
+    {
       "titulo": "Maquetas",
       "tipo": "álbum",
       "portada_url": "asset://DemosArtwork",
@@ -7477,7 +8039,7 @@
       "total_canciones": 12
     }
   ],
-  "total_albumes_principales": 21,
+  "total_albumes_principales": 22,
   "total_recopilaciones_y_ediciones": 8,
   "canciones_sueltas_con_audio": [],
   "actualizado_con": [
@@ -7497,12 +8059,13 @@
     "discografia_nuevas_canciones_2026-11-26.json",
     "Verificación de enlaces de álbum con la discografía oficial de upema.bandcamp.com (2026-11-26)",
     "Conciertos Becerril 2001 y Sala Kaya Guadarrama 2025 (MP3 GitHub)",
-    "Concierto La Riviera 19-10-2012 (MP3 GitHub)"
+    "Concierto La Riviera 19-10-2012 (MP3 GitHub)",
+    "Concierto Marbella 22-08-2025 (MP3 GitHub)"
   ],
   "nota_enlaces": "Los album_url, track_url y download_url son páginas estables de Bandcamp, pero no son archivos de audio directos. Los mp3_128_url_temporal son URLs directas de streaming extraídas del HTML de Bandcamp y pueden caducar.",
   "resumen_enlaces": {
-    "canciones_en_albumes_con_algun_enlace_audio": 158,
-    "total_enlaces_audio_integrados_en_albumes": 208,
+    "canciones_en_albumes_con_algun_enlace_audio": 181,
+    "total_enlaces_audio_integrados_en_albumes": 231,
     "canciones_sueltas_con_audio_no_asignadas_a_album": 0,
     "secuelas_canciones_actualizadas_con_audio": 7,
     "blanca_y_negra_navidad_canciones_actualizadas_con_audio": 4,
@@ -7522,14 +8085,15 @@
       "Fichar a Punset de director de marketing de Bimbo (extra)",
       "Mi chica me dejó (extra)"
     ],
-    "nuevos_albumes_github_anadidos": 5,
-    "nuevas_canciones_github_anadidas": 134,
+    "nuevos_albumes_github_anadidos": 6,
+    "nuevas_canciones_github_anadidas": 157,
     "nuevas_canciones_github_por_album": {
       "Concierto Becerril 2001": 20,
       "Concierto Sala Kaya (Guadarrama) 2025": 19,
       "Maquetas": 61,
       "Libro de letras": 20,
-      "Concierto La Riviera 19 oct 2012": 14
+      "Concierto La Riviera 19 oct 2012": 14,
+      "Concierto Marbella 22-Ago-2025": 23
     }
   }
 }

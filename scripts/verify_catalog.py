@@ -15,8 +15,8 @@ def has_audio(song):
 
 playable = [song for song in songs if has_audio(song)]
 
-EXPECTED_ALBUMS = 20
-EXPECTED_SONGS = 301
+EXPECTED_ALBUMS = 21
+EXPECTED_SONGS = 315
 
 assert len(albums) == EXPECTED_ALBUMS, (
     f"Se esperaban {EXPECTED_ALBUMS} álbumes; hay {len(albums)}"
@@ -28,6 +28,7 @@ assert all(album.get("titulo") for album in albums)
 assert all(song.get("titulo") for song in songs)
 expected_concerts = {
     "Concierto Becerril 2001": 20,
+    "Concierto La Riviera 19 oct 2012": 14,
     "Concierto Sala Kaya (Guadarrama) 2025": 19,
 }
 for title, expected_tracks in expected_concerts.items():
@@ -52,6 +53,7 @@ for title, filename in expected_new_ineditas.items():
 
 special_artwork = {
     "Concierto Becerril 2001": "ConcertArtwork",
+    "Concierto La Riviera 19 oct 2012": "ConcertArtwork",
     "Concierto Sala Kaya (Guadarrama) 2025": "ConcertArtwork",
     "Maquetas": "DemosArtwork",
     "Libro de letras": "LyricsBookArtwork",

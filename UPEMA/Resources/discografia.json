@@ -3986,6 +3986,352 @@
       "total_canciones": 20
     },
     {
+      "titulo": "Concierto La Riviera 19 oct 2012",
+      "anio": 2012,
+      "sello": "Directo",
+      "tipo": "concierto",
+      "portada_url": "asset://ConcertArtwork",
+      "canciones": [
+        {
+          "numero": 1,
+          "titulo": "Juegas con mi corazón",
+          "slug": "juegas_con_mi_corazon_concierto_la_riviera_2012",
+          "duracion_segundos": 235,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Juegas%20con%20mi%20coraz%C3%B3n_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Juegas%20con%20mi%20coraz%C3%B3n_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 00:34–04:29",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Juegas con mi corazón (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Cuantas veces te he pedido, nena\nven conmigo esta noche a la verbena\ny tu te acabas tranquila tu caña\ny me dices que soy un hortera\nque ya no se bailan suspiros de España\nque estamos en una nueva era.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?, wo, wo, wo.\nY mañana yo tendré una horrible resaca\ny tú traerás tu petaca\nllena de Patxaran, ua, ua, ua, ua.\nDirás que me vieron bailar sevillanas\ncon unas hippies alemanas\nque piense en el \"que dirán\", ua, ua, ua, ua.\nSabía que pondrías las cosas claras\nlos puntos sobre las íes\npero nunca imaginé que me amenazaras\ncon irte a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\nwo, oh, oh\nwo, oh, oh\nno, no, no, no, no, no, no.\nCuantas veces te he pedido, nena\nven conmigo a ver la luna llena\ny tu te vas a ver a Ciento bailando\nno me engañas, se que te gusta Fernando.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿que te he hecho yo?, wo, wo, wo\nY mañana tu tendrás una horrible resaca\ny no traerás tu petaca\npedirás un Tilenol, wo, wo, wo, wo.\nCreo que te vieron tirada en la calle\ndemasiados Tequilas en El valle\n¡Qué degeneración! no, no, no, no.\nY yo no puedo aunque quiero\nponer los puntos sobre las íes\nporque no tengo dinero\npara irme a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\n¿Por qué me tratas así?\nsi sabes que estoy loco por tí\ny tu:\nJuegas con mi corazón."
+        },
+        {
+          "numero": 2,
+          "titulo": "Piernas ortopédicas",
+          "slug": "piernas_ortopedicas_concierto_la_riviera_2012",
+          "duracion_segundos": 157,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Piernas%20ortop%C3%A9dicas_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Piernas%20ortop%C3%A9dicas_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 04:29–07:06",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Piernas ortopédicas (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Me he comprado unas piernas\npiernas ortopédicas\n\nson el último grito\nde la industria médica.\nSon de aluminio y fibra de vidrio\nhechas en América\ny son la envidia de mis amigos\npues me siento tan bien al andar\nque me dan ganas de cantar.\nDesde que tengo piernas\npiernas ortopédicas\nlas mujeres me acosan\nse ponen histéricas.\nQuieren tocarlas, acariciar mis...\npiernas ortopédicas.\ny yo las dejo, no soy de piedra\nsino de una extraña aleación\nde aluminio, fibra y carbón.\nNonainonai, nainonai, nanonai, nonai, nonai\nNonainonai, nainonai, nanonai, nonai, nonai\nNainonai, nainonai\nMe he comprado unas piernas\npiernas ortopédicas\nson el último grito\nde la industria médica.\nSon de aluminio y fibra de vidrio\nhechas en América\ny son la envidia de mis amigos\npues me siento tan bien al andar\nque me dan ganas de cantar.\nNonainonai, nainonai, nanonai, nonai, nonai\nNonainonai, nainonai, nanonai, nonai, nonai\nHey ou, hey ou, hey ou, hey ou\nHey ou, hey ou, hey ou, hey ou\nNainonai, nainonai"
+        },
+        {
+          "numero": 3,
+          "titulo": "El balneario",
+          "slug": "el_balneario_concierto_la_riviera_2012",
+          "duracion_segundos": 292,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/El%20balneario_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/El%20balneario_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 07:06–11:58",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El balneario (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo solía ser fuerte como un roble\npero nada es perdurable\nhoy mi cuerpo es delicado y sensible\nmi salud bastante endeble.\nEn este balneario\ndonde vine a acabar mis días\nse empeñó mi sobrino Zacarías\nen que era lo mejor.\nNada como las aguas termales\npara mi problema de cervicales\nmis afecciones renales\ny mi cáncer de pulmón.\nPero en este balneario\nla comida es asquerosa\nlas enfermeras espantosas\nel servicio es demencial.\nY ya tengo avisado al notario\npara que desherede a mi sobrino\nese pelota cretino\nque me metió en este lugar.\nEstoy harto de fuentes medicinales\nde baños en oscuros manantiales\n\nde la importancia de las sales\ndel agua mineral sin gas.\nY a cada día que pasa en el balneario\nse acrecienta mi odio a este mundo ingrato.\nAumenta mi pasión por el asesinato\nmi único deseo es matar\ny sé que el comisario\nno sospecharía de un pobre anciano\nabstraído al estudio del derecho romano\ny la filosofía oriental.\nEn este sanatorio\nlos demás pierden el tiempo jugando al mus\nyo repaso mi arsenal y escucho a Obús\na volumen brutal.\nEn este purgatorio\nencontré mi entretenimiento\nel remedio al aburrimiento\nliquidando visitantes sin piedad.\nAyer estrangulé a una concejala\ncuando inauguraba la nueva sala\ny tengo guardada una bala\npara el ministro de Sanidad.\nHoy va a correr la sangre en el balneario."
+        },
+        {
+          "numero": 4,
+          "titulo": "Foie gras",
+          "slug": "foie_gras_concierto_la_riviera_2012",
+          "duracion_segundos": 232,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Foie%20gras_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Foie%20gras_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 11:58–15:50",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Foie gras (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Ni las ostras, ni el caviar,\npara mí no existe otro manjar,\nfoie gras, foie gras\npara merendar.\nEl chorizo es tan vulgar,\nla Nocilla me hace vomitar,\nfoie gras, foie gras\nalimento sin par.\nSi estás untado en pan\neres como un imán,\nyo soy tu superfán.\nFoie gras, foie gras\nsolo tú sacias mi apetito,\nfoie gras\nLa Piara es mi favorito,\nfoie gras, foie gras\nsi lo como siempre repito,\nfoie gras\nyo te necesito.\nLas galletas Chiquilín\ndas más asco que un disco de Queen,\nfoie gras, foie gras\nno te cambio jamás.\nSi me das un Actimel\nyo te pego en la cara con él,\nfoie gras, foie gras\ntú si que eres lo más.\nSi estás untado en pan\neres como un imán,\nyo soy tu superfán.\nFoie gras, foie gras\nsolo tú sacias mi apetito,\nfoie gras\nLa Piara es mi favorito,\nfoie gras, foie gras\nsi lo como siempre repito,\nfoie gras\nyo te necesito."
+        },
+        {
+          "numero": 5,
+          "titulo": "En ocasiones veo gaiteros",
+          "slug": "en_ocasiones_veo_gaiteros_concierto_la_riviera_2012",
+          "duracion_segundos": 192,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/En%20ocasiones%20veo%20gaiteros_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/En%20ocasiones%20veo%20gaiteros_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 15:50–19:02",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "En ocasiones veo gaiteros (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "A mi no me asusta El silencio de los corderos\npero me acojono cuando veo gaiteros\nno he pasado miedo viendo The ring\npero Carlos Núñez me recuerda a Stephen King\nTengo que reconoceros\nque en ocasiones veo gaiteros\nNo importa si son gallegos o escoceses\no una agrupación de imitadores japoneses\nde un grupo celta o una banda militar\nen cuanto les oigo, me echo a temblar\nTengo que reconoceros\nque en ocasiones veo gaiteros\nY hay uno que tiene una gaita electrónica\nque suena como un cruce entre Darth Vader y una armónica\nhay que prepararse para la guerra\nquieren invadirnos y dominar la tierra\nTengo que reconoceros\nque en ocasiones veo gaiteros"
+        },
+        {
+          "numero": 6,
+          "titulo": "Mi café",
+          "slug": "mi_cafe_concierto_la_riviera_2012",
+          "duracion_segundos": 263,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Mi%20caf%C3%A9_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Mi%20caf%C3%A9_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 19:02–23:25",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Mi café (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Es un largo camino el que conduce al Aconcagua\ny Juan Valdés lo sabe mientras rema en su piragua\ndía tras día la misma travesía\nme fastidia esta selva\nNo pude comprar el Telva.\nEl bara de Saimaza vendrá hoy o mañana\na ver el café en su Suzuki Santana\ndía tras día la misma tonteria:\n\"Este año va güeno\", yo un día le enveneno.\nYo odio el café\ny es que no se dan cuenta de que odio el café\ncon leche o cortado\nyo odio el café\ny es que a nadie le importa que yo odie el café\ny estoy hasta la coronilla\nlo que a mí me gusta es la manzanilla\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans.\nSería más fácil cultivarlo en la llanura\nsubir al Aconcagua es una tarea dura\ndía tras día la misma agonía\nmi burra ha dimitido, ¡bastante ha resistido!\npero el que crece en el monte tiene todo el sabor\nel café de Colombia es el mejor\ndía tras día yo esto no lo sabía\nni un anuncio más, ¡se acabó la publicidad!.\nYo odio el café\nes que no se dan cuenta de que odio el café\ncon leche o cortado\nyo odio el café\ny es que a nadie le importa que yo odie el café\ny estoy hasta la coronilla\nlo que a mí me gusta es la manzanilla\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans.\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans."
+        },
+        {
+          "numero": 7,
+          "titulo": "He-man y Barbie",
+          "slug": "he_man_y_barbie_concierto_la_riviera_2012",
+          "duracion_segundos": 195,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/He-man%20y%20Barbie_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/He-man%20y%20Barbie_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 23:25–26:40",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "He-man y Barbie (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Dices que tengo mala reputación\nque soy malvado y perverso\nBarbie no hagas caso corazón\nsólo soy un máster del universo\nYo te contaría que estoy loco por tí\npero cómo quieres que lo pruebe\nsi lo único que sabes de mí\nes que valgo 999\nTú necesitas un macho hispano\nun hombre de los de antes\ny no ese impresentable americano\nque te han encasquetao los fabricantes\nHoy romperé el envoltorio\nque impide nuestro amor\ndéjame ser tu tenorio\nescápate conmigo por favor\nBarbie coge tu mejor vestido\nhe robado un coche teledirigido\nnos iremos de viaje\na la planta de menaje\ny entre botes de Mister Proper\nte enseñaré lo que en la tele no se ve\nte enseñaré lo que en la tele no se me ve\nte enseñaré lo que en la tele no se puede ver\nEsos maricones de clicks de Famobil\nno paran con sus estupideces\npero yo no voy a quedarme inmóvil\nse lo diré a Ramón Areces\nY a pesar de mi espada asesina\ny mi aspecto tan fiero\nse me pone la carne de gallina\ncuando un niño me mira y dice: \"¡Lo Quiero!\"\nA mi hermano lo compró el hijo de un taxista\nayer enterramos sus restos\nel chico quiso jugar a paracaidistas\ny le tiró a la calle desde el 6º\nDecídete pronto muñeca\nme han rebajado a 650\nhaz funcionar tu cabecita hueca\nque estoy viendo venir a la dependienta.\nBarbie coge tu mejor vestido\nhe robado un coche teledirigido\nnos iremos de viaje\na la planta de menaje\ny entre botes de Mister Proper\nte enseñaré lo que en la tele no se ve\nte enseñaré lo que en la tele no se me ve\nte enseñaré lo que en la tele no se puede ver\nBarbie Superstar"
+        },
+        {
+          "numero": 8,
+          "titulo": "Ur-Ur-Urdangarin",
+          "slug": "ur_ur_urdangarin_concierto_la_riviera_2012",
+          "duracion_segundos": 244,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Ur-Ur-Urdangarin_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Ur-Ur-Urdangarin_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 30:41–34:45",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Ur-Ur-Urdangarin (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": ""
+        },
+        {
+          "numero": 9,
+          "titulo": "Pitis",
+          "slug": "pitis_concierto_la_riviera_2012",
+          "duracion_segundos": 165,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Pitis_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Pitis_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 34:45–37:30",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Pitis (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "(Estimados viajeros,\nel tren parará en todas las estaciones de su recorrido.\nExceptuando: Pitis)\nCuando yo era pequeño iba en tren de excursión,\nla gente se bajaba en cada estación\npero yo nunca vi\na nadie que bajara en Pitis,\nPitis\nLa gente se subía en Galapagar,\nen Torrelodones y en el Espinar,\npero yo nunca vi a nadie que subiera en Pitis,\nA nadie que subiera\nen Pitis, Pitis,\nPitis, Pitis\n¿Quién puede vivir en Pitis?\nconozco gente hasta en Palamós,\npero yo no conozco ni Dios\nde Pitis,\nen Pitis\nde Pitis\nen Pitis\nYo no sé porque coño han puesto una estación\nsi allí no se vea nadie debe ser de cartón\nno hay nadie en el andén,\nnadie que espere al tren en Pitis\nPitis\nEs como un decorado de ciencia ficción,\nun pueblo devastado por el sarampión,\nalgo debió ocurrir,\nno lo quieren decir en Pitis\nAlgo debió ocurrir\nen Pitis, Pitis,\nPitis, Pitis\n¿Quién puede vivir en Pitis?\nconozco gente hasta en Palamós,\npero yo no conozco ni Dios\nde Pitis, Pitis,\nPitis, Pitis\n¿Quién coño vive en Pitis?\nconozco gente hasta en Palamós,\npero yo no conozco ni Dios\nde Pitis, Pitis, Pitis\nPitis, Pitis, Pitis\nPitis, Pitis, Pitis\nPitis, Pitis, Pitis\nPitis!"
+        },
+        {
+          "numero": 10,
+          "titulo": "Arqueología en mi jardín",
+          "slug": "arqueologia_en_mi_jardin_concierto_la_riviera_2012",
+          "duracion_segundos": 214,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 37:52–41:26",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Arqueología en mi jardín (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Ya no me preocupa la postura en que duermo\ncada noche una aventura, ya no me amuermo\ntodo mi tiempo es para la arqueología\nes mi ilusión, mi sustento, mi única alegría\nblandiendo mi pequeño azadón\nsoy carne de una superproducción\nvoy a encontrar el arca\no tal vez una sandalia de Amílcar Barca\nPor fin\narqueología en mi jardín\nAh um para yeh, yeh, yeh\nse que algún día encontraré\nlo que busco\nBusca con cuidado, mira en ese pedrusco\nes el sitio indicado, hay un sarcófago etrusco\nla palangana de Poncio Pilato\n\nuna lentilla del primo de Viriato\ndetrás de cada maceta\npuedes encontrar una teta\nde la Venus de Milo\nhay que actuar con sigilo\nPor fin\narqueología en mi jardín\nSe que no debo traspasar la línea negra\nque separa los lindes del huerto de mi suegra\npero es que al fondo hay algo que brilla\naunque me matará si me pilla\nJuro que sólo será un momento\nestoy cavando, esto es más duro que el cemento\nvuelo por los aires, vieja borracha\nsembraste de minas tu campo de remolacha\nQue bien, que bien\narqueología en el edén."
+        },
+        {
+          "numero": 11,
+          "titulo": "Si yo fuera un poeta",
+          "slug": "si_yo_fuera_un_poeta_concierto_la_riviera_2012",
+          "duracion_segundos": 260,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Si%20yo%20fuera%20un%20poeta_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Si%20yo%20fuera%20un%20poeta_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 41:27–45:47",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Si yo fuera un poeta (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Me interno en el bosque y paseo entre los pinos\nlos pájaros me saludan con sus trinos,\nexuberante vergel\nde jara, tomillo y laurel,\nselvático jardín\nque huele a jazmín.\nLos sauces y las camelias lucen tan lindos\ny admiro también el encanto de los tamarindos,\ny al contemplar el boj\nme olvido del reloj,\ny me rindo a los pies\ndel ciprés.\nSi yo fuera un poeta\nharía aquí mi obra cumbre\npero soy un pirómano\ny prefiero hacer lumbre\ncon la lata que compré\nen la estación de servicio BP.\nLa fronda se ve tan hermosa durante el estío\na veces quisiera emular a Rubén Darío\npero no aspiro al premio Nadal\nsino a escapar del guarda forestal\nme acerco más a Nerón\nen mi vocación.\nSi yo fuera un poeta\nharía aquí mi obra cumbre\npero soy un pirómano\ny prefiero hacer lumbre\ncon la lata que compré\nen la estación de servicio BP.\nSi yo fuera un poeta\nharía aquí mi obra cumbre\npero soy un pirómano\ny prefiero hacer lumbre\ncon la lata que compré\nen la estación de servicio BP."
+        },
+        {
+          "numero": 12,
+          "titulo": "41 películas porno",
+          "slug": "41_peliculas_porno_concierto_la_riviera_2012",
+          "duracion_segundos": 283,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/41%20pel%C3%ADculas%20porno_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/41%20pel%C3%ADculas%20porno_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 45:50–50:33",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "41 películas porno (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Sucedió en los 90\ncuando aún existían los videoclubs\nBjork todavía cantaba\ncon los Sugarcubes\nYo estaba eligiendo películas\npara ver el fin de semana\ny entró la chica a la que quería\nno precisamente como hermana\nY mi fortuna sufrió\nel peor de los reveses\ncuando ella vio los títulos\nde mis uve hache eses\nLos títulos de mis uve hache eses\nEl silencio de los conejos\nEduardo Manospajeras\nCabalgando a Miss Daisy\nSodomiza como puedas\n7 pollas para 7 hermanas\nEntrevista con el pepino\nLa delgada raja roja\n20.000 lenguas de viaje intrauterino\nFollando con lobas\nAbierta hasta el amanecer\nPollón imposible\nLa princesa Chocholoko\nEl cartero siempre llama con el rabo\n\nAlguien penetró en el nido de Cuco\ny Si no soy Curro Jiménez, qué hago con este trabuco\nAsí ella vio que yo no era\nprecisamente un intelectual\nsino un desequiibrado\nun pervertido sexual\nUn tío con alguna clase de trastorno\ncapaz de ver cuarenta y una\npelículas porno\nCuarenta y una películas porno\nLa guarra de las galaxias\nEl polvo sobre el río Kwai\nEl club de la ducha\nSalvad la polla de Ryan\nArma rectal\nPolvo jurásico\nCariño me he follado a los niños\nMujeres al borde de un ataque de miembros\nEnculando a Forrester\nLos Pichapiedra\nNo sin mi polla\nPene de muerte\nEl cartero siempre llama con el rabo\nAlguien penetró en el nido de Cuco\nY Si no soy Curro Jiménez, qué hago con este trabuco\nNo entiendo a esas ridículas\nque piensan que es perverso\nque me gusten las películas\ncon títulos en verso\nEnsalada de pepino en colegio femenino\nNo es país para viejos, pero si para Conejos\nSe fue en busca de trabajo y le comieron lo de abajo\nCaray con el mayordomo qué largo tiene el maromo\nColegialas en celo aprenden ingles a pelo\nUna rajita madura para esta cosa tan dura\nLas Azafatas Se Abren De Patas\nCrema jugosa para jóvenes ansiosas\nVicky, Cristina, Barcelona y el señor de la bombona\nGepetto y Pepito Grillo a Pinocho sacan brillo\nMétemela tu mismo, mientras hacemos turismo\nSueca bisexual busca semental\nEn boca cerrada no entran moscas, pero entran pollas como roscas\nCura depravado busca coño depilado\nPara el estrés, polvos de tres en tres\nSúbeme una de butano y rómpeme todo el ano\nVacaciones de verano con el pepino en la mano\nGrandes tetas levantan braguetas\nEl cartero siempre llama con el rabo\nAlguien penetró en el nido de Cuco\nY Si no soy Curro Jiménez, qué hago con este trabuco"
+        },
+        {
+          "numero": 13,
+          "titulo": "Atrapados en el ascensor",
+          "slug": "atrapados_en_el_ascensor_concierto_la_riviera_2012",
+          "duracion_segundos": 249,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Atrapados%20en%20el%20ascensor_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/Atrapados%20en%20el%20ascensor_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 50:37–54:46",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Atrapados en el ascensor (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Una noche más te espero en el portal\nfingiré de nuevo un encuentro casual\nuna de cal y otra de arena\nesta noche, nena\nharemos el amor\natrapados en el ascensor.\nAtrapados en el ascensor\nesta noche, nena, es para los dos\nNo trates de alcanzar el timbre de alarma\ntu resistencia me desarma\ntus padres no nos van a oír\nles encerré en el montacargas\nhoy no puedes darme largas\nhoy no podrás resistir.\nAtrapados en el ascensor\nesta noche, nena, es para los dos\nSácame de una vez el codo de la boca\nsabes que no me va el rollo masoca\ndeja de llamar a la portera\ncontigo no hay manera\nyo que puse toda mi ilusión\nen esta violación.\nAtrapados en el ascensor\nesta noche, nena, es para los dos"
+        },
+        {
+          "numero": 14,
+          "titulo": "El sangriento final de Bobby Johnson",
+          "slug": "el_sangriento_final_de_bobby_johnson_concierto_la_riviera_2012",
+          "duracion_segundos": 180,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/El%20sangriento%20final%20de%20Bobby%20Johnson_concierto_la_riviera_2012.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_la_riviera_2012/El%20sangriento%20final%20de%20Bobby%20Johnson_concierto_la_riviera_2012.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Concierto La Riviera 19-10-2012",
+              "descripcion": "Grabación en directo · 54:53–57:53",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El sangriento final de Bobby Johnson (Concierto La Riviera 19 oct 2012)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Nunca debió amanecer aquel día gris en Nueva York\nen que a los Johnson se les ocurrió ir de visita al zoo\nnunca debió amanecer para el pequeño Bobby.\nQue quiso realizar el sueño de tantos escolares\nmetiéndose en la jaula de los osos polares\nnunca debió amanecer.\nY ahora todo el mundo llora\nMr. Johnson echa la culpa a su señora\nmaldito el día en que se te ocurrió\nllevar al niño de paseo al zoo de Nueva York\nEl presidente de la compañía de seguros\nllora desconsoladamente\ny soportando las estúpidas miradas de la estúpida gente\nlos pingüinos no dejan de llorar.\nLos osos no fueron conscientes de su error\nnotaron, eso sí, un ligero cambio de sabor\nno les acabó de convencer el pequeño Bobby.\nEstaba poco hecho, yo lo hubiera dejado diez minutos más en la sartén\nyo le habría añadido una pastilla de Avecrem\na cualquier cosa le llaman hoy comer.\nY ahora todo el mundo llora\nMr. Johnson echa la culpa a su señora\nmaldito el día en que se te ocurrió\nllevar al niño de paseo al zoo de Nueva York\nEl presidente de la compañía de seguros\nllora desconsoladamente\ny soportando las estúpidas miradas de la estúpida gente\nlos pingüinos no dejan de llorar."
+        }
+      ],
+      "total_canciones": 14
+    },
+    {
       "titulo": "Concierto Sala Kaya (Guadarrama) 2025",
       "anio": 2025,
       "sello": "Directo",
@@ -7131,7 +7477,7 @@
       "total_canciones": 12
     }
   ],
-  "total_albumes_principales": 20,
+  "total_albumes_principales": 21,
   "total_recopilaciones_y_ediciones": 8,
   "canciones_sueltas_con_audio": [],
   "actualizado_con": [
@@ -7150,12 +7496,13 @@
     "Pegado text.txt (HTML Bandcamp Piromanía + extras)",
     "discografia_nuevas_canciones_2026-11-26.json",
     "Verificación de enlaces de álbum con la discografía oficial de upema.bandcamp.com (2026-11-26)",
-    "Conciertos Becerril 2001 y Sala Kaya Guadarrama 2025 (MP3 GitHub)"
+    "Conciertos Becerril 2001 y Sala Kaya Guadarrama 2025 (MP3 GitHub)",
+    "Concierto La Riviera 19-10-2012 (MP3 GitHub)"
   ],
   "nota_enlaces": "Los album_url, track_url y download_url son páginas estables de Bandcamp, pero no son archivos de audio directos. Los mp3_128_url_temporal son URLs directas de streaming extraídas del HTML de Bandcamp y pueden caducar.",
   "resumen_enlaces": {
-    "canciones_en_albumes_con_algun_enlace_audio": 144,
-    "total_enlaces_audio_integrados_en_albumes": 194,
+    "canciones_en_albumes_con_algun_enlace_audio": 158,
+    "total_enlaces_audio_integrados_en_albumes": 208,
     "canciones_sueltas_con_audio_no_asignadas_a_album": 0,
     "secuelas_canciones_actualizadas_con_audio": 7,
     "blanca_y_negra_navidad_canciones_actualizadas_con_audio": 4,
@@ -7175,13 +7522,14 @@
       "Fichar a Punset de director de marketing de Bimbo (extra)",
       "Mi chica me dejó (extra)"
     ],
-    "nuevos_albumes_github_anadidos": 4,
-    "nuevas_canciones_github_anadidas": 120,
+    "nuevos_albumes_github_anadidos": 5,
+    "nuevas_canciones_github_anadidas": 134,
     "nuevas_canciones_github_por_album": {
       "Concierto Becerril 2001": 20,
       "Concierto Sala Kaya (Guadarrama) 2025": 19,
       "Maquetas": 61,
-      "Libro de letras": 20
+      "Libro de letras": 20,
+      "Concierto La Riviera 19 oct 2012": 14
     }
   }
 }

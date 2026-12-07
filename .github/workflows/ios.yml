@@ -21,7 +21,7 @@ jobs:
           APP_DIR=$(dirname "$APP_INFO")
           ICON_NAME=$(/usr/libexec/PlistBuddy -c "Print :CFBundleIcons:CFBundlePrimaryIcon:CFBundleIconName" "$APP_INFO")
           RELEASE_VERSION=$(/usr/libexec/PlistBuddy -c "Print :CFBundleShortVersionString" "$APP_INFO")
-          test "$RELEASE_VERSION" = "1.4.0"
+          test "$RELEASE_VERSION" = "1.5.0"
           test "$ICON_NAME" = "AppIcon"
           test -f "$APP_DIR/Assets.car"
           test -f "$APP_DIR/discografia.json"

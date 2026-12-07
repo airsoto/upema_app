@@ -26,7 +26,12 @@ struct HomeView: View {
                                 NavigationLink(value: album) {
                                     VStack(alignment: .leading, spacing: 7) {
                                         ArtworkView(urlString: album.portadaURL, size: 150, cornerRadius: 18)
-                                        Text(album.titulo).font(.subheadline.weight(.semibold)).lineLimit(1).frame(width: 150, alignment: .leading)
+                                        Text(album.titulo)
+                                            .font(.subheadline.weight(.semibold))
+                                            .lineLimit(2)
+                                            .minimumScaleFactor(0.7)
+                                            .allowsTightening(true)
+                                            .frame(width: 150, minHeight: 38, alignment: .topLeading)
                                         Text(album.anio.map(String.init) ?? "").font(.caption).foregroundStyle(.secondary)
                                     }
                                 }.buttonStyle(.plain)

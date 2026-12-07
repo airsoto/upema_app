@@ -37,13 +37,12 @@ for title, expected_tracks in expected_concerts.items():
     assert [song["numero"] for song in concert["canciones"]] == list(range(1, expected_tracks + 1))
     assert all(has_audio(song) for song in concert["canciones"])
 ineditas = next(album for album in albums if album["titulo"] == "Inéditas")
-assert len(ineditas["canciones"]) == 11
+assert len(ineditas["canciones"]) == 10
 assert all(has_audio(song) for song in ineditas["canciones"])
 expected_new_ineditas = {
     "Anis Del Mono Jingle": "Anis%20Del%20Mono%20Jingle.mp3",
     "La piña colada": "La%20pi%C3%B1a%20colada.mp3",
     "Triste": "Triste.mp3",
-    "La diligencia": "la%20diligencia.mp3",
     "Polkas de la edad": "Polkas%20de%20la%20edad.mp3",
     "Tu como yo": "Tu%20como%20yo.mp3",
 }

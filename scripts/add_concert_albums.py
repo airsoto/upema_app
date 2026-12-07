@@ -213,11 +213,11 @@ def main() -> None:
         for link in song.get("enlaces_audio", [])
     )
     summary["nuevos_albumes_github_anadidos"] = 4
-    summary["nuevas_canciones_github_anadidas"] = 110
+    summary["nuevas_canciones_github_anadidas"] = 120
     summary["nuevas_canciones_github_por_album"] = {
         "Concierto Becerril 2001": 20,
         "Concierto Sala Kaya (Guadarrama) 2025": 19,
-        "Maquetas": 51,
+        "Maquetas": 61,
         "Libro de letras": 20,
     }
 

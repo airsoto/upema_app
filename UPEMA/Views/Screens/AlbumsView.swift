@@ -20,6 +20,8 @@ struct AlbumsView: View {
                                 Text(album.titulo)
                                     .font(.headline)
                                     .lineLimit(2)
+                                    .minimumScaleFactor(0.72)
+                                    .allowsTightening(true)
                                     .frame(maxWidth: .infinity, minHeight: 44, alignment: .topLeading)
                                 Text(album.subtitle).font(.caption).foregroundStyle(.secondary).lineLimit(1)
                             }

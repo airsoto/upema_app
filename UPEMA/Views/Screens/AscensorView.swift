@@ -15,7 +15,7 @@ struct AscensorView: View {
                 case 2:
                     SongQuizGameView(songs: catalog.playableSongs)
                 case 3:
-                    constructionView
+                    LyricsQuizGameView()
                 default:
                     HistoryView(showsNavigationTitle: false)
                 }
@@ -60,18 +60,4 @@ struct AscensorView: View {
         .accessibilityLabel("Planta \(floor): \(title)")
     }
 
-    private var constructionView: some View {
-        VStack(spacing: 20) {
-            Spacer()
-            Image(systemName: "hammer.fill")
-                .font(.system(size: 58))
-                .foregroundStyle(.orange)
-            Text("Trivial pingüino")
-                .font(.largeTitle.bold())
-            Text("En construcción")
-                .font(.title3)
-                .foregroundStyle(.secondary)
-            Spacer()
-        }
-    }
 }

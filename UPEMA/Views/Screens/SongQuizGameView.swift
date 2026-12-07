@@ -40,7 +40,7 @@ struct SongQuizGameView: View {
                 Text("Vidas")
                     .font(.caption)
                     .foregroundStyle(.secondary)
-                LifeMeter(halfLives: game.halfLives)
+                PenguinLifeMeter(halfLives: game.halfLives)
             }
             Spacer()
             VStack(alignment: .trailing, spacing: 2) {
@@ -203,7 +203,7 @@ struct SongQuizGameView: View {
     }
 }
 
-private struct LifeMeter: View {
+struct PenguinLifeMeter: View {
     let halfLives: Int
 
     var body: some View {
@@ -231,7 +231,7 @@ private struct LifeMeter: View {
     }
 }
 
-private struct OrangeGameButtonStyle: ButtonStyle {
+struct OrangeGameButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.headline)
@@ -244,7 +244,7 @@ private struct OrangeGameButtonStyle: ButtonStyle {
     }
 }
 
-private struct SecondaryGameButtonStyle: ButtonStyle {
+struct SecondaryGameButtonStyle: ButtonStyle {
     func makeBody(configuration: Configuration) -> some View {
         configuration.label
             .font(.subheadline.weight(.semibold))

@@ -5360,6 +5360,592 @@
       "total_canciones": 23
     },
     {
+      "titulo": "Concierto Sala El Sol 18-Mayo-2025",
+      "anio": 2025,
+      "sello": "Directo",
+      "tipo": "concierto",
+      "portada_url": "asset://ConcertArtwork",
+      "canciones": [
+        {
+          "numero": 1,
+          "titulo": "Arqueología en mi jardín",
+          "slug": "arqueologia_en_mi_jardin_concierto_sala_el_sol_2025",
+          "duracion_segundos": 243,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Arqueolog%C3%ADa%20en%20mi%20jard%C3%ADn_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 00:54–04:57",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Arqueología en mi jardín (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Ya no me preocupa la postura en que duermo\ncada noche una aventura, ya no me amuermo\ntodo mi tiempo es para la arqueología\nes mi ilusión, mi sustento, mi única alegría\nblandiendo mi pequeño azadón\nsoy carne de una superproducción\nvoy a encontrar el arca\no tal vez una sandalia de Amílcar Barca\nPor fin\narqueología en mi jardín\nAh um para yeh, yeh, yeh\nse que algún día encontraré\nlo que busco\nBusca con cuidado, mira en ese pedrusco\nes el sitio indicado, hay un sarcófago etrusco\nla palangana de Poncio Pilato\n\nuna lentilla del primo de Viriato\ndetrás de cada maceta\npuedes encontrar una teta\nde la Venus de Milo\nhay que actuar con sigilo\nPor fin\narqueología en mi jardín\nSe que no debo traspasar la línea negra\nque separa los lindes del huerto de mi suegra\npero es que al fondo hay algo que brilla\naunque me matará si me pilla\nJuro que sólo será un momento\nestoy cavando, esto es más duro que el cemento\nvuelo por los aires, vieja borracha\nsembraste de minas tu campo de remolacha\nQue bien, que bien\narqueología en el edén."
+        },
+        {
+          "numero": 2,
+          "titulo": "Juegas con mi corazón",
+          "slug": "juegas_con_mi_corazon_concierto_sala_el_sol_2025",
+          "duracion_segundos": 333,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Juegas%20con%20mi%20coraz%C3%B3n_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Juegas%20con%20mi%20coraz%C3%B3n_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 04:57–10:30",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Juegas con mi corazón (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Cuantas veces te he pedido, nena\nven conmigo esta noche a la verbena\ny tu te acabas tranquila tu caña\ny me dices que soy un hortera\nque ya no se bailan suspiros de España\nque estamos en una nueva era.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?, wo, wo, wo.\nY mañana yo tendré una horrible resaca\ny tú traerás tu petaca\nllena de Patxaran, ua, ua, ua, ua.\nDirás que me vieron bailar sevillanas\ncon unas hippies alemanas\nque piense en el \"que dirán\", ua, ua, ua, ua.\nSabía que pondrías las cosas claras\nlos puntos sobre las íes\npero nunca imaginé que me amenazaras\ncon irte a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\nwo, oh, oh\nwo, oh, oh\nno, no, no, no, no, no, no.\nCuantas veces te he pedido, nena\nven conmigo a ver la luna llena\ny tu te vas a ver a Ciento bailando\nno me engañas, se que te gusta Fernando.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿que te he hecho yo?, wo, wo, wo\nY mañana tu tendrás una horrible resaca\ny no traerás tu petaca\npedirás un Tilenol, wo, wo, wo, wo.\nCreo que te vieron tirada en la calle\ndemasiados Tequilas en El valle\n¡Qué degeneración! no, no, no, no.\nY yo no puedo aunque quiero\nponer los puntos sobre las íes\nporque no tengo dinero\npara irme a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\n¿Por qué me tratas así?\nsi sabes que estoy loco por tí\ny tu:\nJuegas con mi corazón."
+        },
+        {
+          "numero": 3,
+          "titulo": "Foie gras",
+          "slug": "foie_gras_concierto_sala_el_sol_2025",
+          "duracion_segundos": 249,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Foie%20gras_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Foie%20gras_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 10:30–14:39",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Foie gras (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Ni las ostras, ni el caviar,\npara mí no existe otro manjar,\nfoie gras, foie gras\npara merendar.\nEl chorizo es tan vulgar,\nla Nocilla me hace vomitar,\nfoie gras, foie gras\nalimento sin par.\nSi estás untado en pan\neres como un imán,\nyo soy tu superfán.\nFoie gras, foie gras\nsolo tú sacias mi apetito,\nfoie gras\nLa Piara es mi favorito,\nfoie gras, foie gras\nsi lo como siempre repito,\nfoie gras\nyo te necesito.\nLas galletas Chiquilín\ndas más asco que un disco de Queen,\nfoie gras, foie gras\nno te cambio jamás.\nSi me das un Actimel\nyo te pego en la cara con él,\nfoie gras, foie gras\ntú si que eres lo más.\nSi estás untado en pan\neres como un imán,\nyo soy tu superfán.\nFoie gras, foie gras\nsolo tú sacias mi apetito,\nfoie gras\nLa Piara es mi favorito,\nfoie gras, foie gras\nsi lo como siempre repito,\nfoie gras\nyo te necesito."
+        },
+        {
+          "numero": 4,
+          "titulo": "He-man y Barbie",
+          "slug": "he_man_y_barbie_concierto_sala_el_sol_2025",
+          "duracion_segundos": 305,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/He-man%20y%20Barbie_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/He-man%20y%20Barbie_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 14:39–19:44",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "He-man y Barbie (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Dices que tengo mala reputación\nque soy malvado y perverso\nBarbie no hagas caso corazón\nsólo soy un máster del universo\nYo te contaría que estoy loco por tí\npero cómo quieres que lo pruebe\nsi lo único que sabes de mí\nes que valgo 999\nTú necesitas un macho hispano\nun hombre de los de antes\ny no ese impresentable americano\nque te han encasquetao los fabricantes\nHoy romperé el envoltorio\nque impide nuestro amor\ndéjame ser tu tenorio\nescápate conmigo por favor\nBarbie coge tu mejor vestido\nhe robado un coche teledirigido\nnos iremos de viaje\na la planta de menaje\ny entre botes de Mister Proper\nte enseñaré lo que en la tele no se ve\nte enseñaré lo que en la tele no se me ve\nte enseñaré lo que en la tele no se puede ver\nEsos maricones de clicks de Famobil\nno paran con sus estupideces\npero yo no voy a quedarme inmóvil\nse lo diré a Ramón Areces\nY a pesar de mi espada asesina\ny mi aspecto tan fiero\nse me pone la carne de gallina\ncuando un niño me mira y dice: \"¡Lo Quiero!\"\nA mi hermano lo compró el hijo de un taxista\nayer enterramos sus restos\nel chico quiso jugar a paracaidistas\ny le tiró a la calle desde el 6º\nDecídete pronto muñeca\nme han rebajado a 650\nhaz funcionar tu cabecita hueca\nque estoy viendo venir a la dependienta.\nBarbie coge tu mejor vestido\nhe robado un coche teledirigido\nnos iremos de viaje\na la planta de menaje\ny entre botes de Mister Proper\nte enseñaré lo que en la tele no se ve\nte enseñaré lo que en la tele no se me ve\nte enseñaré lo que en la tele no se puede ver\nBarbie Superstar"
+        },
+        {
+          "numero": 5,
+          "titulo": "Mi café",
+          "slug": "mi_cafe_concierto_sala_el_sol_2025",
+          "duracion_segundos": 230,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Mi%20caf%C3%A9_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Mi%20caf%C3%A9_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 19:44–23:34",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Mi café (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Es un largo camino el que conduce al Aconcagua\ny Juan Valdés lo sabe mientras rema en su piragua\ndía tras día la misma travesía\nme fastidia esta selva\nNo pude comprar el Telva.\nEl bara de Saimaza vendrá hoy o mañana\na ver el café en su Suzuki Santana\ndía tras día la misma tonteria:\n\"Este año va güeno\", yo un día le enveneno.\nYo odio el café\ny es que no se dan cuenta de que odio el café\ncon leche o cortado\nyo odio el café\ny es que a nadie le importa que yo odie el café\ny estoy hasta la coronilla\nlo que a mí me gusta es la manzanilla\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans.\nSería más fácil cultivarlo en la llanura\nsubir al Aconcagua es una tarea dura\ndía tras día la misma agonía\nmi burra ha dimitido, ¡bastante ha resistido!\npero el que crece en el monte tiene todo el sabor\nel café de Colombia es el mejor\ndía tras día yo esto no lo sabía\nni un anuncio más, ¡se acabó la publicidad!.\nYo odio el café\nes que no se dan cuenta de que odio el café\ncon leche o cortado\nyo odio el café\ny es que a nadie le importa que yo odie el café\ny estoy hasta la coronilla\nlo que a mí me gusta es la manzanilla\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans.\nHornimans, el sabor de una taza de te\nprefiero tomar Hornimans."
+        },
+        {
+          "numero": 6,
+          "titulo": "Eres más complicada que armar un mueble de Ikea",
+          "slug": "eres_mas_complicada_que_armar_un_mueble_de_ikea_concierto_sala_el_sol_2025",
+          "duracion_segundos": 200,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Eres%20m%C3%A1s%20complicada%20que%20armar%20un%20mueble%20de%20Ikea_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Eres%20m%C3%A1s%20complicada%20que%20armar%20un%20mueble%20de%20Ikea_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 23:34–26:54",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Eres más complicada que armar un mueble de Ikea (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Me gustas más que el eco\nal presentador del Rimadero\npor tí estudiaría Teleco\npor ti me haría ingeniero.\nPero intuyo que hacerte mi amada\nno sería buena idea\nporque eres más complicada\nque armar un mueble de Ikea.\nTodo el mundo presume de un primo\nque fue campeón de Castilla\nyo presumo de que a veces me arrimo\ny te rozo la rodilla.\nPero intuyo que hacerte mi amada\nno sería buena idea\nporque eres más complicada\nque armar un mueble de Ikea.\nMe pregunto por qué son tan bordes\nlas cajeras del Día\ny también me pregunto si quiero que engordes\nen mi compañía.\nPero intuyo que hacerte mi amada\nno sería buena idea\nporque eres más complicada\nque armar un mueble de Ikea.\nSi, porque eres más complicada\nque armar un mueble de Ikea.\nPorque eres más complicada\nque armar un mueble de Ikea."
+        },
+        {
+          "numero": 7,
+          "titulo": "Un disco del Fary",
+          "slug": "un_disco_del_fary_concierto_sala_el_sol_2025",
+          "duracion_segundos": 303,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Un%20disco%20del%20Fary_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Un%20disco%20del%20Fary_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 26:54–31:57",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Un disco del Fary (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Fue al cumplir\nlos cuarenta y dos\ntu regalo\nme produjo un shock\nNo era una Nintendo,\nun móvil, ni un iPod\ntodavía no entiendo\nque me regalaras\nun disco del Fary\n\nNainonai, nainonai, nainonai\nCuando vi\nel paquete pensé\ndebe ser\nuna PSP\nLuego lo fui abriendo\ny me entró un temblor\ntodavía no entiendo\nque me regalaras\nun disco del Fary\nNainonai, nainonai, nainonai\nFary\nNainonai, nainonai, nainonai\n(ese solito, solito guapo)\nAl final\nme he hecho superfan\nvoy a ir\na verle a Guarromán\nQuiero ir con mi suegra\na ella siempre le gustó\noye, pues me alegra\nque me regalaras\nun disco del Fary\nNainionai, nainonai, nainonai"
+        },
+        {
+          "numero": 8,
+          "titulo": "C.A.M.P.",
+          "slug": "c_a_m_p_concierto_sala_el_sol_2025",
+          "duracion_segundos": 203,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/C.A.M.P_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/C.A.M.P_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 31:57–35:20",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "C.A.M.P. (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo no sabía qué hacer para lavar más blanco que mi vecina\na mi marido le echaron del banco y se dio a la cocaína\nraya que te ralla\nnos dejábamos la vida en la nariz\nhasta que apareciste en la pantalla\ny me hiciste feliz\nDéjame ser tu bote de Colón\ndéjame ser tu paquete de Kalia\nquiero que me hagas tuya en la televisión\ny no pienso buscar\ny no pienso comparar\nporque sé que no voy a encontrar a nadie como tú\nManuel Luque.\nFaltaban cuatro días para la comunión de mi Mari Puri\nse echó el bote de ácido sulfúrico encima, quedando peor que Ian Dury\nmi marido empezó a fumar porros\npero a mí todo me da igual\nporque aunque mi hija esté hecha unos zorros\nse que ahora todo va a cambiar\nDéjame ser tu bote de Colón\ndéjame ser tu paquete de Kalia\nquiero que me hagas tuya en la televisión\ny no pienso buscar\ny no pienso comparar\nporque sé que no voy a encontrar a nadie como tú\nManuel Luque."
+        },
+        {
+          "numero": 9,
+          "titulo": "Jota Jota",
+          "slug": "jota_jota_concierto_sala_el_sol_2025",
+          "duracion_segundos": 288,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Jota%20Jota_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Jota%20Jota_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 35:20–40:08",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Jota Jota (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Él tenía una Vespa roja toda llena de adhesivos\nun descapotable especial y dos preciosos deportivos\ntodas las chicas suspiraban por su amor\nse llamaba Jota Jota, era el \"Relaciones\" de OH.\nTenía un apartamento en Majadahonda y un chalet en La Florida\ntodos se reían con sus gracias sobre el Sida\nveraneaba en Marbella y en Navidades iba a Ibiza\ny en Semana Santa esquiaba en Suiza.\nUna noche, mientras sus amiguetes jugaban la última partida de billar\nen el cuarto de baño Jota Jota se quiso suicidar\nle ingresaron medio muerto en la UVI del \"Ramón y Cajal\"\nla sala de espera abarrotada, lo mejor de la Jet municipal.\nHoy hace un año de eso y Jota Jota vive en El Escorial\nsiempre está en una silla de ruedas, se quedó paralítico cerebral\nsus más fieles amigas, que una vez al mes le vienen a ver\nse marchan a toda prisa, han quedado en \"Blues\" Alberto Alcocer\nSus amiguetes se han repartido la Vespa y la mesa de billar\nlos tres coches están en Londres, en Sotheby´s los van a subastar.\n\nY hoy Jota Jota parece cansado, sentado delante del gran ventanal\nla mirada en el infinito, quién sabe en lo que pensará."
+        },
+        {
+          "numero": 10,
+          "titulo": "Antonio Lobato",
+          "slug": "antonio_lobato_concierto_sala_el_sol_2025",
+          "duracion_segundos": 167,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Antonio%20Lobato_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Antonio%20Lobato_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 40:08–42:55",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Antonio Lobato (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": ""
+        },
+        {
+          "numero": 11,
+          "titulo": "La balada de Benito Carrizosa",
+          "slug": "la_balada_de_benito_carrizosa_concierto_sala_el_sol_2025",
+          "duracion_segundos": 282,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/La%20balada%20de%20Benito%20Carrizosa_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/La%20balada%20de%20Benito%20Carrizosa_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 42:55–47:37",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "La balada de Benito Carrizosa (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Benito Carrizosa había perdido\nsu fortuna en el casino\ny además del tabaco\nhabía perdido medio kilo\ny además de estar flaco\nse dejó todo el dinero\nen la cruel ruleta del destino\n\nLa novia de Benito se fue con su mejor amigo\nel clásico flechazo\ncogieron un tren a Vigo\nla muy perra que ayer aún me decía te quiero\nte adoro, no me dejes, siempre voy a estar contigo\nA Benito sólo le quedaba\nsu Golf GTI turbo inyección\npero se jodió el invento\nno pasó la revisión\ntal vez tú puedas pensar\nque todo esto es un desatino\npero Benito Carrizosa está contento\nporque tiene un disco del Pingüino\nA Benito le echaron por las buenas del trabajo\nsin más explicaciones le mandaron al carajo\nsu brillante carrera se tornó en vil carrerilla\nsu porvenir dorado se lo cortaron de un tajo\nBenito se quiso librar\nde la mili por pies planos\npero en la tentativa se le fueron las manos\nno le sirvió de nada, le mandaron a Melilla\na defender la patria de intereses mahometanos.\nA Benito sólo le quedaba\nsu Golf GTI turbo inyección\npero se jodió el invento\nno pasó la revisión\ntal vez tú puedas pensar\nque todo esto es un desatino\npero Benito Carrizosa está contento\nporque tiene un disco del Pingüino"
+        },
+        {
+          "numero": 12,
+          "titulo": "Tú me indices al mal",
+          "slug": "tu_me_indices_al_mal_concierto_sala_el_sol_2025",
+          "duracion_segundos": 343,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/T%C3%BA%20me%20indices%20al%20mal_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/T%C3%BA%20me%20indices%20al%20mal_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 47:37–53:20",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Tú me indices al mal (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo nunca hubiera irrumpido a tiros\nen el restaurante chino\nno se me habría ocurrido\nquemar a lo bonzo a la nieta de vecino\nnunca lo hubiera hecho por propia iniciativa\nacaso me crees capaz de una crueldad tan excesiva\nhipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal.\nYo nunca hubiera metido\nel gato en el microondas\nno se me habría ocurrido\nllenar la bañera de anacondas\nnunca lo hubiera hecho...\nYo no habría atropellado\na la anciana que cruzaba el paso de cebra\nnunca hubiera dejado\nen el parvulario la botella de ginebra\nnunca lo hubiera hecho por propia iniciativa\nacaso me crees capaz de una crueldad tan excesiva\nhipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal.\nEncerrado en la celda de aislamiento\nespero el veredicto del juez\nsolo en el último momento\nme di cuenta de que hice una estupidez\nme engatusaste con tus encantos\nme fascinó tu tono de voz\nte decía por ti viviría en Tres Cantos\npor ti viviré en Badajoz.\nHipnotizado por tu mirada\nme convertí en un juguete de tu colección\nal servicio de tu mente malvada\nsembraba el pánico y la destrucción\ndime por qué tratas de convencerme de cosas que nunca he querido hacer\nTú me induces al mal."
+        },
+        {
+          "numero": 13,
+          "titulo": "El astronauta García",
+          "slug": "el_astronauta_garcia_concierto_sala_el_sol_2025",
+          "duracion_segundos": 290,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/El%20astronauta%20Garc%C3%ADa_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/El%20astronauta%20Garc%C3%ADa_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 53:22–58:12",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El astronauta García (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Aquí el astronauta García\nconectando con la Nasa\nsabéis que yo prefería\nhaberme quedado en casa\nDebísteis mandar a Planas,\na Peláez o a Vidal\nellos tenían más ganas\nde hacer un viaje espacial.\nAquí el astronauta García\ntenemos un problemilla\na ver, la culpa fue mía\nyo fui quien abrió la escotilla\ncogí al tripulante Polaco\ny le arrojé al exterior\nolía mucho a sobaco\n¡ese tío era lo peor!\nEcho tanto de menos la tierra\nel bullicio de la ciudad\nmis paseos por la sierra\ny la ley de la gravedad.\nAquí el astronauta García\nya sólo quedamos tres\nle di con una tubería\nen la cabeza al Inglés\nme entró la furia asesina\nporque odio este puto cohete\nyo soy más de oficina\ny horario de nueve a siete.\nEcho tanto de menos la tierra\nel bullicio de la ciudad\nmis paseos por la sierra\ny la ley de la gravedad.\nAquí el astronauta García\ntampoco espereis al Chileno\nle inyecté mientras dormía\nun vial de queroseno\ny en cuanto al Sudafricano\ndecidle a su mujer\nque le he dejado en Urano\nasí que no va a volver.\nEcho tanto de menos la tierra\nel bullicio de la ciudad\nlos domingos en la sierra\ny la ley de la gravedad."
+        },
+        {
+          "numero": 14,
+          "titulo": "Tostarrica",
+          "slug": "tostarrica_concierto_sala_el_sol_2025",
+          "duracion_segundos": 111,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Tostarrica_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Tostarrica_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 58:12–1:00:03",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Tostarrica (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": ""
+        },
+        {
+          "numero": 15,
+          "titulo": "El club de tenis",
+          "slug": "el_club_de_tenis_concierto_sala_el_sol_2025",
+          "duracion_segundos": 334,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/El%20club%20de%20tenis_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/El%20club%20de%20tenis_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 1:00:03–1:05:37",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El club de tenis (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Esto de ir al club no hay quien lo soporte\nAlicia refunfuña en el asiento trasero\nno me vengáis con que tengo que hacer deporte\nporque hace tiempo que se os ve el plumero\nPapá no puede reprimir\nmiradas furtivas a las chicas del bar\nmamá se empeña siempre en venir\nconmigo a clase de nadar\ny no importa que mires al profesor\npero no le mires la entrepierna\nen clase comentan con estupor\n...que madre tan moderna\nAl salir del parvulario\nles ponen la camiseta\nsueñan con Sánchez Vicario\nser un as de la raqueta\nlos socios pelotean\nen las canchas de cemento\npelotean a sus jefes\nsolicitan un aumento\nDame una pista en el club de tenis\ndame una pista\nde lo que pasa\nen el club de tenis\nEn el club de tenis\ntodo es tan bonito en el club de tenis\ntodo es de colores\nven conmigo nena al club de tenis\n¡Date prisa!\nHoy estreno equipo nuevo\nenséñame las pelotas\ncuando acabemos el juego\nnos tomamos unas copas\nEl Chivas de cada noche\nel humo de los Habanos\nme ha gustado mucho el broche\npero cuidao con las manos\nY es que tienes que ver\na las camareras\ndel bar del club de tenis\ntienes que ver qué caderas\ntienes que ver qué delanteras\n¡Tienes que verlas!\nEn el club de tenis\nlo de menos es el tenis..."
+        },
+        {
+          "numero": 16,
+          "titulo": "Supergilipollas",
+          "slug": "supergilipollas_concierto_sala_el_sol_2025",
+          "duracion_segundos": 229,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Supergilipollas_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Supergilipollas_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 1:05:37–1:09:26",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Supergilipollas (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Eres elegante y guapo por no hablar de tu talento\nun líder innato, un capo, un auténtico portento\ntriunfan todas tus ideas en cuanto las desarrollas\nes una pena que seas supergilipollas.\nUn cerebro extraordinario, aún diría que te sales\nte conceden a diario premios internacionales\nBrilla todo lo que creas, conviertes piedras en joyas\nes una pena que seas supergilipollas.\nY tienes la sensación\nfastidiosa e irritante\nde que en la celebración\nno te aplauden lo bastante.\nNo comprendes que te ignoren pese a tu excelso trabajo\ny que sin embargo adoren a otros que están por debajo\nsi aunque es lo que más deseas nunca eres el que más follas\ntal vez se deba a que seas supergilipollas."
+        },
+        {
+          "numero": 17,
+          "titulo": "El balneario",
+          "slug": "el_balneario_concierto_sala_el_sol_2025",
+          "duracion_segundos": 348,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/El%20balneario_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/El%20balneario_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 1:09:26–1:15:14",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El balneario (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo solía ser fuerte como un roble\npero nada es perdurable\nhoy mi cuerpo es delicado y sensible\nmi salud bastante endeble.\nEn este balneario\ndonde vine a acabar mis días\nse empeñó mi sobrino Zacarías\nen que era lo mejor.\nNada como las aguas termales\npara mi problema de cervicales\nmis afecciones renales\ny mi cáncer de pulmón.\nPero en este balneario\nla comida es asquerosa\nlas enfermeras espantosas\nel servicio es demencial.\nY ya tengo avisado al notario\npara que desherede a mi sobrino\nese pelota cretino\nque me metió en este lugar.\nEstoy harto de fuentes medicinales\nde baños en oscuros manantiales\n\nde la importancia de las sales\ndel agua mineral sin gas.\nY a cada día que pasa en el balneario\nse acrecienta mi odio a este mundo ingrato.\nAumenta mi pasión por el asesinato\nmi único deseo es matar\ny sé que el comisario\nno sospecharía de un pobre anciano\nabstraído al estudio del derecho romano\ny la filosofía oriental.\nEn este sanatorio\nlos demás pierden el tiempo jugando al mus\nyo repaso mi arsenal y escucho a Obús\na volumen brutal.\nEn este purgatorio\nencontré mi entretenimiento\nel remedio al aburrimiento\nliquidando visitantes sin piedad.\nAyer estrangulé a una concejala\ncuando inauguraba la nueva sala\ny tengo guardada una bala\npara el ministro de Sanidad.\nHoy va a correr la sangre en el balneario."
+        },
+        {
+          "numero": 18,
+          "titulo": "Pitis",
+          "slug": "pitis_concierto_sala_el_sol_2025",
+          "duracion_segundos": 221,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Pitis_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Pitis_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 1:15:14–1:18:55",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Pitis (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "(Estimados viajeros,\nel tren parará en todas las estaciones de su recorrido.\nExceptuando: Pitis)\nCuando yo era pequeño iba en tren de excursión,\nla gente se bajaba en cada estación\npero yo nunca vi\na nadie que bajara en Pitis,\nPitis\nLa gente se subía en Galapagar,\nen Torrelodones y en el Espinar,\npero yo nunca vi a nadie que subiera en Pitis,\nA nadie que subiera\nen Pitis, Pitis,\nPitis, Pitis\n¿Quién puede vivir en Pitis?\nconozco gente hasta en Palamós,\npero yo no conozco ni Dios\nde Pitis,\nen Pitis\nde Pitis\nen Pitis\nYo no sé porque coño han puesto una estación\nsi allí no se vea nadie debe ser de cartón\nno hay nadie en el andén,\nnadie que espere al tren en Pitis\nPitis\nEs como un decorado de ciencia ficción,\nun pueblo devastado por el sarampión,\nalgo debió ocurrir,\nno lo quieren decir en Pitis\nAlgo debió ocurrir\nen Pitis, Pitis,\nPitis, Pitis\n¿Quién puede vivir en Pitis?\nconozco gente hasta en Palamós,\npero yo no conozco ni Dios\nde Pitis, Pitis,\nPitis, Pitis\n¿Quién coño vive en Pitis?\nconozco gente hasta en Palamós,\npero yo no conozco ni Dios\nde Pitis, Pitis, Pitis\nPitis, Pitis, Pitis\nPitis, Pitis, Pitis\nPitis, Pitis, Pitis\nPitis!"
+        },
+        {
+          "numero": 19,
+          "titulo": "41 películas porno",
+          "slug": "41_peliculas_porno_concierto_sala_el_sol_2025",
+          "duracion_segundos": 292,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/41%20pel%C3%ADculas%20porno_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/41%20pel%C3%ADculas%20porno_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 1:18:55–1:23:47",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "41 películas porno (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Sucedió en los 90\ncuando aún existían los videoclubs\nBjork todavía cantaba\ncon los Sugarcubes\nYo estaba eligiendo películas\npara ver el fin de semana\ny entró la chica a la que quería\nno precisamente como hermana\nY mi fortuna sufrió\nel peor de los reveses\ncuando ella vio los títulos\nde mis uve hache eses\nLos títulos de mis uve hache eses\nEl silencio de los conejos\nEduardo Manospajeras\nCabalgando a Miss Daisy\nSodomiza como puedas\n7 pollas para 7 hermanas\nEntrevista con el pepino\nLa delgada raja roja\n20.000 lenguas de viaje intrauterino\nFollando con lobas\nAbierta hasta el amanecer\nPollón imposible\nLa princesa Chocholoko\nEl cartero siempre llama con el rabo\n\nAlguien penetró en el nido de Cuco\ny Si no soy Curro Jiménez, qué hago con este trabuco\nAsí ella vio que yo no era\nprecisamente un intelectual\nsino un desequiibrado\nun pervertido sexual\nUn tío con alguna clase de trastorno\ncapaz de ver cuarenta y una\npelículas porno\nCuarenta y una películas porno\nLa guarra de las galaxias\nEl polvo sobre el río Kwai\nEl club de la ducha\nSalvad la polla de Ryan\nArma rectal\nPolvo jurásico\nCariño me he follado a los niños\nMujeres al borde de un ataque de miembros\nEnculando a Forrester\nLos Pichapiedra\nNo sin mi polla\nPene de muerte\nEl cartero siempre llama con el rabo\nAlguien penetró en el nido de Cuco\nY Si no soy Curro Jiménez, qué hago con este trabuco\nNo entiendo a esas ridículas\nque piensan que es perverso\nque me gusten las películas\ncon títulos en verso\nEnsalada de pepino en colegio femenino\nNo es país para viejos, pero si para Conejos\nSe fue en busca de trabajo y le comieron lo de abajo\nCaray con el mayordomo qué largo tiene el maromo\nColegialas en celo aprenden ingles a pelo\nUna rajita madura para esta cosa tan dura\nLas Azafatas Se Abren De Patas\nCrema jugosa para jóvenes ansiosas\nVicky, Cristina, Barcelona y el señor de la bombona\nGepetto y Pepito Grillo a Pinocho sacan brillo\nMétemela tu mismo, mientras hacemos turismo\nSueca bisexual busca semental\nEn boca cerrada no entran moscas, pero entran pollas como roscas\nCura depravado busca coño depilado\nPara el estrés, polvos de tres en tres\nSúbeme una de butano y rómpeme todo el ano\nVacaciones de verano con el pepino en la mano\nGrandes tetas levantan braguetas\nEl cartero siempre llama con el rabo\nAlguien penetró en el nido de Cuco\nY Si no soy Curro Jiménez, qué hago con este trabuco"
+        },
+        {
+          "numero": 20,
+          "titulo": "Atrapados en el ascensor",
+          "slug": "atrapados_en_el_ascensor_concierto_sala_el_sol_2025",
+          "duracion_segundos": 261,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Atrapados%20en%20el%20ascensor_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Atrapados%20en%20el%20ascensor_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 1:23:47–1:28:08",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Atrapados en el ascensor (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Una noche más te espero en el portal\nfingiré de nuevo un encuentro casual\nuna de cal y otra de arena\nesta noche, nena\nharemos el amor\natrapados en el ascensor.\nAtrapados en el ascensor\nesta noche, nena, es para los dos\nNo trates de alcanzar el timbre de alarma\ntu resistencia me desarma\ntus padres no nos van a oír\nles encerré en el montacargas\nhoy no puedes darme largas\nhoy no podrás resistir.\nAtrapados en el ascensor\nesta noche, nena, es para los dos\nSácame de una vez el codo de la boca\nsabes que no me va el rollo masoca\ndeja de llamar a la portera\ncontigo no hay manera\nyo que puse toda mi ilusión\nen esta violación.\nAtrapados en el ascensor\nesta noche, nena, es para los dos"
+        },
+        {
+          "numero": 21,
+          "titulo": "El sangriento final de Bobby Johnson",
+          "slug": "el_sangriento_final_de_bobby_johnson_concierto_sala_el_sol_2025",
+          "duracion_segundos": 254,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/El%20sangriento%20final%20de%20Bobby%20Johnson_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/El%20sangriento%20final%20de%20Bobby%20Johnson_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 1:28:08–1:32:22",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "El sangriento final de Bobby Johnson (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Nunca debió amanecer aquel día gris en Nueva York\nen que a los Johnson se les ocurrió ir de visita al zoo\nnunca debió amanecer para el pequeño Bobby.\nQue quiso realizar el sueño de tantos escolares\nmetiéndose en la jaula de los osos polares\nnunca debió amanecer.\nY ahora todo el mundo llora\nMr. Johnson echa la culpa a su señora\nmaldito el día en que se te ocurrió\nllevar al niño de paseo al zoo de Nueva York\nEl presidente de la compañía de seguros\nllora desconsoladamente\ny soportando las estúpidas miradas de la estúpida gente\nlos pingüinos no dejan de llorar.\nLos osos no fueron conscientes de su error\nnotaron, eso sí, un ligero cambio de sabor\nno les acabó de convencer el pequeño Bobby.\nEstaba poco hecho, yo lo hubiera dejado diez minutos más en la sartén\nyo le habría añadido una pastilla de Avecrem\na cualquier cosa le llaman hoy comer.\nY ahora todo el mundo llora\nMr. Johnson echa la culpa a su señora\nmaldito el día en que se te ocurrió\nllevar al niño de paseo al zoo de Nueva York\nEl presidente de la compañía de seguros\nllora desconsoladamente\ny soportando las estúpidas miradas de la estúpida gente\nlos pingüinos no dejan de llorar."
+        },
+        {
+          "numero": 22,
+          "titulo": "Vuelo en Ryanair",
+          "slug": "vuelo_en_ryanair_concierto_sala_el_sol_2025",
+          "duracion_segundos": 248,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Vuelo%20en%20Ryanair_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Vuelo%20en%20Ryanair_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 1:32:22–1:36:30",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Vuelo en Ryanair (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Vuelo en Ryanair\nno se si llegaré\nVuelo en Ryanair\nes una cuestión de fe\nAntes de entrar al avión\nya hemos tenido follón\nsolo te dejan pasar un bulto\ny un señor ha montado un tumulto\nVuelo en Ryanair\nya vamos a despegar\nVuelo en Ryanair\nno me dan de merendar\nPero me han vendido un rasca y gana\nque el premio es un fin de semana\nen un hotel, sin desayuno\naunque no le ha tocado a ninguno\nVuelo en Ryanair, vuelo en Ryanair\nVuelo en Ryanair\nes un auténtico infierno\nVuelo en Ryanair\nel viaje se hace eterno\nLa azafata me habla en inglés\ny a mi lado hay un senegalés\nque se ha quitado los calcetines\npor favor tráigame un Ballantines\nVuelo en Ryanair\ntremendo aterrizaje\nVuelo en Ryanair\nno encuentro mi equipaje\nMe han dicho que una maleta\nva en una avión hacia Creta\ny la otra rumbo a Siberia\nla próxima vez en Iberia\nVuelo en Ryanair, vuelo en Ryanair"
+        },
+        {
+          "numero": 23,
+          "titulo": "Juegas con mi corazón (bis)",
+          "slug": "juegas_con_mi_corazon_bis_concierto_sala_el_sol_2025",
+          "duracion_segundos": 496,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Juegas%20con%20mi%20coraz%C3%B3n%20%28bis%29_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/Juegas%20con%20mi%20coraz%C3%B3n%20%28bis%29_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 1:36:30–1:44:46",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "Juegas con mi corazón (bis) (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Cuantas veces te he pedido, nena\nven conmigo esta noche a la verbena\ny tu te acabas tranquila tu caña\ny me dices que soy un hortera\nque ya no se bailan suspiros de España\nque estamos en una nueva era.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?, wo, wo, wo.\nY mañana yo tendré una horrible resaca\ny tú traerás tu petaca\nllena de Patxaran, ua, ua, ua, ua.\nDirás que me vieron bailar sevillanas\ncon unas hippies alemanas\nque piense en el \"que dirán\", ua, ua, ua, ua.\nSabía que pondrías las cosas claras\nlos puntos sobre las íes\npero nunca imaginé que me amenazaras\ncon irte a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\nwo, oh, oh\nwo, oh, oh\nno, no, no, no, no, no, no.\nCuantas veces te he pedido, nena\nven conmigo a ver la luna llena\ny tu te vas a ver a Ciento bailando\nno me engañas, se que te gusta Fernando.\nNo merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿que te he hecho yo?, wo, wo, wo\nY mañana tu tendrás una horrible resaca\ny no traerás tu petaca\npedirás un Tilenol, wo, wo, wo, wo.\nCreo que te vieron tirada en la calle\ndemasiados Tequilas en El valle\n¡Qué degeneración! no, no, no, no.\nY yo no puedo aunque quiero\nponer los puntos sobre las íes\nporque no tengo dinero\npara irme a las Islas Cies.\nY no, no, no merece la pena\nque te monte aquí una escena\npero creo que no eres justa, nena\n¿Qué te he hecho yo?\n¿Por qué me tratas así?\nsi sabes que estoy loco por tí\ny tu:\nJuegas con mi corazón."
+        },
+        {
+          "numero": 24,
+          "titulo": "En la variedad está la diversión",
+          "slug": "en_la_variedad_esta_la_diversion_concierto_sala_el_sol_2025",
+          "duracion_segundos": 244,
+          "pingui_mp3_url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/En%20la%20variedad%20est%C3%A1%20la%20diversi%C3%B3n_concierto_sala_el_sol_2025.mp3",
+          "enlaces_audio": [
+            {
+              "tipo": "mp3",
+              "fuente": "GitHub upema_app",
+              "url": "https://raw.githubusercontent.com/airsoto/upema_app/main/UPEMA/Resources/mp3nuevos/concierto_sala_el_sol_2025/En%20la%20variedad%20est%C3%A1%20la%20diversi%C3%B3n_concierto_sala_el_sol_2025.mp3",
+              "estable": true,
+              "seccion": "Conciertos",
+              "referencia": "Sala El Sol 18-05-2025",
+              "descripcion": "Grabación en directo · 1:44:46–1:48:50",
+              "imagen": "asset://ConcertArtwork",
+              "imagen_alt": "En la variedad está la diversión (Concierto Sala El Sol 18-Mayo-2025)"
+            }
+          ],
+          "fuentes_enlaces": [
+            "github_mp3nuevos"
+          ],
+          "letra": "Yo buscaba una muchacha a la que dar mi corazón,\na la que ofrecer mi alma, mi cuerpo y mi libretón\npor fin la localicé y la convertí en mi enamorada\ny vivimos felices una buena temporada.\nY lo pasé bien, y me gustó un montón,\nporque en la variedad está la diversión.\nNo me llames traidor, eso sería una infamia,\nsimplemente me aburrí de practicar la monogamia\nconocí nuevas mujeres y con todas me lo hice\ny no es por vacilar pero creo que las satisfice.\nY lo pasé bien, y me gustó un montón,\nporque en la variedad está la diversión.\nTe lo confesaré aunque es posible que te asombres\ndespués de las mujeres quise probar a los hombres\nA aquel señor que vino a arreglar la televisión\nle arrinconé en la esquina más oscura del salón.\nY lo pasé bien, y me gustó un montón,\nporque en la variedad está la diversión.\nPronto me cansé de tantos seres racionales\ny me dio por emprenderla con los animales\ncon el perro del vecino cayó el primer revolcón\nluego el gato de la abuela, cuatro truchas y un gorrión.\nY lo pasé bien, y me gustó un montón,\nporque en la variedad está la diversión.\nDebo reconocer que los bichos son geniales\npero no puedo olvidarme de los verdes vegetales\norganicé una orgía en la selva de Paraguay\ny hasta corrompí menores, me acosté con un bonsai\nY lo pasé bien, y me gustó un montón,\nporque en la variedad está la diversión.\nY por qué limitarnos a los entes animados\nteniendo en nuestras manos objetos tan variados\nsecadores, lapiceros, rifles de repetición,\nmicroondas, chubasqueros, aviones a reacción.\nPara pasarlo bien, te gustará un montón,\nporque en la variedad está la diversión."
+        }
+      ],
+      "total_canciones": 24
+    },
+    {
       "titulo": "Maquetas",
       "tipo": "álbum",
       "portada_url": "asset://DemosArtwork",
@@ -8039,7 +8625,7 @@
       "total_canciones": 12
     }
   ],
-  "total_albumes_principales": 22,
+  "total_albumes_principales": 23,
   "total_recopilaciones_y_ediciones": 8,
   "canciones_sueltas_con_audio": [],
   "actualizado_con": [
@@ -8060,12 +8646,13 @@
     "Verificación de enlaces de álbum con la discografía oficial de upema.bandcamp.com (2026-11-26)",
     "Conciertos Becerril 2001 y Sala Kaya Guadarrama 2025 (MP3 GitHub)",
     "Concierto La Riviera 19-10-2012 (MP3 GitHub)",
-    "Concierto Marbella 22-08-2025 (MP3 GitHub)"
+    "Concierto Marbella 22-08-2025 (MP3 GitHub)",
+    "Concierto Sala El Sol 18-05-2025 (MP3 GitHub)"
   ],
   "nota_enlaces": "Los album_url, track_url y download_url son páginas estables de Bandcamp, pero no son archivos de audio directos. Los mp3_128_url_temporal son URLs directas de streaming extraídas del HTML de Bandcamp y pueden caducar.",
   "resumen_enlaces": {
-    "canciones_en_albumes_con_algun_enlace_audio": 181,
-    "total_enlaces_audio_integrados_en_albumes": 231,
+    "canciones_en_albumes_con_algun_enlace_audio": 205,
+    "total_enlaces_audio_integrados_en_albumes": 255,
     "canciones_sueltas_con_audio_no_asignadas_a_album": 0,
     "secuelas_canciones_actualizadas_con_audio": 7,
     "blanca_y_negra_navidad_canciones_actualizadas_con_audio": 4,
@@ -8085,15 +8672,16 @@
       "Fichar a Punset de director de marketing de Bimbo (extra)",
       "Mi chica me dejó (extra)"
     ],
-    "nuevos_albumes_github_anadidos": 6,
-    "nuevas_canciones_github_anadidas": 157,
+    "nuevos_albumes_github_anadidos": 7,
+    "nuevas_canciones_github_anadidas": 181,
     "nuevas_canciones_github_por_album": {
       "Concierto Becerril 2001": 20,
       "Concierto Sala Kaya (Guadarrama) 2025": 19,
       "Maquetas": 61,
       "Libro de letras": 20,
       "Concierto La Riviera 19 oct 2012": 14,
-      "Concierto Marbella 22-Ago-2025": 23
+      "Concierto Marbella 22-Ago-2025": 23,
+      "Concierto Sala El Sol 18-Mayo-2025": 24
     }
   }
 }

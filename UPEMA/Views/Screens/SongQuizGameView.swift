@@ -212,20 +212,14 @@ struct PenguinLifeMeter: View {
         HStack(spacing: 4) {
             ForEach(0..<max(3, Int(ceil(Double(halfLives) / 2.0))), id: \.self) { index in
                 let amount = min(max(halfLives - index * 2, 0), 2)
-                ZStack(alignment: .leading) {
-                    PenguinGameArtwork.image
-                        .resizable()
-                        .scaledToFit()
-                        .opacity(0.2)
-                    if amount > 0 {
-                        PenguinGameArtwork.image
-                            .resizable()
-                            .scaledToFit()
-                            .mask(alignment: .leading) {
-                                Rectangle().frame(maxWidth: amount == 2 ? .infinity : 17)
-                            }
+                PenguinGameArtwork.image
+                    .resizable()
+                    .scaledToFit()
+                    .frame(width: 34, height: 34)
+                    .mask(alignment: .top) {
+                        Rectangle().frame(height: CGFloat(amount) * 17)
                     }
-                }
+                    .accessibilityLabel(amount == 2 ? "Vida completa" : amount == 1 ? "Media vida" : "Vida perdida")
                 .frame(width: 34, height: 34)
             }
         }

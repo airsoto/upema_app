@@ -13,11 +13,11 @@ struct PlaylistsView: View {
                     FavoritesView()
                 } label: {
                     HStack(spacing: 14) {
-                        ZStack {
-                            RoundedRectangle(cornerRadius: 12).fill(Color.upemaOrange.gradient)
-                            Image(systemName: "heart.fill").font(.title2).foregroundStyle(.black)
-                        }
-                        .frame(width: 58, height: 58)
+                        Image("FavoritesPenguin")
+                            .resizable().scaledToFit()
+                            .frame(width: 58, height: 58)
+                            .clipShape(RoundedRectangle(cornerRadius: 12))
+                            .accessibilityHidden(true)
                         VStack(alignment: .leading) {
                             Text("Favoritas").font(.headline)
                             Text(favoritesSummary).font(.caption).foregroundStyle(.secondary)
@@ -36,7 +36,11 @@ struct PlaylistsView: View {
                     ForEach(playlists.playlists) { playlist in
                         NavigationLink(value: playlist) {
                             HStack(spacing: 14) {
-                                ZStack { RoundedRectangle(cornerRadius: 12).fill(Color.upemaOrange.gradient); Image(systemName: "music.note.list").font(.title2).foregroundStyle(.black) }.frame(width: 58, height: 58)
+                                Image("PlaylistPenguin")
+                                    .resizable().scaledToFit()
+                                    .frame(width: 58, height: 58)
+                                    .clipShape(RoundedRectangle(cornerRadius: 12))
+                                    .accessibilityHidden(true)
                                 VStack(alignment: .leading) { Text(playlist.name).font(.headline); Text("\(playlist.songIDs.count) canciones").font(.caption).foregroundStyle(.secondary) }
                             }
                         }

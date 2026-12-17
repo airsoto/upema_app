@@ -4,32 +4,76 @@ import UIKit
 
 struct AscensorView: View {
     @EnvironmentObject private var catalog: CatalogStore
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @State private var destination: Int?
-    @State private var showFloor = false
 
     var body: some View {
-        ElevatorCabin { floor in
-            guard (1...3).contains(floor), !showFloor else { return }
-            destination = floor
-            showFloor = true
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .background(Color(red: 0.286, green: 0.161, blue: 0.216))
-        .ignoresSafeArea(edges: .top)
-        .toolbar(.hidden, for: .navigationBar)
-        .navigationDestination(isPresented: $showFloor) {
-            Group {
-                switch destination {
-                case 2:
-                    SongQuizGameView(songs: catalog.playableSongs)
-                case 3:
-                    LyricsQuizGameView()
-                default:
-                    HistoryView()
+        ZStack {
+            ElevatorCabin { floor in
+                guard (1...3).contains(floor), destination == nil else { return }
+                withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.48)) {
+                    destination = floor
                 }
             }
-            .toolbar(.visible, for: .navigationBar)
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .background(Color(red: 0.286, green: 0.161, blue: 0.216))
+            .ignoresSafeArea(edges: .top)
+            .accessibilityHidden(destination != nil)
+            .allowsHitTesting(destination == nil)
+
+            if let floor = destination {
+                VStack(spacing: 0) {
+                    floorHeader(floor)
+                    Group {
+                        switch floor {
+                        case 2: SongQuizGameView(songs: catalog.playableSongs)
+                        case 3: LyricsQuizGameView()
+                        default: HistoryView(showsNavigationTitle: false)
+                        }
+                    }
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+                }
+                .background(Color.black)
+                .transition(reduceMotion ? .opacity : .move(edge: .top))
+                .zIndex(1)
+            }
         }
+        .toolbar(.hidden, for: .navigationBar)
+    }
+
+    private func floorHeader(_ floor: Int) -> some View {
+        HStack(spacing: 12) {
+            Button {
+                withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.42)) { destination = nil }
+            } label: {
+                Label("Ascensor", systemImage: "chevron.up")
+                    .font(.subheadline.bold())
+                    .foregroundStyle(Color(red: 0.99, green: 0.82, blue: 0.39))
+            }
+            Spacer(minLength: 4)
+            HStack(spacing: 8) {
+                Text(String(floor))
+                    .font(.system(size: 28, weight: .heavy, design: .serif))
+                    .foregroundStyle(Color(red: 0.24, green: 0.10, blue: 0.04))
+                    .frame(width: 48, height: 48)
+                    .background(RadialGradient(colors: [Color(red: 1, green: 0.95, blue: 0.67), .orange], center: .topLeading, startRadius: 2, endRadius: 48), in: Circle())
+                    .overlay(Circle().strokeBorder(Color(red: 0.46, green: 0.25, blue: 0.08), lineWidth: 3))
+                    .overlay(Circle().inset(by: 5).strokeBorder(.yellow.opacity(0.9), lineWidth: 2))
+                    .shadow(color: .black.opacity(0.8), radius: 2, y: 3)
+                Text(floor == 1 ? "El grupo" : floor == 2 ? "Juego musical" : "Trivial letras")
+                    .font(.system(.subheadline, design: .serif).bold())
+                    .foregroundStyle(Color(red: 0.23, green: 0.10, blue: 0.04))
+                    .padding(9)
+                    .background(Color(red: 1, green: 0.89, blue: 0.65), in: RoundedRectangle(cornerRadius: 8))
+                    .overlay(RoundedRectangle(cornerRadius: 8).strokeBorder(.brown, lineWidth: 2))
+            }
+            .accessibilityElement(children: .combine)
+            .accessibilityLabel("Planta \(floor)")
+            Spacer(minLength: 4)
+        }
+        .padding(10)
+        .background(Color(red: 0.33, green: 0.15, blue: 0.12))
+        .overlay(alignment: .bottom) { Rectangle().fill(.orange).frame(height: 2) }
     }
 }
 

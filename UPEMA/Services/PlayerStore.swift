@@ -17,6 +17,8 @@ final class PlayerStore: ObservableObject {
     private var endObserver: NSObjectProtocol?
     private var artworkTask: Task<Void, Never>?
     private var playbackTask: Task<Void, Never>?
+    private var currentArtwork: MPMediaItemArtwork?
+    private var wantsPlayback = false
 
     init() {
         configureAudioSession()
@@ -93,14 +95,26 @@ final class PlayerStore: ObservableObject {
 
     func togglePlayback() {
         guard let player else { return }
-        if isPlaying { player.pause() } else { player.play() }
-        isPlaying.toggle()
+        setPlayback(!wantsPlayback)
+    }
+
+    private func setPlayback(_ playing: Bool) {
+        guard let player else { return }
+        wantsPlayback = playing
+        if playing {
+            do { try AVAudioSession.sharedInstance().setActive(true) }
+            catch { errorMessage = error.localizedDescription; wantsPlayback = false; return }
+            player.play()
+        } else {
+            player.pause()
+        }
+        isPlaying = playing
         updateNowPlaying()
     }
 
     func next() { move(by: 1) }
     func previous() {
-        if elapsed > 4 { seek(to: 0) } else { move(by: -1) }
+        if elapsed > 4 || queue.count <= 1 { seek(to: 0) } else { move(by: -1) }
     }
 
     func seek(to seconds: Double) {
@@ -115,12 +129,17 @@ final class PlayerStore: ObservableObject {
             return
         }
         playbackTask?.cancel()
+        player?.pause()
         removeObservers()
+        player = nil
         currentSong = song
+        currentArtwork = nil
+        wantsPlayback = true
         elapsed = 0
         duration = song.duracionSegundos ?? 0
         errorMessage = nil
         isPlaying = false
+        updateNowPlaying()
         loadArtwork(for: song)
 
         playbackTask = Task { [weak self] in
@@ -145,9 +164,7 @@ final class PlayerStore: ObservableObject {
         let item = AVPlayerItem(url: url)
         player = AVPlayer(playerItem: item)
         addObservers(for: item)
-        player?.play()
-        isPlaying = true
-        updateNowPlaying()
+        setPlayback(wantsPlayback)
     }
 
     private func resolveAudioURL(for song: Song) async throws -> URL? {
@@ -182,7 +199,8 @@ final class PlayerStore: ObservableObject {
                 self.elapsed = max(0, time.seconds.isFinite ? time.seconds : 0)
                 let itemDuration = item.duration.seconds
                 if itemDuration.isFinite { self.duration = itemDuration }
-                self.isPlaying = self.player?.timeControlStatus == .playing
+                guard self.player?.currentItem === item else { return }
+                self.isPlaying = self.wantsPlayback
                 self.updateNowPlaying()
             }
         }
@@ -199,7 +217,7 @@ final class PlayerStore: ObservableObject {
     private func configureAudioSession() {
         do {
             try AVAudioSession.sharedInstance().setCategory(.playback, mode: .default)
-            try AVAudioSession.sharedInstance().setActive(true)
+            // Activate at the moment playback starts.
         } catch {
             errorMessage = "No se pudo preparar el audio: \(error.localizedDescription)"
         }
@@ -207,10 +225,20 @@ final class PlayerStore: ObservableObject {
 
     private func configureRemoteCommands() {
         let center = MPRemoteCommandCenter.shared()
-        center.playCommand.addTarget { [weak self] _ in Task { @MainActor in if self?.isPlaying == false { self?.togglePlayback() } }; return .success }
-        center.pauseCommand.addTarget { [weak self] _ in Task { @MainActor in if self?.isPlaying == true { self?.togglePlayback() } }; return .success }
+        center.playCommand.isEnabled = true
+        center.pauseCommand.isEnabled = true
+        center.togglePlayPauseCommand.isEnabled = true
+        center.nextTrackCommand.isEnabled = true
+        center.previousTrackCommand.isEnabled = true
+        center.changePlaybackPositionCommand.isEnabled = true
+        center.togglePlayPauseCommand.addTarget { [weak self] _ in
+            Task { @MainActor in self?.togglePlayback() }
+            return .success
+        }
+        center.playCommand.addTarget { [weak self] _ in Task { @MainActor in self?.setPlayback(true) }; return .success }
+        center.pauseCommand.addTarget { [weak self] _ in Task { @MainActor in self?.setPlayback(false) }; return .success }
         center.nextTrackCommand.addTarget { [weak self] _ in Task { @MainActor in self?.next() }; return .success }
-        center.previousTrackCommand.addTarget { [weak self] _ in Task { @MainActor in self?.previous() }; return .success }
+        center.previousTrackCommand.addTarget { [weak self] _ in Task { @MainActor in self?.seek(to: 0) }; return .success }
         center.changePlaybackPositionCommand.addTarget { [weak self] event in
             guard let event = event as? MPChangePlaybackPositionCommandEvent else { return .commandFailed }
             Task { @MainActor in self?.seek(to: event.positionTime) }
@@ -220,14 +248,17 @@ final class PlayerStore: ObservableObject {
 
     private func updateNowPlaying(artwork: MPMediaItemArtwork? = nil) {
         guard let song = currentSong else { return }
-        var info = MPNowPlayingInfoCenter.default().nowPlayingInfo ?? [:]
+        var info: [String: Any] = [:]
         info[MPMediaItemPropertyTitle] = song.titulo
         info[MPMediaItemPropertyArtist] = "Un Pingüino en mi Ascensor"
         info[MPMediaItemPropertyAlbumTitle] = song.albumTitle
         info[MPNowPlayingInfoPropertyElapsedPlaybackTime] = elapsed
         info[MPMediaItemPropertyPlaybackDuration] = duration
         info[MPNowPlayingInfoPropertyPlaybackRate] = isPlaying ? 1.0 : 0.0
-        if let artwork { info[MPMediaItemPropertyArtwork] = artwork }
+        if let artwork { currentArtwork = artwork }
+        if let currentArtwork { info[MPMediaItemPropertyArtwork] = currentArtwork }
+        info[MPNowPlayingInfoPropertyDefaultPlaybackRate] = 1.0
+        info[MPNowPlayingInfoPropertyMediaType] = MPNowPlayingInfoMediaType.audio.rawValue
         MPNowPlayingInfoCenter.default().nowPlayingInfo = info
     }
 
@@ -236,7 +267,7 @@ final class PlayerStore: ObservableObject {
         guard let value = song.artworkURL, let url = URL(string: value) else { return }
         artworkTask = Task {
             guard let (data, _) = try? await URLSession.shared.data(from: url),
-                  !Task.isCancelled, let image = UIImage(data: data) else { return }
+                  !Task.isCancelled, self.currentSong == song, let image = UIImage(data: data) else { return }
             let artwork = MPMediaItemArtwork(boundsSize: image.size) { _ in image }
             updateNowPlaying(artwork: artwork)
         }

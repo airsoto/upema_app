@@ -1,63 +1,94 @@
 import SwiftUI
+import WebKit
+import UIKit
 
 struct AscensorView: View {
     @EnvironmentObject private var catalog: CatalogStore
-    @State private var selectedFloor = 1
+    @State private var destination: Int?
+    @State private var showFloor = false
 
     var body: some View {
-        VStack(spacing: 0) {
-            floorSelector
-                .padding(.horizontal)
-                .padding(.vertical, 10)
-
+        ElevatorCabin { floor in
+            guard (1...3).contains(floor), !showFloor else { return }
+            destination = floor
+            showFloor = true
+        }
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Color(red: 0.286, green: 0.161, blue: 0.216))
+        .ignoresSafeArea(edges: .top)
+        .toolbar(.hidden, for: .navigationBar)
+        .navigationDestination(isPresented: $showFloor) {
             Group {
-                switch selectedFloor {
+                switch destination {
                 case 2:
                     SongQuizGameView(songs: catalog.playableSongs)
                 case 3:
                     LyricsQuizGameView()
                 default:
-                    HistoryView(showsNavigationTitle: false)
+                    HistoryView()
                 }
             }
-            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .toolbar(.visible, for: .navigationBar)
         }
-        .background(Color.black)
-        .navigationTitle("Ascensor")
-        .navigationBarTitleDisplayMode(.inline)
     }
+}
 
-    private var floorSelector: some View {
-        HStack(spacing: 8) {
-            floorButton(1, title: "El grupo", icon: "person.2.fill")
-            floorButton(2, title: "Juego", icon: "gamecontroller.fill")
-            floorButton(3, title: "Trivial", icon: "questionmark.circle.fill")
-        }
-        .accessibilityElement(children: .contain)
-        .accessibilityLabel("Plantas del ascensor")
-    }
+private struct ElevatorCabin: UIViewRepresentable {
+    let onFloor: (Int) -> Void
 
-    private func floorButton(_ floor: Int, title: String, icon: String) -> some View {
-        Button {
-            withAnimation(.easeInOut(duration: 0.2)) { selectedFloor = floor }
-        } label: {
-            VStack(spacing: 4) {
-                Text("Planta \(floor)")
-                    .font(.caption2.weight(.semibold))
-                    .lineLimit(1)
-                Label(title, systemImage: icon)
-                    .font(.caption.weight(.bold))
-                    .labelStyle(.titleAndIcon)
-                    .lineLimit(1)
-                    .minimumScaleFactor(0.7)
+    func makeCoordinator() -> Coordinator { Coordinator(onFloor: onFloor) }
+
+    func makeUIView(context: Context) -> WKWebView {
+        let config = WKWebViewConfiguration()
+        config.allowsInlineMediaPlayback = true
+        config.mediaTypesRequiringUserActionForPlayback = []
+        config.userContentController.add(context.coordinator, name: "floor")
+        // Native haptic feedback supplements Web Audio on iOS.
+        config.userContentController.add(context.coordinator, name: "haptic")
+        let script = """
+        document.addEventListener('click', function(e) {
+            if (e.target.closest('.floor') && !busy) {
+                window.webkit.messageHandlers.haptic.postMessage('press');
             }
-            .frame(maxWidth: .infinity, minHeight: 50)
-            .foregroundStyle(selectedFloor == floor ? .black : .white)
-            .background(selectedFloor == floor ? Color.orange : Color.white.opacity(0.12))
-            .clipShape(RoundedRectangle(cornerRadius: 14, style: .continuous))
+        }, true);
+        """
+        config.userContentController.addUserScript(WKUserScript(source: script, injectionTime: .atDocumentEnd, forMainFrameOnly: true))
+        let view = WKWebView(frame: .zero, configuration: config)
+        view.isOpaque = false
+        view.backgroundColor = UIColor(red: 0.286, green: 0.161, blue: 0.216, alpha: 1)
+        view.scrollView.backgroundColor = view.backgroundColor
+        view.scrollView.isScrollEnabled = false
+        view.scrollView.bounces = false
+        view.scrollView.contentInsetAdjustmentBehavior = .never
+        if let url = Bundle.main.url(forResource: "ascensor_pinguino_animado", withExtension: "html") {
+            view.loadFileURL(url, allowingReadAccessTo: url.deletingLastPathComponent())
+        } else {
+            view.loadHTMLString("<html><body style='background:#492937;color:white;font:18px system-ui'>Ascensor no disponible. Falta el recurso local.</body></html>", baseURL: nil)
         }
-        .buttonStyle(.plain)
-        .accessibilityLabel("Planta \(floor): \(title)")
+        return view
     }
 
+    func updateUIView(_ uiView: WKWebView, context: Context) {
+        context.coordinator.onFloor = onFloor
+    }
+
+    static func dismantleUIView(_ uiView: WKWebView, coordinator: Coordinator) {
+        uiView.configuration.userContentController.removeScriptMessageHandler(forName: "floor")
+        uiView.configuration.userContentController.removeScriptMessageHandler(forName: "haptic")
+        uiView.stopLoading()
+    }
+
+    final class Coordinator: NSObject, WKScriptMessageHandler {
+        var onFloor: (Int) -> Void
+        init(onFloor: @escaping (Int) -> Void) { self.onFloor = onFloor }
+
+        func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
+            guard message.frameInfo.isMainFrame else { return }
+            if message.name == "haptic" {
+                UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+            } else if message.name == "floor", let floor = message.body as? Int, (1...3).contains(floor) {
+                onFloor(floor)
+            }
+        }
+    }
 }

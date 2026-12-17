@@ -1,5 +1,6 @@
 import AVFoundation
 import SwiftUI
+import UIKit
 
 struct SongQuizGameView: View {
     @StateObject private var game: SongQuizGame
@@ -181,10 +182,11 @@ struct SongQuizGameView: View {
 
     private func resultView(_ feedback: SongQuizGame.Feedback) -> some View {
         VStack(spacing: 14) {
-            Image(feedback.isCorrect ? "QuizCorrect" : "QuizIncorrect")
+            PenguinGameArtwork.image
                 .resizable()
                 .scaledToFit()
                 .frame(maxHeight: 260)
+                .background(Color.black)
                 .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
             Text(feedback.isCorrect ? "¡Correcto!" : "No era esa")
                 .font(.largeTitle.bold())
@@ -211,12 +213,12 @@ struct PenguinLifeMeter: View {
             ForEach(0..<max(3, Int(ceil(Double(halfLives) / 2.0))), id: \.self) { index in
                 let amount = min(max(halfLives - index * 2, 0), 2)
                 ZStack(alignment: .leading) {
-                    Image("QuizLife")
+                    PenguinGameArtwork.image
                         .resizable()
                         .scaledToFit()
                         .opacity(0.2)
                     if amount > 0 {
-                        Image("QuizLife")
+                        PenguinGameArtwork.image
                             .resizable()
                             .scaledToFit()
                             .mask(alignment: .leading) {
@@ -445,5 +447,68 @@ final class SongQuizGame: ObservableObject {
             if let stream = BandcampStreamResolver.streamURL(from: data) { return stream }
         }
         return song.directAudioURL
+    }
+}
+
+enum PenguinGameArtwork {
+    // The original elevator illustration is already bundled with the app.
+    // Clip its exact full-body character; no external image or backdrop is used.
+    static let cutout: UIImage? = {
+        guard let url = Bundle.main.url(forResource: "ascensor_pinguino_animado", withExtension: "html"),
+              let html = try? String(contentsOf: url, encoding: .utf8),
+              let start = html.range(of: "data:image/webp;base64,"),
+              let end = html[start.upperBound...].firstIndex(of: "'"),
+              let bytes = Data(base64Encoded: String(html[start.upperBound..<end])),
+              let source = UIImage(data: bytes) else { return nil }
+        let format = UIGraphicsImageRendererFormat()
+        format.scale = 1
+        format.opaque = false
+        let crop = CGRect(x: 86, y: 645, width: 462, height: 821)
+        return UIGraphicsImageRenderer(size: crop.size, format: format).image { renderer in
+            let ctx = renderer.cgContext
+            ctx.translateBy(x: -crop.minX, y: -crop.minY)
+            let p = UIBezierPath()
+            p.move(to: CGPoint(x: 350, y: 655))
+            p.addCurve(to: CGPoint(x: 341, y: 681), controlPoint1: CGPoint(x: 373, y: 650), controlPoint2: CGPoint(x: 362, y: 666))
+            p.addCurve(to: CGPoint(x: 371, y: 689), controlPoint1: CGPoint(x: 365, y: 677), controlPoint2: CGPoint(x: 383, y: 683))
+            p.addLine(to: CGPoint(x: 352, y: 706))
+            p.addQuadCurve(to: CGPoint(x: 413, y: 752), controlPoint: CGPoint(x: 399, y: 715))
+            p.addQuadCurve(to: CGPoint(x: 433, y: 777), controlPoint: CGPoint(x: 433, y: 747))
+            p.addLine(to: CGPoint(x: 432, y: 825))
+            p.addCurve(to: CGPoint(x: 515, y: 904), controlPoint1: CGPoint(x: 475, y: 843), controlPoint2: CGPoint(x: 520, y: 877))
+            p.addQuadCurve(to: CGPoint(x: 483, y: 927), controlPoint: CGPoint(x: 521, y: 927))
+            p.addQuadCurve(to: CGPoint(x: 292, y: 904), controlPoint: CGPoint(x: 390, y: 930))
+            p.addQuadCurve(to: CGPoint(x: 280, y: 963), controlPoint: CGPoint(x: 270, y: 921))
+            p.addQuadCurve(to: CGPoint(x: 342, y: 988), controlPoint: CGPoint(x: 314, y: 968))
+            p.addQuadCurve(to: CGPoint(x: 523, y: 934), controlPoint: CGPoint(x: 435, y: 953))
+            p.addQuadCurve(to: CGPoint(x: 539, y: 948), controlPoint: CGPoint(x: 548, y: 928))
+            p.addCurve(to: CGPoint(x: 416, y: 1121), controlPoint1: CGPoint(x: 510, y: 1025), controlPoint2: CGPoint(x: 458, y: 1090))
+            p.addCurve(to: CGPoint(x: 394, y: 1334), controlPoint1: CGPoint(x: 448, y: 1190), controlPoint2: CGPoint(x: 429, y: 1283))
+            p.addQuadCurve(to: CGPoint(x: 465, y: 1363), controlPoint: CGPoint(x: 443, y: 1338))
+            p.addQuadCurve(to: CGPoint(x: 439, y: 1386), controlPoint: CGPoint(x: 481, y: 1377))
+            p.addQuadCurve(to: CGPoint(x: 430, y: 1418), controlPoint: CGPoint(x: 457, y: 1420))
+            p.addQuadCurve(to: CGPoint(x: 288, y: 1403), controlPoint: CGPoint(x: 332, y: 1430))
+            p.addQuadCurve(to: CGPoint(x: 284, y: 1370), controlPoint: CGPoint(x: 278, y: 1393))
+            p.addLine(to: CGPoint(x: 260, y: 1387))
+            p.addQuadCurve(to: CGPoint(x: 281, y: 1425), controlPoint: CGPoint(x: 277, y: 1408))
+            p.addQuadCurve(to: CGPoint(x: 257, y: 1442), controlPoint: CGPoint(x: 281, y: 1445))
+            p.addQuadCurve(to: CGPoint(x: 166, y: 1458), controlPoint: CGPoint(x: 199, y: 1457))
+            p.addQuadCurve(to: CGPoint(x: 154, y: 1435), controlPoint: CGPoint(x: 151, y: 1455))
+            p.addQuadCurve(to: CGPoint(x: 121, y: 1424), controlPoint: CGPoint(x: 116, y: 1442))
+            p.addQuadCurve(to: CGPoint(x: 177, y: 1387), controlPoint: CGPoint(x: 134, y: 1404))
+            p.addCurve(to: CGPoint(x: 130, y: 1237), controlPoint1: CGPoint(x: 149, y: 1353), controlPoint2: CGPoint(x: 137, y: 1288))
+            p.addCurve(to: CGPoint(x: 98, y: 1162), controlPoint1: CGPoint(x: 101, y: 1218), controlPoint2: CGPoint(x: 89, y: 1190))
+            p.addCurve(to: CGPoint(x: 175, y: 987), controlPoint1: CGPoint(x: 100, y: 1091), controlPoint2: CGPoint(x: 144, y: 1031))
+            p.addCurve(to: CGPoint(x: 185, y: 862), controlPoint1: CGPoint(x: 213, y: 934), controlPoint2: CGPoint(x: 186, y: 896))
+            p.addCurve(to: CGPoint(x: 256, y: 722), controlPoint1: CGPoint(x: 151, y: 804), controlPoint2: CGPoint(x: 191, y: 749))
+            p.addCurve(to: CGPoint(x: 350, y: 655), controlPoint1: CGPoint(x: 291, y: 701), controlPoint2: CGPoint(x: 306, y: 666))
+            p.close()
+            p.addClip()
+            source.draw(in: CGRect(x: 0, y: 0, width: 1024, height: 1536))
+        }
+    }()
+    static var image: Image {
+        if let cutout { return Image(uiImage: cutout) }
+        return Image("QuizLife")
     }
 }

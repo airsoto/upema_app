@@ -142,10 +142,11 @@ struct LyricsQuizGameView: View {
 
     private func resultView(_ result: LyricsQuizGame.Result) -> some View {
         VStack(spacing: 14) {
-            Image(result.isCorrect ? "QuizCorrect" : "QuizIncorrect")
+            PenguinGameArtwork.image
                 .resizable()
                 .scaledToFit()
                 .frame(maxHeight: 260)
+                .background(Color.black)
                 .clipShape(RoundedRectangle(cornerRadius: 22, style: .continuous))
             Text(result.isCorrect ? "¡Correcto!" : "Respuesta incorrecta")
                 .font(.largeTitle.bold())
